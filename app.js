@@ -109,6 +109,22 @@ const library = [
                 count: 40
               }
             ]
+          }) : name === 'Fundamental II' ? ({
+            type: 'subject',
+            id: `year-2-subject-${index + 1}`,
+            name,
+            description: 'Foundation of Nursing II — Mid Exam Practice.',
+            icon: 'Ⅱ',
+            ready: true,
+            collections: [
+              {
+                name: 'Mid Exam Practice',
+                subjectName: 'Fundamental II',
+                description: '125 MCQs across five Foundation of Nursing II topics.',
+                file: 'subjects/year-2/semester-1/fundamental-ii/mid-exam-practice/questions.json',
+                count: 125
+              }
+            ]
           }) : name === 'Pathophysiology' ? ({
             type: 'subject',
             id: `year-2-subject-${index + 1}`,

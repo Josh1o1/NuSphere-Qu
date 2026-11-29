@@ -1,0 +1,1377 @@
+[
+  {
+    "q": "Which feature distinguishes sleep from a coma?",
+    "o": [
+      "Complete absence of brain electrical activity",
+      "Readily reversible state of altered consciousness",
+      "Permanent loss of environmental perception",
+      "Continuous muscle rigidity throughout the night"
+    ],
+    "a": 1,
+    "e": "Sleep is a reversible state of altered consciousness. A sleeping person can usually be awakened by appropriate stimulation, unlike a person in a coma."
+  },
+  {
+    "q": "Approximately what percentage of human life does sleep occupy, and how many clients in pain experience sleep disturbances?",
+    "o": [
+      "One-half of life; 20–30% in pain",
+      "One-third of life; 50–70% in pain",
+      "One-quarter of life; 30–40% in pain",
+      "Two-thirds of life; 70–85% in pain"
+    ],
+    "a": 1,
+    "e": "Sleep occupies approximately one-third of human life. Pain commonly interferes with sleep, and the study guide estimates that 50–70% of clients experiencing pain have sleep disturbances."
+  },
+  {
+    "q": "Which sequence accurately describes the neurophysiological cascade leading to sleep in darkness and quiet?",
+    "o": [
+      "Cortisol surge → RAS activation → GABA inhibition → Melatonin suppression",
+      "Decreased RAS stimulation + Anterior hypothalamus GABA release → Pineal melatonin secretion",
+      "Pineal GABA release → RAS stimulation → Cortisol elevation",
+      "Anterior hypothalamus melatonin release → RAS hyperarousal → Decreased GABA"
+    ],
+    "a": 1,
+    "e": "Reduced stimulation of the Reticular Activating System (RAS) and inhibitory Gamma-Aminobutyric Acid (GABA) activity from the anterior hypothalamus promote sleep. Darkness also supports melatonin secretion by the pineal gland."
+  },
+  {
+    "q": "Which hormone peaks with daylight to promote alertness and wakefulness?",
+    "o": [
+      "Melatonin",
+      "GABA",
+      "Cortisol",
+      "Serotonin"
+    ],
+    "a": 2,
+    "e": "Cortisol normally rises around the morning and supports alertness and wakefulness. Melatonin generally increases in darkness and helps regulate sleep timing."
+  },
+  {
+    "q": "Which brain region initiates sleep by activating sleep-promoting neurons that release GABA to inhibit wake-promoting neurons?",
+    "o": [
+      "Posterior medulla",
+      "Anterior hypothalamus (preoptic area)",
+      "Cerebellar cortex",
+      "Pons varolii"
+    ],
+    "a": 1,
+    "e": "The preoptic area of the anterior hypothalamus contains sleep-promoting neurons. These neurons release GABA, which inhibits wake-promoting pathways."
+  },
+  {
+    "q": "Approximately how long is a full sleep cycle from NREM into REM, and how long does a REM period typically last?",
+    "o": [
+      "Every 30 minutes; REM lasts 2–5 minutes",
+      "Every 60 minutes; REM lasts 45–60 minutes",
+      "Every 90 minutes; REM lasts 5–30 minutes",
+      "Every 120 minutes; REM lasts 30–45 minutes"
+    ],
+    "a": 2,
+    "e": "A sleep cycle lasts approximately 90 minutes. REM (Rapid Eye Movement) periods commonly last around 5–30 minutes and tend to become longer later in the night."
+  },
+  {
+    "q": "What proportion of the night is typically spent in NREM sleep versus REM sleep?",
+    "o": [
+      "NREM 25%; REM 75–80%",
+      "NREM 50%; REM 50%",
+      "NREM 75–80%; REM 25%",
+      "NREM 85–90%; REM 10%"
+    ],
+    "a": 2,
+    "e": "Approximately 75–80% of sleep is NREM (Non-Rapid Eye Movement) sleep, while about 20–25% is REM sleep."
+  },
+  {
+    "q": "Which physiological pattern is characteristic of NREM sleep?",
+    "o": [
+      "Vivid, colorful dreams and skeletal muscle atonia",
+      "Fluctuating HR, RR, and BP with increased gastric secretions",
+      "Decreased metabolism with lowered HR, BP, temperature, and respiratory rate",
+      "EEG pattern closely resembling an awake state"
+    ],
+    "a": 2,
+    "e": "During NREM sleep, metabolism and many physiological functions decrease. Heart rate, blood pressure, body temperature, and respiratory rate generally become lower."
+  },
+  {
+    "q": "Which finding is characteristic of REM sleep?",
+    "o": [
+      "Restful tissue repair and bone/muscle growth",
+      "Loss/depression of skeletal muscle tone and vivid, colorful dreams",
+      "Maintenance of strong postural muscle tone without dreaming",
+      "Steady, low heart rate and minimal metabolic demand"
+    ],
+    "a": 1,
+    "e": "REM sleep is associated with vivid dreaming, rapid eye movements, and temporary loss of most skeletal muscle tone. Heart rate and breathing may become irregular."
+  },
+  {
+    "q": "Which normal daily sleep requirement range is matched correctly to its developmental stage?",
+    "o": [
+      "Newborns: 8–10 hours",
+      "Toddlers: 10–12 hours",
+      "School-age children: 6–8 hours",
+      "Adults: 12–14 hours"
+    ],
+    "a": 1,
+    "e": "The study guide gives approximately 10–12 hours for toddlers. Newborns and school-age children generally need more sleep than the ranges shown in options A and C."
+  },
+  {
+    "q": "What is the normal daily sleep duration for infants and adolescents, respectively?",
+    "o": [
+      "Infants: 12–14 hrs; Adolescents: 8–10 hrs",
+      "Infants: 16–18 hrs; Adolescents: 6–8 hrs",
+      "Infants: 10–12 hrs; Adolescents: 11–12 hrs",
+      "Infants: 8–12 hrs; Adolescents: 6 hrs"
+    ],
+    "a": 0,
+    "e": "The study guide identifies approximately 12–14 hours for infants and 8–10 hours for adolescents. Actual sleep needs vary with age and individual development."
+  },
+  {
+    "q": "What is the typical daily sleep duration for adults and older adults (elders)?",
+    "o": [
+      "Adults: 8–10 hrs; Elders: 8 hrs",
+      "Adults: 6–8 hrs; Elders: 6 hrs",
+      "Adults: 10–12 hrs; Elders: 6–8 hrs",
+      "Adults: 6 hrs; Elders: 4–5 hrs"
+    ],
+    "a": 1,
+    "e": "The study guide gives approximately 6–8 hours for adults and around 6 hours for older adults. Individual sleep requirements can differ."
+  },
+  {
+    "q": "Which disorder is defined as a chronic inability to initiate sleep, frequent awakening, or poor sleep quality—often acting as a symptom of another issue like chronic pain?",
+    "o": [
+      "Hypersomnia",
+      "Narcolepsy",
+      "Insomnia",
+      "Central sleep apnea"
+    ],
+    "a": 2,
+    "e": "Insomnia involves difficulty falling asleep, staying asleep, or obtaining restorative sleep. Pain, stress, medications, and other health problems can contribute."
+  },
+  {
+    "q": "A client sleeps late into the morning and takes multiple daytime naps yet still feels unrefreshed. Which condition is described?",
+    "o": [
+      "Sleep deprivation",
+      "Hypersomnia",
+      "Insomnia",
+      "Obstructive sleep apnea"
+    ],
+    "a": 1,
+    "e": "Hypersomnia involves excessive sleepiness or prolonged sleep, often with difficulty remaining awake during the day despite sleeping for long periods."
+  },
+  {
+    "q": "Sleep apnea is characterized by cessation of airflow lasting at least how long during sleep, leading to which blood gas changes?",
+    "o": [
+      "3–5 seconds; O2 excess and CO2 depletion",
+      "10–20 seconds or more; O2 desaturation and CO2 retention",
+      "60 seconds; metabolic alkalosis only",
+      "5–8 seconds; hyperoxia and hypocapnia"
+    ],
+    "a": 1,
+    "e": "Sleep apnea involves repeated pauses or marked reductions in breathing during sleep. These episodes can cause oxygen desaturation and carbon dioxide retention. The commonly used adult scoring threshold for an apnea event is at least 10 seconds."
+  },
+  {
+    "q": "Which type of sleep apnea occurs when oral cavity structures relax and block the airway, frequently associated with obesity or enlarged tonsils/adenoids?",
+    "o": [
+      "Central sleep apnea (CSA)",
+      "Mixed sleep apnea",
+      "Obstructive sleep apnea (OSA)",
+      "Idiopathic apnea"
+    ],
+    "a": 2,
+    "e": "Obstructive Sleep Apnea (OSA) occurs when the upper airway repeatedly narrows or becomes blocked during sleep, despite continued effort to breathe. Obesity and enlarged tonsils can increase the risk."
+  },
+  {
+    "q": "Which mechanism underlies Central Sleep Apnea (CSA)?",
+    "o": [
+      "Enlarged uvula and soft palate obstructing airflow",
+      "Brain respiratory control center failing to send breathing impulses",
+      "Excessive daytime napping from circadian misalignment",
+      "Alcohol-induced pharyngeal muscle relaxation alone"
+    ],
+    "a": 1,
+    "e": "Central Sleep Apnea (CSA) occurs when the brain temporarily fails to send appropriate signals to the respiratory muscles. Unlike obstructive apnea, the main problem is not physical airway blockage."
+  },
+  {
+    "q": "Which complication can result from untreated sleep apnea?",
+    "o": [
+      "Hypotension and bradycardia exclusively",
+      "Hypertension, cardiac dysrhythmias, right-sided CHF, pulmonary hypertension, and stroke",
+      "Decreased intracranial pressure and hyperthyroidism",
+      "Acute appendicitis and peptic ulcer perforation"
+    ],
+    "a": 1,
+    "e": "Repeated oxygen drops and sleep disruption can increase cardiovascular strain. Untreated sleep apnea is associated with hypertension, dysrhythmias, pulmonary hypertension, stroke, and heart disease."
+  },
+  {
+    "q": "During a sleep assessment, what should a sleep diary record?",
+    "o": [
+      "Only nightly blood pressure and ECG strips",
+      "Total hours of sleep, pre-sleep activities 2–3 hours prior, and worries",
+      "Lifetime childhood immunizations and surgical dates",
+      "Daily caloric intake without sleep times"
+    ],
+    "a": 1,
+    "e": "A sleep diary records sleep and wake times, total sleep duration, awakenings, activities before bedtime, naps, and factors such as worries that may affect sleep."
+  },
+  {
+    "q": "Which diagnostic test simultaneously monitors EEG, EMG, EOG, ECG, airflow/respiratory effort, leg movement, and O2 saturation?",
+    "o": [
+      "Electroencephalogram alone",
+      "Polysomnography",
+      "Holter monitor",
+      "Arterial blood gas panel"
+    ],
+    "a": 1,
+    "e": "Polysomnography is a comprehensive sleep study. It records brain activity, muscle activity, eye movements, heart activity, breathing, leg movements, and oxygen saturation."
+  },
+  {
+    "q": "Which physical examination findings may suggest chronic sleep disturbance?",
+    "o": [
+      "Dark circles under eyes, puffy eyelids, reddened/dull eyes, yawning, slumped posture",
+      "Hyperactive reflexes, flushed cheeks, and brisk pupillary constriction",
+      "Bradycardia, warm dry skin, and bounding pedal pulses",
+      "Jaundice, ascites, and spider angiomas"
+    ],
+    "a": 0,
+    "e": "Sleep disturbance may be associated with dark circles, puffy eyelids, red or dull eyes, frequent yawning, fatigue, and slumped posture."
+  },
+  {
+    "q": "What is the primary NANDA nursing diagnosis for a client whose sleep disruption causes discomfort or interferes with desired lifestyle?",
+    "o": [
+      "Ineffective Breathing Pattern",
+      "Disturbed Sleep Pattern",
+      "Risk for Fluid Volume Deficit",
+      "Impaired Swallowing"
+    ],
+    "a": 1,
+    "e": "Disturbed Sleep Pattern describes disruption in the amount or quality of sleep that negatively affects the client's functioning, comfort, or lifestyle."
+  },
+  {
+    "q": "When planning care for a client with a long-standing sleep problem, what goal-setting and scheduling approach is recommended?",
+    "o": [
+      "Short-term 24-hour cures and frequent nighttime checks",
+      "Individualized, long-term goals and clustering nursing care to avoid waking the client",
+      "Complete elimination of all daytime rest and napping",
+      "Relying solely on high-dose long-acting sedatives"
+    ],
+    "a": 1,
+    "e": "Sleep care should use realistic, individualized goals. Clustering nursing activities reduces unnecessary nighttime interruptions and supports continuous rest."
+  },
+  {
+    "q": "Which foods contain tryptophan and can help stimulate serotonin when included in sleep-supportive nutrition?",
+    "o": [
+      "Fried meats and caffeinated sodas",
+      "Milk and bananas",
+      "Pickled vegetables and black coffee",
+      "Refined sugar candies and energy drinks"
+    ],
+    "a": 1,
+    "e": "Milk and bananas contain tryptophan, an amino acid used in the production of serotonin and melatonin. They can be part of a balanced diet that supports healthy sleep."
+  },
+  {
+    "q": "When a low-dose sedating medication such as amitriptyline (10–25 mg) is ordered for sleep support, when is it typically administered?",
+    "o": [
+      "Immediately upon waking in the morning",
+      "1–3 hours before bedtime",
+      "Every 4 hours around the clock",
+      "Only during daytime meals"
+    ],
+    "a": 1,
+    "e": "The study guide gives 1–3 hours before bedtime. Amitriptyline is not a routine first-line treatment for insomnia; it should only be used for this purpose when prescribed by an authorized clinician."
+  },
+  {
+    "q": "Which part of the brain acts as the body's thermostat by regulating heat production and heat loss?",
+    "o": [
+      "Cerebellum",
+      "Hypothalamus",
+      "Medulla oblongata",
+      "Thalamus"
+    ],
+    "a": 1,
+    "e": "The hypothalamus regulates body temperature by coordinating heat-producing and heat-losing responses. It functions as the body's thermostat."
+  },
+  {
+    "q": "Which mechanism helps the body lose heat when environmental temperature rises?",
+    "o": [
+      "Vasoconstriction and shivering",
+      "Vasodilation and sweating",
+      "Increased muscle activity",
+      "Reduced blood flow to the skin"
+    ],
+    "a": 1,
+    "e": "Vasodilation increases blood flow to the skin, allowing heat to escape. Sweating also cools the body through evaporation."
+  },
+  {
+    "q": "What is the normal approximate adult body temperature range?",
+    "o": [
+      "34.0–35.0°C",
+      "36.5–37.5°C",
+      "38.0–39.0°C",
+      "39.5–40.5°C"
+    ],
+    "a": 1,
+    "e": "Normal adult body temperature is commonly around 36.5–37.5°C, although it varies with the measurement site, time of day, and individual."
+  },
+  {
+    "q": "Which response helps conserve body heat when a person is exposed to cold?",
+    "o": [
+      "Sweating",
+      "Peripheral vasoconstriction",
+      "Peripheral vasodilation",
+      "Increased evaporation"
+    ],
+    "a": 1,
+    "e": "Peripheral vasoconstriction reduces blood flow near the skin surface and limits heat loss to the environment."
+  },
+  {
+    "q": "What is the main purpose of shivering during exposure to cold?",
+    "o": [
+      "To increase heat loss",
+      "To produce heat through involuntary muscle contractions",
+      "To reduce metabolic activity",
+      "To increase evaporation"
+    ],
+    "a": 1,
+    "e": "Shivering consists of involuntary skeletal muscle contractions that increase metabolic heat production."
+  },
+  {
+    "q": "Which term describes an abnormally elevated body temperature due to failure of normal heat regulation?",
+    "o": [
+      "Hypothermia",
+      "Normothermia",
+      "Hyperthermia",
+      "Hypoglycemia"
+    ],
+    "a": 2,
+    "e": "Hyperthermia occurs when the body accumulates excessive heat and cannot adequately dissipate it. It differs from fever, which involves a raised hypothalamic temperature set point."
+  },
+  {
+    "q": "Which condition is characterized by a regulated increase in the hypothalamic temperature set point, commonly in response to infection?",
+    "o": [
+      "Fever",
+      "Hypothermia",
+      "Heat exhaustion",
+      "Frostbite"
+    ],
+    "a": 0,
+    "e": "Fever occurs when pyrogens cause the hypothalamus to raise its temperature set point. The body then responds as if its current temperature is too low."
+  },
+  {
+    "q": "Which substance released during infection can contribute to raising the hypothalamic temperature set point?",
+    "o": [
+      "Insulin",
+      "Pyrogens",
+      "Hemoglobin",
+      "Bile"
+    ],
+    "a": 1,
+    "e": "Pyrogens are fever-producing substances. They stimulate the production of prostaglandins, which act on the hypothalamus and raise the temperature set point."
+  },
+  {
+    "q": "What is a common early response when the hypothalamic set point rises during the onset of fever?",
+    "o": [
+      "Sweating and skin flushing",
+      "Chills and shivering",
+      "Immediate vasodilation",
+      "Reduced heat production"
+    ],
+    "a": 1,
+    "e": "When the set point rises, the body perceives its existing temperature as too low. Vasoconstriction and shivering help raise body temperature, producing chills."
+  },
+  {
+    "q": "Which finding commonly occurs when a fever breaks and the hypothalamic set point returns toward normal?",
+    "o": [
+      "Severe shivering",
+      "Sweating and vasodilation",
+      "Reduced skin blood flow",
+      "Increased heat conservation"
+    ],
+    "a": 1,
+    "e": "As the set point returns to normal, the body attempts to lose excess heat through sweating and peripheral vasodilation."
+  },
+  {
+    "q": "Which method is an example of heat loss through radiation?",
+    "o": [
+      "Heat transfer from the body to cooler surrounding objects without direct contact",
+      "Heat loss through evaporation of sweat",
+      "Heat transfer through direct contact with a cold surface",
+      "Heat loss caused by moving air over wet skin"
+    ],
+    "a": 0,
+    "e": "Radiation is the transfer of heat from a warmer body to cooler surrounding objects without direct physical contact."
+  },
+  {
+    "q": "Which method of heat loss occurs when heat is transferred through direct contact with a cooler object?",
+    "o": [
+      "Radiation",
+      "Conduction",
+      "Evaporation",
+      "Metabolism"
+    ],
+    "a": 1,
+    "e": "Conduction is heat transfer through direct contact, such as when a person loses heat by touching a cold surface."
+  },
+  {
+    "q": "Which heat-loss mechanism involves the movement of air or water carrying heat away from the body?",
+    "o": [
+      "Conduction",
+      "Radiation",
+      "Convection",
+      "Insulation"
+    ],
+    "a": 2,
+    "e": "Convection occurs when moving air or water carries heat away from the body. A fan or breeze can increase convective heat loss."
+  },
+  {
+    "q": "Which process accounts for heat loss when sweat changes from liquid into vapor?",
+    "o": [
+      "Conduction",
+      "Evaporation",
+      "Radiation",
+      "Convection"
+    ],
+    "a": 1,
+    "e": "Evaporation removes heat from the skin as liquid sweat changes into vapor. High humidity can reduce this cooling effect."
+  },
+  {
+    "q": "Which group of people is particularly vulnerable to temperature regulation problems?",
+    "o": [
+      "Healthy young adults only",
+      "Infants and older adults",
+      "Only professional athletes",
+      "Only people living in cold climates"
+    ],
+    "a": 1,
+    "e": "Infants have immature temperature-regulation mechanisms, while older adults may have reduced physiological responses and difficulty sensing or responding to temperature changes."
+  },
+  {
+    "q": "Which nursing action is appropriate when caring for a client with fever who is experiencing chills?",
+    "o": [
+      "Apply ice directly to the skin",
+      "Provide comfort and a light covering while monitoring temperature",
+      "Force the client to exercise",
+      "Ignore the chills because they are harmless"
+    ],
+    "a": 0,
+    "e": "During chills, the client may feel cold because the hypothalamic set point has risen. Provide comfort, avoid excessive bundling, and monitor the temperature and clinical condition. Do not apply ice directly to the skin."
+  },
+  {
+    "q": "Which finding is most consistent with hypothermia?",
+    "o": [
+      "Core body temperature below 35°C",
+      "Core body temperature above 40°C",
+      "Increased sweating with warm skin",
+      "Persistent high fever"
+    ],
+    "a": 0,
+    "e": "Hypothermia is an unintended fall in core body temperature below 35°C. It can impair neurological, cardiovascular, and respiratory function."
+  },
+  {
+    "q": "Which intervention is appropriate for a client with suspected hypothermia?",
+    "o": [
+      "Remove wet clothing and begin appropriate gradual rewarming",
+      "Give an ice bath",
+      "Massage frostbitten areas vigorously",
+      "Expose the client to cold air"
+    ],
+    "a": 0,
+    "e": "Remove wet clothing, protect the client from further heat loss, and begin appropriate rewarming. Severe hypothermia requires urgent medical assessment and careful management."
+  },
+  {
+    "q": "Which condition is a medical emergency characterized by severe hyperthermia and central nervous system dysfunction?",
+    "o": [
+      "Mild fever",
+      "Heat stroke",
+      "Simple fatigue",
+      "Mild hypothermia"
+    ],
+    "a": 1,
+    "e": "Heat stroke is a life-threatening emergency involving severe heat-related illness and central nervous system dysfunction, such as confusion, seizures, or altered consciousness. Immediate cooling and emergency treatment are required."
+  },
+  {
+    "q": "Which finding is commonly associated with heat exhaustion?",
+    "o": [
+      "Severe CNS dysfunction as the defining feature",
+      "Heavy sweating, weakness, dizziness, and nausea",
+      "Core temperature below 35°C",
+      "Complete absence of perspiration in every case"
+    ],
+    "a": 1,
+    "e": "Heat exhaustion commonly causes heavy sweating, weakness, headache, dizziness, nausea, and dehydration. Altered mental status or other neurological dysfunction should raise concern for heat stroke."
+  },
+  {
+    "q": "Which nursing assessment is especially important when a client has an elevated body temperature?",
+    "o": [
+      "Temperature only",
+      "Temperature, pulse, respirations, hydration, and level of consciousness",
+      "Hair and nail growth",
+      "Visual acuity only"
+    ],
+    "a": 1,
+    "e": "Assess vital signs, hydration, skin condition, urine output, and mental status. These findings help identify complications and determine the client's response to treatment."
+  },
+  {
+    "q": "Why should fluid intake be encouraged when appropriate for a client experiencing fever?",
+    "o": [
+      "To increase heat production",
+      "To replace fluid lost through sweating and increased insensible water loss",
+      "To suppress all immune responses",
+      "To prevent the hypothalamus from functioning"
+    ],
+    "a": 1,
+    "e": "Fever can increase fluid loss through sweating and respiration. Replacing fluids, when not contraindicated, helps prevent dehydration."
+  },
+  {
+    "q": "Which measurement site is generally considered to provide a closer estimate of core temperature than an axillary measurement?",
+    "o": [
+      "Forehead skin surface only",
+      "Rectal measurement",
+      "Fingertip measurement",
+      "Palm measurement"
+    ],
+    "a": 1,
+    "e": "Rectal temperature generally reflects core temperature more closely than axillary temperature, although it has limitations and is not appropriate for every client."
+  },
+  {
+    "q": "Which action is appropriate when a client is experiencing heat-related illness?",
+    "o": [
+      "Move the client to a cooler environment and begin appropriate cooling",
+      "Encourage strenuous activity",
+      "Keep the client in direct sunlight",
+      "Give hot drinks to increase body temperature"
+    ],
+    "a": 1,
+    "e": "Move the client away from heat, remove excess clothing, and initiate appropriate cooling. Suspected heat stroke requires emergency medical services and rapid cooling."
+  },
+  {
+    "q": "Which factor can impair the body's ability to regulate temperature?",
+    "o": [
+      "Some medications and illnesses",
+      "Normal hydration only",
+      "A comfortable room temperature",
+      "Appropriate clothing"
+    ],
+    "a": 1,
+    "e": "Certain medications, neurological disorders, endocrine conditions, dehydration, and acute illness can interfere with normal thermoregulation."
+  },
+  {
+    "q": "Which cognitive function involves receiving, interpreting, and organizing information from the environment?",
+    "o": [
+      "Memory",
+      "Perception",
+      "Judgment",
+      "Language"
+    ],
+    "a": 1,
+    "e": "Perception is the process of organizing and interpreting sensory information to understand the environment."
+  },
+  {
+    "q": "Which part of the brain is primarily responsible for higher cognitive functions such as reasoning, planning, and problem-solving?",
+    "o": [
+      "Cerebral cortex",
+      "Medulla oblongata",
+      "Spinal cord",
+      "Cerebellum"
+    ],
+    "a": 0,
+    "e": "The cerebral cortex supports higher functions, including reasoning, planning, language, memory, and decision-making."
+  },
+  {
+    "q": "Which term refers to the ability to store and retrieve information?",
+    "o": [
+      "Attention",
+      "Memory",
+      "Perception",
+      "Orientation"
+    ],
+    "a": 1,
+    "e": "Memory is the ability to encode, store, retain, and retrieve information when needed."
+  },
+  {
+    "q": "Which type of memory temporarily holds a small amount of information for immediate use?",
+    "o": [
+      "Long-term memory",
+      "Sensory memory",
+      "Short-term memory",
+      "Procedural memory"
+    ],
+    "a": 2,
+    "e": "Short-term memory temporarily holds a limited amount of information. Working memory allows a person to actively use and manipulate that information."
+  },
+  {
+    "q": "Which cognitive process allows a person to concentrate on a particular stimulus while ignoring distractions?",
+    "o": [
+      "Attention",
+      "Amnesia",
+      "Agnosia",
+      "Aphasia"
+    ],
+    "a": 0,
+    "e": "Attention is the ability to focus mental resources on selected information or activities while filtering out competing stimuli."
+  },
+  {
+    "q": "Which assessment evaluates a client's awareness of person, place, time, and situation?",
+    "o": [
+      "Orientation",
+      "Reflexes",
+      "Muscle strength",
+      "Sensory acuity"
+    ],
+    "a": 0,
+    "e": "Orientation assessment checks whether the client recognizes who they are, where they are, the current time, and the circumstances or situation."
+  },
+  {
+    "q": "Which condition is characterized by an acute, often fluctuating disturbance in attention and awareness?",
+    "o": [
+      "Dementia",
+      "Chronic amnesia",
+      "Delirium",
+      "Normal aging"
+    ],
+    "a": 2,
+    "e": "Delirium develops relatively suddenly and often fluctuates. It is commonly caused by an underlying medical problem and may be reversible when the cause is treated."
+  },
+  {
+    "q": "Which condition typically develops gradually and causes progressive decline in memory and other cognitive abilities?",
+    "o": [
+      "Delirium",
+      "Dementia",
+      "Syncope",
+      "Acute confusion"
+    ],
+    "a": 1,
+    "e": "Dementia is a syndrome involving progressive decline in cognitive function that interferes with daily activities. Unlike delirium, it usually develops gradually."
+  },
+  {
+    "q": "Which finding is most characteristic of delirium rather than dementia?",
+    "o": [
+      "Sudden onset and fluctuating level of attention",
+      "Slow progressive decline over several years",
+      "Stable cognitive function throughout the day",
+      "Gradual loss of independent functioning only"
+    ],
+    "a": 0,
+    "e": "Delirium usually has an acute onset and fluctuating symptoms, especially impaired attention and awareness. Dementia generally progresses more gradually."
+  },
+  {
+    "q": "Which term describes the inability to recognize familiar objects despite adequate sensory function?",
+    "o": [
+      "Aphasia",
+      "Agnosia",
+      "Apraxia",
+      "Amnesia"
+    ],
+    "a": 1,
+    "e": "Agnosia is impaired recognition of familiar objects, people, or sounds despite adequate sensory input. It results from dysfunction in specific brain processing areas."
+  },
+  {
+    "q": "Which term refers to difficulty performing learned purposeful movements despite having the physical ability to do them?",
+    "o": [
+      "Aphasia",
+      "Apraxia",
+      "Agnosia",
+      "Dysarthria"
+    ],
+    "a": 1,
+    "e": "Apraxia is difficulty carrying out learned purposeful movements that cannot be explained by weakness, paralysis, or lack of understanding."
+  },
+  {
+    "q": "Which condition involves impairment of language production or comprehension?",
+    "o": [
+      "Agnosia",
+      "Aphasia",
+      "Apraxia",
+      "Ataxia"
+    ],
+    "a": 1,
+    "e": "Aphasia is a language disorder that may affect speaking, understanding, reading, or writing. It commonly follows damage to language-related brain areas."
+  },
+  {
+    "q": "Which assessment tool is commonly used to evaluate a client's level of consciousness through eye, verbal, and motor responses?",
+    "o": [
+      "Braden Scale",
+      "Glasgow Coma Scale",
+      "Morse Fall Scale",
+      "APGAR Score"
+    ],
+    "a": 1,
+    "e": "The Glasgow Coma Scale (GCS) assesses eye opening, verbal response, and motor response. The total score ranges from 3 to 15."
+  },
+  {
+    "q": "What is the highest possible score on the Glasgow Coma Scale?",
+    "o": [
+      "10",
+      "12",
+      "15",
+      "20"
+    ],
+    "a": 2,
+    "e": "The highest GCS score is 15, indicating the best possible responses in eye opening, verbal response, and motor response."
+  },
+  {
+    "q": "A client has a Glasgow Coma Scale score of 3. What does this indicate?",
+    "o": [
+      "Normal consciousness",
+      "Mild confusion",
+      "The lowest possible score and profound impairment of responsiveness",
+      "Moderate cognitive impairment"
+    ],
+    "a": 2,
+    "e": "A GCS score of 3 is the lowest possible score and indicates profound impairment of responsiveness. It requires urgent clinical assessment and airway evaluation."
+  },
+  {
+    "q": "Which brain system is particularly important in maintaining arousal and wakefulness?",
+    "o": [
+      "Limbic system only",
+      "Reticular Activating System",
+      "Basal ganglia only",
+      "Optic nerve"
+    ],
+    "a": 1,
+    "e": "The Reticular Activating System (RAS) is a network involved in maintaining alertness, arousal, and wakefulness."
+  },
+  {
+    "q": "Which nursing action is appropriate when assessing a client with altered cognition?",
+    "o": [
+      "Ask several complicated questions at once",
+      "Use clear, simple questions and allow time for responses",
+      "Assume the client cannot understand anything",
+      "Avoid assessing orientation"
+    ],
+    "a": 1,
+    "e": "Use simple, direct communication, ask one question at a time, and allow adequate response time. Assess the client's baseline and changes in cognition."
+  },
+  {
+    "q": "Which factor can contribute to an acute change in a client's cognitive status?",
+    "o": [
+      "Normal hair growth",
+      "Infection, medication effects, or metabolic disturbances",
+      "Stable vision only",
+      "Normal sleep habits alone"
+    ],
+    "a": 1,
+    "e": "Infection, medication toxicity, dehydration, hypoxia, and metabolic abnormalities can cause acute confusion or delirium, particularly in older adults."
+  },
+  {
+    "q": "Which intervention can help reduce confusion in a hospitalized client?",
+    "o": [
+      "Frequently changing the room environment",
+      "Providing clocks, calendars, familiar objects, and regular reorientation",
+      "Keeping the room completely dark all day",
+      "Avoiding communication with the client"
+    ],
+    "a": 1,
+    "e": "Clocks, calendars, familiar belongings, adequate lighting, and regular reorientation can help clients maintain awareness of their surroundings."
+  },
+  {
+    "q": "Which sensory deficit can contribute to confusion in an older adult?",
+    "o": [
+      "Improved hearing",
+      "Untreated hearing or visual impairment",
+      "Normal taste sensation",
+      "Normal skin sensation"
+    ],
+    "a": 1,
+    "e": "Uncorrected hearing and visual impairment can make communication and environmental interpretation difficult, contributing to apparent confusion."
+  },
+  {
+    "q": "Which statement about cognitive impairment and communication is correct?",
+    "o": [
+      "All clients with cognitive impairment are unable to communicate",
+      "Communication should be adapted to the client's abilities",
+      "Speaking loudly and rapidly always improves understanding",
+      "The nurse should avoid eye contact"
+    ],
+    "a": 1,
+    "e": "Communication should be individualized. Use an appropriate pace, simple language, a calm tone, and supportive nonverbal communication."
+  },
+  {
+    "q": "Which nursing action is most appropriate for a client with memory impairment?",
+    "o": [
+      "Give several instructions at once",
+      "Use reminders, routines, and written cues when appropriate",
+      "Frequently change the client's daily schedule",
+      "Avoid repeating information"
+    ],
+    "a": 1,
+    "e": "Consistent routines, written reminders, labels, and simple instructions can support independence and compensate for memory difficulties."
+  },
+  {
+    "q": "Why should nurses communicate with a client who has impaired consciousness?",
+    "o": [
+      "Because hearing is always completely absent",
+      "Because the client may retain some ability to hear and perceive communication",
+      "Because communication immediately restores consciousness",
+      "Because it replaces neurological assessment"
+    ],
+    "a": 1,
+    "e": "Some clients with impaired consciousness may retain auditory processing. Speak respectfully, explain care before procedures, and never assume the client cannot hear."
+  },
+  {
+    "q": "Which finding should be reported promptly when a client's cognitive status changes?",
+    "o": [
+      "A sudden change in attention, behavior, or level of consciousness",
+      "A stable preference for familiar food",
+      "Normal orientation unchanged from baseline",
+      "A long-standing learning preference"
+    ],
+    "a": 0,
+    "e": "A sudden change in cognition or consciousness may indicate delirium, stroke, hypoxia, infection, or another acute problem. Prompt assessment and reporting are essential."
+  },
+  {
+    "q": "Which nursing approach best supports a client experiencing cognitive impairment?",
+    "o": [
+      "Use a calm approach, maintain safety, and provide structured familiar routines",
+      "Argue with the client about incorrect memories",
+      "Restrict all social interaction",
+      "Give complex instructions without assistance"
+    ],
+    "a": 0,
+    "e": "A calm, respectful approach with familiar routines and a safe environment can reduce distress and support the client's remaining abilities."
+  },
+  {
+    "q": "Which phase of perioperative nursing care begins when the decision for surgery is made and ends when the client enters the operating room?",
+    "o": [
+      "Intraoperative phase",
+      "Preoperative phase",
+      "Postoperative phase",
+      "Recovery phase"
+    ],
+    "a": 0,
+    "e": "The preoperative phase begins when surgery is planned or decided and ends when the client is transferred to the operating room. It includes assessment, preparation, and education."
+  },
+  {
+    "q": "Which phase of perioperative care begins when the client enters the operating room and ends when the client is transferred to the recovery area?",
+    "o": [
+      "Preoperative phase",
+      "Intraoperative phase",
+      "Postoperative phase",
+      "Rehabilitation phase"
+    ],
+    "a": 1,
+    "e": "The intraoperative phase covers care during the surgical procedure, from entry into the operating room until transfer to the post-anesthesia care area."
+  },
+  {
+    "q": "Which phase of perioperative care begins when the client is admitted to the recovery area and continues until recovery from surgery?",
+    "o": [
+      "Preoperative phase",
+      "Intraoperative phase",
+      "Postoperative phase",
+      "Diagnostic phase"
+    ],
+    "a": 1,
+    "e": "The postoperative phase begins after surgery, usually in the Post-Anesthesia Care Unit (PACU), and continues through recovery and rehabilitation."
+  },
+  {
+    "q": "Which is a major purpose of the preoperative nursing assessment?",
+    "o": [
+      "Identify risks and establish baseline health information",
+      "Administer general anesthesia independently",
+      "Perform the surgical procedure",
+      "Determine the final surgical outcome"
+    ],
+    "a": 0,
+    "e": "The preoperative assessment identifies health risks, allergies, medications, previous surgical experiences, and baseline findings to support safe surgical care."
+  },
+  {
+    "q": "Which factor should the nurse assess because it can increase the risk of complications during surgery?",
+    "o": [
+      "Favorite color",
+      "Age, nutritional status, and existing medical conditions",
+      "Preferred television program",
+      "Hair length only"
+    ],
+    "a": 1,
+    "e": "Age, poor nutrition, chronic diseases, and other medical conditions can affect anesthesia, wound healing, and surgical outcomes."
+  },
+  {
+    "q": "Why is it important to verify the client's identity and surgical procedure before surgery?",
+    "o": [
+      "To reduce operating time only",
+      "To prevent wrong-patient, wrong-site, and wrong-procedure errors",
+      "To replace informed consent",
+      "To avoid documenting the procedure"
+    ],
+    "a": 1,
+    "e": "Identity and procedure verification are essential safety measures. They help prevent wrong-patient, wrong-site, and wrong-procedure surgery."
+  },
+  {
+    "q": "What is the main purpose of obtaining informed consent before surgery?",
+    "o": [
+      "Ensure the client understands the procedure, risks, benefits, and alternatives",
+      "Guarantee that no complications will occur",
+      "Transfer all responsibility to the nurse",
+      "Replace the preoperative assessment"
+    ],
+    "a": 0,
+    "e": "Informed consent supports the client's right to make an informed, voluntary decision after receiving appropriate information about the procedure, risks, benefits, and alternatives. The responsible practitioner explains the procedure; the nurse verifies and witnesses according to policy."
+  },
+  {
+    "q": "Which nursing action is appropriate when preparing a client for surgery?",
+    "o": [
+      "Verify required preoperative instructions and completion of the checklist",
+      "Allow the client to eat immediately before anesthesia",
+      "Ignore allergies if surgery is urgent",
+      "Remove all identification bands"
+    ],
+    "a": 0,
+    "e": "The nurse verifies the preoperative checklist, instructions, identity, allergies, consent status, investigations, and other requirements according to facility policy."
+  },
+  {
+    "q": "Why is the client's fasting status checked before anesthesia?",
+    "o": [
+      "To increase blood glucose",
+      "To reduce the risk of aspiration of stomach contents",
+      "To prevent all postoperative pain",
+      "To increase intestinal activity"
+    ],
+    "a": 1,
+    "e": "Fasting instructions help reduce the risk of regurgitation and aspiration during anesthesia. Follow the specific fasting orders and current institutional guidance."
+  },
+  {
+    "q": "Which assessment is especially important before administering a preoperative medication?",
+    "o": [
+      "Favorite food",
+      "Allergies, current medications, and vital signs",
+      "Clothing preference",
+      "Preferred sleeping position only"
+    ],
+    "a": 1,
+    "e": "Assess allergies, medications, vital signs, relevant medical history, and the prescribed medication's safety before administration."
+  },
+  {
+    "q": "Which is the primary purpose of the surgical time-out?",
+    "o": [
+      "Allow staff to leave the operating room",
+      "Confirm the correct patient, procedure, and surgical site immediately before the procedure",
+      "Record postoperative fluid intake",
+      "Replace the surgical consent process"
+    ],
+    "a": 1,
+    "e": "The surgical time-out is a final team verification of the patient's identity, planned procedure, and correct surgical site before incision."
+  },
+  {
+    "q": "Which position is commonly used for abdominal surgery when the client is lying flat on the back?",
+    "o": [
+      "Supine position",
+      "Prone position",
+      "Lithotomy position",
+      "Sims' position"
+    ],
+    "a": 0,
+    "e": "The supine position places the client flat on the back. It is commonly used for many abdominal and anterior surgical procedures."
+  },
+  {
+    "q": "Which position is commonly used for procedures involving the perineal or pelvic region?",
+    "o": [
+      "Prone position",
+      "Lithotomy position",
+      "Supine position",
+      "Trendelenburg position"
+    ],
+    "a": 1,
+    "e": "The lithotomy position involves lying on the back with hips and knees flexed and legs supported. It is commonly used for certain gynecological, urological, and perineal procedures."
+  },
+  {
+    "q": "Which position places the client lying face down?",
+    "o": [
+      "Supine",
+      "Prone",
+      "Lithotomy",
+      "Sims'"
+    ],
+    "a": 1,
+    "e": "The prone position places the client on the abdomen with the face turned to the side or supported appropriately. Pressure points and airway access must be protected."
+  },
+  {
+    "q": "What is the main responsibility of the circulating nurse during surgery?",
+    "o": [
+      "Maintain the sterile field by directly handling sterile instruments only",
+      "Coordinate care, document events, and maintain patient safety outside the sterile field",
+      "Perform the operation",
+      "Administer anesthesia without authorization"
+    ],
+    "a": 1,
+    "e": "The circulating nurse works outside the sterile field, coordinates operating-room activities, documents care, obtains supplies, and advocates for patient safety."
+  },
+  {
+    "q": "What is the main responsibility of the scrub nurse?",
+    "o": [
+      "Maintain the sterile field and pass instruments to the surgical team",
+      "Manage hospital billing",
+      "Transport clients to the ward only",
+      "Obtain consent independently"
+    ],
+    "a": 0,
+    "e": "The scrub nurse works within the sterile field, prepares instruments, maintains sterility, and passes instruments and supplies to the surgical team."
+  },
+  {
+    "q": "Which action helps prevent surgical site infection?",
+    "o": [
+      "Following surgical aseptic technique and appropriate skin preparation",
+      "Touching sterile equipment with unsterile gloves",
+      "Leaving contaminated instruments in the sterile field",
+      "Ignoring breaks in sterile technique"
+    ],
+    "a": 0,
+    "e": "Appropriate skin antisepsis, hand hygiene, sterile technique, and correct instrument handling help reduce surgical site infection risk."
+  },
+  {
+    "q": "Why are surgical counts performed?",
+    "o": [
+      "To estimate the length of the operation",
+      "To prevent retention of sponges, needles, and instruments inside the client",
+      "To calculate the client's blood pressure",
+      "To determine the type of anesthesia"
+    ],
+    "a": 0,
+    "e": "Surgical counts help ensure that sponges, sharps, and instruments are accounted for and are not unintentionally retained in the surgical site."
+  },
+  {
+    "q": "Which finding should be monitored closely in the immediate postoperative period?",
+    "o": [
+      "Airway patency, breathing, circulation, and level of consciousness",
+      "Hair growth",
+      "Long-term educational performance",
+      "Appetite preferences only"
+    ],
+    "a": 0,
+    "e": "Immediate postoperative assessment prioritizes airway, breathing, circulation, consciousness, vital signs, bleeding, pain, and other signs of complications."
+  },
+  {
+    "q": "What is the first priority when a postoperative client has signs of airway obstruction?",
+    "o": [
+      "Offer a full meal",
+      "Assess and maintain airway patency and obtain urgent assistance",
+      "Encourage the client to walk alone",
+      "Remove the monitoring equipment"
+    ],
+    "a": 0,
+    "e": "Airway obstruction can rapidly become life-threatening. Assess airway and breathing, call for assistance, and initiate appropriate emergency interventions."
+  },
+  {
+    "q": "Which action helps prevent postoperative respiratory complications?",
+    "o": [
+      "Encourage deep breathing, coughing, and incentive spirometry when appropriate",
+      "Keep the client immobile for several days",
+      "Avoid repositioning",
+      "Restrict all fluid intake without an order"
+    ],
+    "a": 0,
+    "e": "Deep breathing, coughing, appropriate positioning, and incentive spirometry help expand the lungs and reduce atelectasis and other respiratory complications."
+  },
+  {
+    "q": "Which intervention helps reduce the risk of postoperative deep vein thrombosis?",
+    "o": [
+      "Early ambulation and prescribed venous thromboembolism prevention measures",
+      "Prolonged immobility",
+      "Keeping the knees continuously flexed",
+      "Avoiding leg movement"
+    ],
+    "a": 0,
+    "e": "Early mobilization, leg exercises, prescribed compression devices, and anticoagulants when ordered can reduce the risk of venous thromboembolism."
+  },
+  {
+    "q": "Which finding may indicate postoperative hemorrhage?",
+    "o": [
+      "Increasing pulse rate, falling blood pressure, and excessive wound drainage",
+      "Improved appetite",
+      "Normal urine output and stable vital signs",
+      "Mild thirst alone"
+    ],
+    "a": 0,
+    "e": "Tachycardia, hypotension, pallor, weakness, and excessive bleeding or drainage may indicate hemorrhage and require urgent assessment."
+  },
+  {
+    "q": "Which nursing action is appropriate when assessing a postoperative wound?",
+    "o": [
+      "Inspect for redness, swelling, warmth, drainage, and wound separation",
+      "Remove all dressings without an order or indication",
+      "Ignore increasing pain",
+      "Apply nonsterile material to an open wound"
+    ],
+    "a": 0,
+    "e": "Assess the wound and surrounding skin for infection, bleeding, drainage, swelling, and dehiscence. Report concerning changes promptly."
+  },
+  {
+    "q": "Which list includes common postoperative complications?",
+    "o": [
+      "Shock, bleeding, wound infection, DVT, pulmonary embolism, respiratory problems, urinary retention, and reactions to anesthesia",
+      "Improved circulation, normal breathing, and normal wound healing only",
+      "Increased appetite, hair growth, and improved vision",
+      "Normal sleep, normal urination, and normal mobility only"
+    ],
+    "a": 0,
+    "e": "Common postoperative complications include shock, hemorrhage, infection, deep vein thrombosis (DVT), pulmonary embolism, respiratory problems, urinary retention, and adverse reactions to anesthesia."
+  },
+  {
+    "q": "How does the study guide define safety?",
+    "o": [
+      "A feeling of emotional calm during a storm",
+      "Protecting oneself from harm (such as mechanical injury); freedom from physical and psychological injury",
+      "Locking hospital doors only at night",
+      "A post-discharge billing review"
+    ],
+    "a": 1,
+    "e": "Safety means protection from harm and freedom from physical and psychological injury. It is a basic human need and an important nursing responsibility."
+  },
+  {
+    "q": "How does security differ from safety in the study guide?",
+    "o": [
+      "Security is an emotional state involving the perception that there is no risk of physical, psychological, or emotional harm (feeling safe)",
+      "Security means avoiding all physical exercise",
+      "Security applies only to medication dosing",
+      "Security is synonymous with wound healing"
+    ],
+    "a": 0,
+    "e": "Security refers to the feeling or perception of being protected from possible physical, psychological, or emotional harm."
+  },
+  {
+    "q": "What is emergency preparedness?",
+    "o": [
+      "Steps taken to stay safe before, during, and after an emergency or natural disaster",
+      "Filing insurance claims after a routine checkup",
+      "Scheduling elective surgeries a year ahead",
+      "Measuring body temperature twice daily"
+    ],
+    "a": 0,
+    "e": "Emergency preparedness involves planning and taking appropriate actions before, during, and after emergencies or disasters to reduce harm and protect lives."
+  },
+  {
+    "q": "Facility security plans include which three types of measures?",
+    "o": [
+      "Preventive, protective, and response",
+      "Diagnostic, curative, and palliative",
+      "Immediate, intermediate, and late",
+      "Verbal, written, and electronic"
+    ],
+    "a": 0,
+    "e": "Facility security plans commonly include preventive measures to reduce threats, protective measures to safeguard people and property, and response measures to manage incidents."
+  },
+  {
+    "q": "Which of the following is included among the 10 factors affecting safety?",
+    "o": [
+      "Age, lifestyle, sensory perception, and mobility",
+      "Blood type, shoe size, and eye color",
+      "Favorite season, hair length, and birth order",
+      "Room number, bed height, and meal tray color"
+    ],
+    "a": 0,
+    "e": "Age, lifestyle, sensory ability, and mobility influence how people recognize hazards and protect themselves from injury."
+  },
+  {
+    "q": "How can emotional state and psychological state affect safety?",
+    "o": [
+      "Depression and anger can alter hazard perception/risk-taking; stress can narrow attention span",
+      "Stress always widens peripheral vision and improves reflexes",
+      "Emotional state has no connection to safety",
+      "Anger prevents all accidental injuries"
+    ],
+    "a": 0,
+    "e": "Depression, anger, anxiety, and stress can affect judgment, attention, hazard recognition, and risk-taking behavior. These changes may increase the chance of injury."
+  },
+  {
+    "q": "Which item is listed under physical environmental hazards?",
+    "o": [
+      "Motor vehicle accidents, poison, falls, fire, and natural/man-made disasters",
+      "Elevated serum potassium",
+      "Low hemoglobin concentration",
+      "Sinus bradycardia"
+    ],
+    "a": 0,
+    "e": "Physical environmental hazards include falls, motor vehicle accidents, poisoning, fires, and natural or human-caused disasters."
+  },
+  {
+    "q": "Under the three types of accidents by causative agent (C-T-E), what does Client Behavior refer to?",
+    "o": [
+      "Accidents precipitated by the client's own actions/behavior, such as poisonings, burns, or self-inflicted cuts/bruises",
+      "Equipment power cord failure",
+      "Wrong medication dispensed by pharmacy",
+      "Sterile glove tear during surgery"
+    ],
+    "a": 0,
+    "e": "Client behavior-related accidents result from the client's own actions or behavior, such as accidental poisoning, burns, or self-inflicted injuries."
+  },
+  {
+    "q": "Which example illustrates an accident caused by a Therapeutic Procedure?",
+    "o": [
+      "A client tripping over their own shoelaces at home",
+      "A medication error, a fall during a transfer, contamination of sterile instruments/wounds, or improper nursing performance",
+      "A lightning strike hitting a hospital roof",
+      "A frayed electrical plug on a monitor"
+    ],
+    "a": 1,
+    "e": "Therapeutic procedure-related accidents occur during healthcare interventions. Examples include medication errors, unsafe transfers, contamination, and improper nursing procedures."
+  },
+  {
+    "q": "Which example illustrates an Equipment accident?",
+    "o": [
+      "Malfunction or improper use of medical equipment",
+      "A client deciding not to take oral pills",
+      "Emotional grief after bad news",
+      "Poor outdoor street lighting"
+    ],
+    "a": 0,
+    "e": "Equipment accidents may result from malfunction, defective equipment, or improper use of medical devices."
+  },
+  {
+    "q": "Which of the following are listed as potential occupational hazards for healthcare workers?",
+    "o": [
+      "Latex allergy, blood-borne pathogens, work-related musculoskeletal disorders, chemotherapeutic agents, environmental pollution, and workplace violence",
+      "None; healthcare settings carry zero occupational risk",
+      "Only sunburn from outdoor work",
+      "Only seasonal allergies"
+    ],
+    "a": 0,
+    "e": "Healthcare workers may be exposed to latex, blood-borne pathogens, hazardous drugs, environmental hazards, workplace violence, and musculoskeletal injuries from physical work."
+  },
+  {
+    "q": "During patient-centered safety assessment, what should the nurse evaluate?",
+    "o": [
+      "Client's perception of risks, healthcare setting concerns, ability/knowledge to adapt to risks, past accidents, immediate environment, developmental status, health/underlying conditions, and medication reconciliation on admission and discharge",
+      "Only the client's family tree",
+      "Only future vacation plans",
+      "Only hair styling preferences"
+    ],
+    "a": 0,
+    "e": "A patient-centered assessment includes perceived risks, previous accidents, environment, developmental level, health conditions, ability to respond to hazards, and medication reconciliation."
+  },
+  {
+    "q": "When must a fall risk assessment be completed at a minimum?",
+    "o": [
+      "On admission, following a change in condition, after a fall, and when transferred",
+      "Once a year only",
+      "Only at discharge and never on admission",
+      "Only when a family member requests it"
+    ],
+    "a": 0,
+    "e": "Fall risk should be assessed on admission, after a change in condition, following a fall, and when the client is transferred. Follow facility policy for additional assessments."
+  },
+  {
+    "q": "Which items are part of environmental hazard checks?",
+    "o": [
+      "Indoor/outdoor lighting, presence of safety devices, furniture barriers, flooring condition, kitchen/bathroom safety, and home walk-through",
+      "Only checking the client's pulse rate",
+      "Only reviewing laboratory electrolyte values",
+      "Only ordering physical therapy"
+    ],
+    "a": 0,
+    "e": "Environmental assessment includes lighting, floor condition, obstacles, safety devices, and hazards in areas such as kitchens and bathrooms. A home walk-through can identify risks."
+  },
+  {
+    "q": "Which diagnosis is among the seven safety nursing diagnoses in the study guide?",
+    "o": [
+      "Risk for falls",
+      "Ineffective airway clearance",
+      "Activity intolerance",
+      "Constipation"
+    ],
+    "a": 0,
+    "e": "Risk for falls is a safety-related nursing diagnosis used when client characteristics or environmental factors increase the likelihood of falling."
+  },
+  {
+    "q": "Which additional diagnoses belong to the seven safety nursing diagnoses?",
+    "o": [
+      "Impaired home maintenance, risk for injury, deficient knowledge, risk for poisoning, risk for suffocation, and risk for trauma",
+      "Hyperthermia, hypothermia, and insomnia",
+      "Acute confusion and chronic confusion only",
+      "Hemorrhage and shock"
+    ],
+    "a": 0,
+    "e": "The study guide lists impaired home maintenance, risk for injury, deficient knowledge, risk for poisoning, risk for suffocation, and risk for trauma alongside risk for falls."
+  },
+  {
+    "q": "Why must nurses always identify accurate related/contributing factors when selecting safety nursing diagnoses?",
+    "o": [
+      "To avoid unsafe care and tailor interventions to actual risks",
+      "To increase chart length without changing care",
+      "Because diagnoses do not require clinical reasoning",
+      "To replace patient assessments"
+    ],
+    "a": 0,
+    "e": "Accurate contributing factors help nurses select appropriate interventions that address the client's actual risks rather than relying on assumptions."
+  },
+  {
+    "q": "Goals in safety planning should be measurable, realistic, and tailored to:",
+    "o": [
+      "Risk severity, developmental stage, health level, lifestyle, culture, and available resources",
+      "A single standard template for every client regardless of age or risk",
+      "Hospital budget alone",
+      "Nursing shift preferences"
+    ],
+    "a": 0,
+    "e": "Safety goals should be individualized according to the client's risks, developmental stage, health, lifestyle, culture, and available support or resources."
+  },
+  {
+    "q": "Which set of safety priorities belongs in implementation?",
+    "o": [
+      "Verify patient ID and allergies, keep environment uncluttered, explain call light use, and apply fall protocols",
+      "Dim all lights and place clutter near walkways",
+      "Skip allergy checks if the patient looks calm",
+      "Hide the call light to encourage independence"
+    ],
+    "a": 0,
+    "e": "Implementation includes confirming identity and allergies, maintaining a clear environment, ensuring the call light is accessible, and following fall-prevention procedures."
+  },
+  {
+    "q": "During evaluation of safety care, what does the nurse verify?",
+    "o": [
+      "Safe environment, met expectations, safety knowledge, injury-free status, and any ongoing support needs such as home care, PT, counseling, or further teaching",
+      "Only whether the bedsheet was tucked tightly",
+      "Only whether the TV remote worked",
+      "Only the client's birth weight"
+    ],
+    "a": 0,
+    "e": "Evaluation determines whether safety goals were achieved, the client remains free from injury, and further teaching or support such as home care or physical therapy is needed."
+  },
+  {
+    "q": "How does knowledge affect a client's safety?",
+    "o": [
+      "Understanding medications, procedures, and safety precautions helps prevent injury; lack of knowledge increases risk",
+      "Knowledge has no effect on injury prevention",
+      "More knowledge always increases fall risk",
+      "Only healthcare workers need safety knowledge"
+    ],
+    "a": 0,
+    "e": "Knowledge helps clients recognize hazards, understand medication instructions, follow precautions, and participate safely in their care."
+  },
+  {
+    "q": "How can ability to communicate influence safety?",
+    "o": [
+      "Hearing, concentration, attentiveness, and responsiveness affect how well a client perceives warnings and follows safety instructions",
+      "Communication only matters during discharge paperwork",
+      "Deafness or inattentiveness never changes hazard risk",
+      "Communication only affects visitors"
+    ],
+    "a": 0,
+    "e": "Hearing, attention, understanding, and responsiveness influence a client's ability to recognize warnings, communicate needs, and follow safety instructions. Communication should be adapted to individual needs."
+  },
+  {
+    "q": "How can occupation, social behavior, and environment impact safety?",
+    "o": [
+      "Long work hours, chemicals, loud noise, helmet/seatbelt use, substance abuse, crime, violence, and pollution can all affect safety",
+      "Only indoor office work affects safety",
+      "Substance use and lack of seatbelts reduce injury risk",
+      "Noise and pollution are irrelevant to safety"
+    ],
+    "a": 0,
+    "e": "Work conditions, chemical exposure, noise, protective equipment use, substance use, violence, crime, and pollution can all influence exposure to injury and illness."
+  },
+  {
+    "q": "A client with impaired mobility and depression is at heightened risk particularly for:",
+    "o": [
+      "Falls and altered hazard perception/risk-taking",
+      "Instantaneous bone fusion",
+      "Hyperthyroidism",
+      "Bradycardia from cold exposure"
+    ],
+    "a": 0,
+    "e": "Impaired mobility increases fall risk. Depression may affect concentration, motivation, and risk perception, making individualized safety assessment important."
+  },
+  {
+    "q": "Which statement best summarizes safe environment nursing care across settings?",
+    "o": [
+      "Safety is a basic need of all clients in any setting, a major nursing responsibility, and positively linked to health promotion and illness prevention",
+      "Safety is optional in home settings",
+      "Safety is solely the responsibility of security guards",
+      "Safety only applies to surgical patients"
+    ],
+    "a": 0,
+    "e": "Safety is a basic need in hospitals, homes, and community settings. Nurses promote health and prevent illness and injury by identifying risks and maintaining safe environments."
+  }
+]
