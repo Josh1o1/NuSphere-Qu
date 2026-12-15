@@ -1,0 +1,391 @@
+[
+ {
+  "q": "MATCHING — Factors affecting day-to-day life of PWDs: Significant relationships with significant persons",
+  "o": [
+   "Economic factor",
+   "Family factors",
+   "Political factors",
+   "Factor related to the person",
+   "Factors related to the disability (acquired/congenital)"
+  ],
+  "a": 1,
+  "e": "Correct match: B. Family factors."
+ },
+ {
+  "q": "MATCHING — Factors affecting day-to-day life of PWDs: Personal resources, mental constructs and cognition",
+  "o": [
+   "Economic factor",
+   "Family factors",
+   "Political factors",
+   "Factor related to the person",
+   "Factors related to the disability (acquired/congenital)"
+  ],
+  "a": 3,
+  "e": "Correct match: D. Factor related to the person."
+ },
+ {
+  "q": "MATCHING — Factors affecting day-to-day life of PWDs: The way health care is financed, and job accommodations",
+  "o": [
+   "Economic factor",
+   "Family factors",
+   "Political factors",
+   "Factor related to the person",
+   "Factors related to the disability (acquired/congenital)"
+  ],
+  "a": 2,
+  "e": "Correct match: C. Political factors."
+ },
+ {
+  "q": "MATCHING — Factors affecting day-to-day life of PWDs: Means to treat pathology and fulfill necessary needs",
+  "o": [
+   "Economic factor",
+   "Family factors",
+   "Political factors",
+   "Factor related to the person",
+   "Factors related to the disability (acquired/congenital)"
+  ],
+  "a": 0,
+  "e": "Correct match: A. Economic factor."
+ },
+ {
+  "q": "MATCHING — Factors affecting day-to-day life of PWDs: Factors related to acquired or congenital disabilities",
+  "o": [
+   "Economic factor",
+   "Family factors",
+   "Political factors",
+   "Factor related to the person",
+   "Factors related to the disability (acquired/congenital)"
+  ],
+  "a": 4,
+  "e": "Correct match: E. Factors related to the disability (acquired/congenital)."
+ },
+ {
+  "q": "MATCHING — Environmental modification for PWDs: Voice amplifier",
+  "o": [
+   "Accessibility features",
+   "Accessibility of infrastructure elements",
+   "Communication aid",
+   "Differential use of personnel",
+   "Job accommodations",
+   "Mobility"
+  ],
+  "a": 2,
+  "e": "Correct match: C. Communication aid."
+ },
+ {
+  "q": "MATCHING — Environmental modification for PWDs: Building-up handle",
+  "o": [
+   "Accessibility features",
+   "Accessibility of infrastructure elements",
+   "Communication aid",
+   "Differential use of personnel",
+   "Job accommodations",
+   "Mobility"
+  ],
+  "a": 0,
+  "e": "Correct match: A. Accessibility features. Could also be read as Job accommodation (adaptive equipment); Accessibility features is the best fit."
+ },
+ {
+  "q": "MATCHING — Environmental modification for PWDs: Wider doors",
+  "o": [
+   "Accessibility features",
+   "Accessibility of infrastructure elements",
+   "Communication aid",
+   "Differential use of personnel",
+   "Job accommodations",
+   "Mobility"
+  ],
+  "a": 1,
+  "e": "Correct match: B. Accessibility of infrastructure elements."
+ },
+ {
+  "q": "MATCHING — Environmental modification for PWDs: Canes",
+  "o": [
+   "Accessibility features",
+   "Accessibility of infrastructure elements",
+   "Communication aid",
+   "Differential use of personnel",
+   "Job accommodations",
+   "Mobility"
+  ],
+  "a": 5,
+  "e": "Correct match: F. Mobility."
+ },
+ {
+  "q": "MATCHING — Environmental modification for PWDs: Note taker",
+  "o": [
+   "Accessibility features",
+   "Accessibility of infrastructure elements",
+   "Communication aid",
+   "Differential use of personnel",
+   "Job accommodations",
+   "Mobility"
+  ],
+  "a": 3,
+  "e": "Correct match: D. Differential use of personnel."
+ },
+ {
+  "q": "MATCHING — Employment programs: Supported employment",
+  "o": [
+   "Provides financial assistance to employers who hire PWDs",
+   "Organization required to employ 5% PWDs",
+   "A business with social objectives that serve its primary purpose",
+   "Helping people with significant disabilities enter the labour force",
+   "Government gives limited-time financial help to any employer who hires a PWD",
+   "Networking job seekers with disabilities and employers",
+   "An adjustment to a job or work environment so a PWD can do their duties",
+   "Training environment specially designed for limitations arising from disability"
+  ],
+  "a": 3,
+  "e": "Correct match: D. Helping people with significant disabilities enter the labour force."
+ },
+ {
+  "q": "MATCHING — Employment programs: Workplace Accommodation Schemes",
+  "o": [
+   "Provides financial assistance to employers who hire PWDs",
+   "Organization required to employ 5% PWDs",
+   "A business with social objectives that serve its primary purpose",
+   "Helping people with significant disabilities enter the labour force",
+   "Government gives limited-time financial help to any employer who hires a PWD",
+   "Networking job seekers with disabilities and employers",
+   "An adjustment to a job or work environment so a PWD can do their duties",
+   "Training environment specially designed for limitations arising from disability"
+  ],
+  "a": 0,
+  "e": "Correct match: A. Provides financial assistance to employers who hire PWDs. G is the other possible reading; the scheme funds accommodations."
+ },
+ {
+  "q": "MATCHING — Employment programs: Sheltered workshops",
+  "o": [
+   "Provides financial assistance to employers who hire PWDs",
+   "Organization required to employ 5% PWDs",
+   "A business with social objectives that serve its primary purpose",
+   "Helping people with significant disabilities enter the labour force",
+   "Government gives limited-time financial help to any employer who hires a PWD",
+   "Networking job seekers with disabilities and employers",
+   "An adjustment to a job or work environment so a PWD can do their duties",
+   "Training environment specially designed for limitations arising from disability"
+  ],
+  "a": 7,
+  "e": "Correct match: H. Training environment specially designed for limitations arising from disability."
+ },
+ {
+  "q": "MATCHING — Employment programs: Social enterprises",
+  "o": [
+   "Provides financial assistance to employers who hire PWDs",
+   "Organization required to employ 5% PWDs",
+   "A business with social objectives that serve its primary purpose",
+   "Helping people with significant disabilities enter the labour force",
+   "Government gives limited-time financial help to any employer who hires a PWD",
+   "Networking job seekers with disabilities and employers",
+   "An adjustment to a job or work environment so a PWD can do their duties",
+   "Training environment specially designed for limitations arising from disability"
+  ],
+  "a": 2,
+  "e": "Correct match: C. A business with social objectives that serve its primary purpose."
+ },
+ {
+  "q": "MATCHING — Employment programs: Quota systems",
+  "o": [
+   "Provides financial assistance to employers who hire PWDs",
+   "Organization required to employ 5% PWDs",
+   "A business with social objectives that serve its primary purpose",
+   "Helping people with significant disabilities enter the labour force",
+   "Government gives limited-time financial help to any employer who hires a PWD",
+   "Networking job seekers with disabilities and employers",
+   "An adjustment to a job or work environment so a PWD can do their duties",
+   "Training environment specially designed for limitations arising from disability"
+  ],
+  "a": 1,
+  "e": "Correct match: B. Organization required to employ 5% PWDs."
+ },
+ {
+  "q": "MATCHING — Employment programs: Wage subsidies",
+  "o": [
+   "Provides financial assistance to employers who hire PWDs",
+   "Organization required to employ 5% PWDs",
+   "A business with social objectives that serve its primary purpose",
+   "Helping people with significant disabilities enter the labour force",
+   "Government gives limited-time financial help to any employer who hires a PWD",
+   "Networking job seekers with disabilities and employers",
+   "An adjustment to a job or work environment so a PWD can do their duties",
+   "Training environment specially designed for limitations arising from disability"
+  ],
+  "a": 4,
+  "e": "Correct match: E. Government gives limited-time financial help to any employer who hires a PWD."
+ },
+ {
+  "q": "MATCHING — Characteristics of an inclusive community: Brings people and organizations together to work together",
+  "o": [
+   "Equitable",
+   "Accessible",
+   "Cooperative",
+   "Participatory",
+   "Invested",
+   "Safe"
+  ],
+  "a": 2,
+  "e": "Correct match: C. Cooperative."
+ },
+ {
+  "q": "MATCHING — Characteristics of an inclusive community: Public and private sectors commit resources to the whole community’s well-being",
+  "o": [
+   "Equitable",
+   "Accessible",
+   "Cooperative",
+   "Participatory",
+   "Invested",
+   "Safe"
+  ],
+  "a": 4,
+  "e": "Correct match: E. Invested."
+ },
+ {
+  "q": "MATCHING — Characteristics of an inclusive community: Everyone can live decently and develop their capacities",
+  "o": [
+   "Equitable",
+   "Accessible",
+   "Cooperative",
+   "Participatory",
+   "Invested",
+   "Safe"
+  ],
+  "a": 0,
+  "e": "Correct match: A. Equitable."
+ },
+ {
+  "q": "MATCHING — Characteristics of an inclusive community: Readily available supports and services for social, health and developmental needs",
+  "o": [
+   "Equitable",
+   "Accessible",
+   "Cooperative",
+   "Participatory",
+   "Invested",
+   "Safe"
+  ],
+  "a": 1,
+  "e": "Correct match: B. Accessible."
+ },
+ {
+  "q": "MATCHING — Characteristics of an inclusive community: Ensures individual and community security so no one feels at risk",
+  "o": [
+   "Equitable",
+   "Accessible",
+   "Cooperative",
+   "Participatory",
+   "Invested",
+   "Safe"
+  ],
+  "a": 5,
+  "e": "Correct match: F. Safe."
+ },
+ {
+  "q": "MATCHING — Characteristics of an inclusive community: Involves all members in planning and decision-making",
+  "o": [
+   "Equitable",
+   "Accessible",
+   "Cooperative",
+   "Participatory",
+   "Invested",
+   "Safe"
+  ],
+  "a": 3,
+  "e": "Correct match: D. Participatory."
+ },
+ {
+  "q": "MATCHING — Identity terms: The physical characteristics of a person",
+  "o": [
+   "Ethnicity",
+   "Gender",
+   "Race",
+   "Sex",
+   "Violence"
+  ],
+  "a": 2,
+  "e": "Correct match: C. Race."
+ },
+ {
+  "q": "MATCHING — Identity terms: A social science construct",
+  "o": [
+   "Ethnicity",
+   "Gender",
+   "Race",
+   "Sex",
+   "Violence"
+  ],
+  "a": 0,
+  "e": "Correct match: A. Ethnicity."
+ },
+ {
+  "q": "MATCHING — Identity terms: An individual’s concept of themselves",
+  "o": [
+   "Ethnicity",
+   "Gender",
+   "Race",
+   "Sex",
+   "Violence"
+  ],
+  "a": 1,
+  "e": "Correct match: B. Gender."
+ },
+ {
+  "q": "MATCHING — Identity terms: The genitalia and genetic differences",
+  "o": [
+   "Ethnicity",
+   "Gender",
+   "Race",
+   "Sex",
+   "Violence"
+  ],
+  "a": 3,
+  "e": "Correct match: D. Sex."
+ },
+ {
+  "q": "MATCHING — Inclusive leadership behaviors: Stand up for what you believe is right",
+  "o": [
+   "Accountability",
+   "Courage",
+   "Empowerment",
+   "Humility",
+   "Training"
+  ],
+  "a": 1,
+  "e": "Correct match: B. Courage."
+ },
+ {
+  "q": "MATCHING — Inclusive leadership behaviors: Enable team members to come up with new ideas",
+  "o": [
+   "Accountability",
+   "Courage",
+   "Empowerment",
+   "Humility",
+   "Training"
+  ],
+  "a": 2,
+  "e": "Correct match: C. Empowerment."
+ },
+ {
+  "q": "MATCHING — Inclusive leadership behaviors: Admit mistakes, learn from criticism and other points of view",
+  "o": [
+   "Accountability",
+   "Courage",
+   "Empowerment",
+   "Humility",
+   "Training"
+  ],
+  "a": 3,
+  "e": "Correct match: D. Humility."
+ },
+ {
+  "q": "MATCHING — Inclusive leadership behaviors: Show confidence in team members",
+  "o": [
+   "Accountability",
+   "Courage",
+   "Empowerment",
+   "Humility",
+   "Training"
+  ],
+  "a": 0,
+  "e": "Correct match: A. Accountability."
+ }
+]

@@ -109,11 +109,32 @@ const library = [
                 count: 40
               },
 {
-                name: 'Final Exam — All Question Types',
+                name: 'Part I — True / False',
                 subjectName: 'Inclusiveness',
-                description: 'Inclusiveness final exam — 165 questions: true/false, matching, multiple choice and short answer.',
-                file: 'subjects/year-2/semester-1/inclusiveness/final-exam-practice/questions.json',
-                count: 165
+                description: 'Inclusiveness final exam — 50 true/false questions.',
+                file: 'subjects/year-2/semester-1/inclusiveness/final-exam-true-false/questions.json',
+                count: 50
+              },
+{
+                name: 'Part II — Matching',
+                subjectName: 'Inclusiveness',
+                description: 'Inclusiveness final exam — 30 matching questions.',
+                file: 'subjects/year-2/semester-1/inclusiveness/final-exam-matching/questions.json',
+                count: 30
+              },
+{
+                name: 'Part III — Multiple Choice',
+                subjectName: 'Inclusiveness',
+                description: 'Inclusiveness final exam — 75 multiple-choice questions.',
+                file: 'subjects/year-2/semester-1/inclusiveness/final-exam-multiple-choice/questions.json',
+                count: 75
+              },
+{
+                name: 'Part IV — Short Answer',
+                subjectName: 'Inclusiveness',
+                description: 'Inclusiveness final exam — 10 short-answer questions.',
+                file: 'subjects/year-2/semester-1/inclusiveness/final-exam-short-answer/questions.json',
+                count: 10
               }
             ]
           }) : name === 'Fundamental II' ? ({

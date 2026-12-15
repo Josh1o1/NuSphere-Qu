@@ -1,0 +1,502 @@
+[
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: There is a legal foundation to provide different services for people with disabilities in isolated ways.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Presence is the existence of people with disabilities across a range of social settings.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Rehabilitation services are one of the best practices to improve the health condition of PWDs.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Peace emanates from mutual understanding and a positive relationship among individuals.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Parents could be an enabling or a disabling factor for their children with impairments.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Inclusion is the first practice in combating diversity and celebration of discrimination.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Exclusionary educational practices brought greater success and socialization for PWDs.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Ethiopians’ indigenous inclusive practices can provide many lessons for all people of the world.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Establishing an inclusive society is the target of inclusive education and practices.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: What makes people disabled is the social and physical environment rather than the impairment itself.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Inclusiveness, democracy and peace are directly or indirectly interwoven concepts.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: The goal of inclusiveness is to build a diversified and discriminated society.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: An inclusive culture involves the integration of varied people into a workplace/industry.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: If people with disabilities blame their disability, they are more likely to embrace it.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: People with hearing impairment face more challenges than visual impairment in rural Ethiopia.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Economically advantaged people with disability are more susceptible to acquiring pathologies.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Families from developing countries often tend to be enabling factors for people with disabilities.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: The amount of disability a person experiences depends on the potential disabling condition and the environment they live in.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: A characteristic of an inclusive community is engaging citizens in decision-making processes.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Addressing inclusive barriers to healthcare may involve assessing and improving existing policies.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: People with disabilities always need help to accomplish everyday activities.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: People with disabilities should be treated differently from other patients.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Inclusive education assumes that we should change the child to fit the education system.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: The economic status of an individual may have a greater impact than the status of the community.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Inclusive education is less costly than special needs education.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Disability compensation programs create disincentives to return to work for persons with disabilities.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: A patient who has been in bed for a long time will not benefit from a rehabilitation program.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: The poor health condition of persons with disabilities is necessarily related to the disability.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Inclusive education is all about meeting one student’s needs at the expense of others.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Newly disabled patients adapt as easily as people who have lived with their disability a long time.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Like inclusion, segregation provides opportunities for students with specific learning disabilities to be educated with same-age peers.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: The intensity of a disability’s impact depends solely on the nature and severity of the impairment.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Inclusion is a process of addressing and responding to the uniformity of needs of all persons.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: One of the core values of inclusiveness is weakening diversity and strengthening unity.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Inclusion celebrates differences and respects values of difference.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Ethiopians have many good indigenous inclusiveness values.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Inclusion creates more opportunities to learn new ways to teach different kinds of students.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: An individual with acquired disability can be a better fit than one with congenital disability.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Inclusion goes beyond education.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Farming activities for people with hearing impairment enable professional work.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Inclusive education is a better fit for people with disability than without disability.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Inclusion enables responding to diversity as a resource and as a problem.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: In inclusive settings, people will develop appropriate models of behavior.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Inclusive education is just about a specific group.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Inclusion practice is the offensiveness of diversity and appreciating discrimination and inequality.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: An inclusive community gives full access to resources and equal treatment to its members.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: An inclusive culture is the ideas, customs and social behavior of a particular people or society.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Inclusive education perceives people of marginalized groups as key resources.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Social exclusion is an integral part of inclusive development.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: One characteristic of an inclusive environment is promoting anti-social behaviors.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False."
+ }
+]
