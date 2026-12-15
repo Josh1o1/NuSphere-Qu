@@ -93,51 +93,12 @@ const library = [
                 count: 40
               }
             ]
-          }) : name === 'Inclusiveness' ? ({
-            type: 'subject',
-            id: `year-2-subject-${index + 1}`,
-            name,
-            description: 'Disability and Vulnerability — Chapter One.',
-            icon: 'Ⅱ',
-            ready: true,
-            collections: [
-              {
-                name: 'Chapter One — Understanding Disability and Vulnerability',
-                subjectName: 'Inclusiveness',
-                description: 'Inclusiveness Chapter One — 40 questions. Source: Chapter One.pptx.',
-                file: 'subjects/year-2/semester-1/inclusiveness/chapter-one/questions.json',
-                count: 40
-              },
-{
-                name: 'Part I — True / False',
-                subjectName: 'Inclusiveness',
-                description: 'Inclusiveness final exam — 50 true/false questions.',
-                file: 'subjects/year-2/semester-1/inclusiveness/final-exam-true-false/questions.json',
-                count: 50
-              },
-{
-                name: 'Part II — Matching',
-                subjectName: 'Inclusiveness',
-                description: 'Inclusiveness final exam — 30 matching questions.',
-                file: 'subjects/year-2/semester-1/inclusiveness/final-exam-matching/questions.json',
-                count: 30
-              },
-{
-                name: 'Part III — Multiple Choice',
-                subjectName: 'Inclusiveness',
-                description: 'Inclusiveness final exam — 75 multiple-choice questions.',
-                file: 'subjects/year-2/semester-1/inclusiveness/final-exam-multiple-choice/questions.json',
-                count: 75
-              },
-{
-                name: 'Part IV — Short Answer',
-                subjectName: 'Inclusiveness',
-                description: 'Inclusiveness final exam — 10 short-answer questions.',
-                file: 'subjects/year-2/semester-1/inclusiveness/final-exam-short-answer/questions.json',
-                count: 10
-              }
-            ]
-          }) : name === 'Fundamental II' ? ({
+          }) : name === 'Inclusiveness' ? ({type:"folder",id:`year-2-subject-${index + 1}`,name,description:"Chapter One and the Final Exam.",icon:"Ⅱ",children:[{type:"subject",id:"inclusiveness-chapter-one",name:"Chapter One",description:"Understanding Disability and Vulnerability — 40 questions.",icon:"Ⅰ",ready:true,collections:[{name:"Chapter One — Understanding Disability and Vulnerability",subjectName:"Inclusiveness",description:"Inclusiveness Chapter One — 40 questions. Source: Chapter One.pptx.",file:"subjects/year-2/semester-1/inclusiveness/chapter-one/questions.json",count:40}]},{type:"subject",id:"inclusiveness-final-exam",name:"Final Exam",description:"True / False, Matching, Multiple Choice and Short Answer — 165 questions.",icon:"✦",ready:true,collections:[
+{name:"Part I — True / False",subjectName:"Inclusiveness",description:"Inclusiveness final exam — 50 true/false questions.",file:"subjects/year-2/semester-1/inclusiveness/final-exam-true-false/questions.json",count:50},
+{name:"Part II — Matching",subjectName:"Inclusiveness",description:"Inclusiveness final exam — 30 matching questions.",file:"subjects/year-2/semester-1/inclusiveness/final-exam-matching/questions.json",count:30},
+{name:"Part III — Multiple Choice",subjectName:"Inclusiveness",description:"Inclusiveness final exam — 75 multiple-choice questions.",file:"subjects/year-2/semester-1/inclusiveness/final-exam-multiple-choice/questions.json",count:75},
+{name:"Part IV — Short Answer",subjectName:"Inclusiveness",description:"Inclusiveness final exam — 10 short-answer questions.",file:"subjects/year-2/semester-1/inclusiveness/final-exam-short-answer/questions.json",count:10}
+]}]}) : name === 'Fundamental II' ? ({
             type: 'subject',
             id: `year-2-subject-${index + 1}`,
             name,

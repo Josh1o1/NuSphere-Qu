@@ -37,3 +37,5 @@ textarea,.short-response{border-radius:14px!important}
 body.dark-theme{--bg:#0b110f;--paper:#131b17;--ink:#ede9dc;--muted:#8d9a91;--green:#86caa8;--soft:#1a2a22;--line:#233129;--red:#e58173;--gold:#d2ad66;--glow:#86caa81f;color-scheme:dark}
 
 /*fix1*/.quiz-top{gap:14px;flex-wrap:wrap}.back{white-space:nowrap}.quiz-top .small-label{flex:1;text-align:right;min-width:60%}
+
+/*fix2*/.quiz-top .small-label{font-size:8px;letter-spacing:1.1px;white-space:normal;line-height:1.5}

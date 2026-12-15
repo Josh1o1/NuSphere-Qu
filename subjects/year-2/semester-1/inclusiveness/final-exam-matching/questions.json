@@ -1,6 +1,6 @@
 [
  {
-  "q": "MATCHING — Factors affecting day-to-day life of PWDs: Significant relationships with significant persons",
+  "q": "Match: Significant relationships with significant persons",
   "o": [
    "Economic factor",
    "Family factors",
@@ -9,10 +9,10 @@
    "Factors related to the disability (acquired/congenital)"
   ],
   "a": 1,
-  "e": "Correct match: B. Family factors."
+  "e": "Set: Factors affecting day-to-day life of PWDs. Correct match: B. Family factors."
  },
  {
-  "q": "MATCHING — Factors affecting day-to-day life of PWDs: Personal resources, mental constructs and cognition",
+  "q": "Match: Personal resources, mental constructs and cognition",
   "o": [
    "Economic factor",
    "Family factors",
@@ -21,10 +21,10 @@
    "Factors related to the disability (acquired/congenital)"
   ],
   "a": 3,
-  "e": "Correct match: D. Factor related to the person."
+  "e": "Set: Factors affecting day-to-day life of PWDs. Correct match: D. Factor related to the person."
  },
  {
-  "q": "MATCHING — Factors affecting day-to-day life of PWDs: The way health care is financed, and job accommodations",
+  "q": "Match: The way health care is financed, and job accommodations",
   "o": [
    "Economic factor",
    "Family factors",
@@ -33,10 +33,10 @@
    "Factors related to the disability (acquired/congenital)"
   ],
   "a": 2,
-  "e": "Correct match: C. Political factors."
+  "e": "Set: Factors affecting day-to-day life of PWDs. Correct match: C. Political factors."
  },
  {
-  "q": "MATCHING — Factors affecting day-to-day life of PWDs: Means to treat pathology and fulfill necessary needs",
+  "q": "Match: Means to treat pathology and fulfill necessary needs",
   "o": [
    "Economic factor",
    "Family factors",
@@ -45,10 +45,10 @@
    "Factors related to the disability (acquired/congenital)"
   ],
   "a": 0,
-  "e": "Correct match: A. Economic factor."
+  "e": "Set: Factors affecting day-to-day life of PWDs. Correct match: A. Economic factor."
  },
  {
-  "q": "MATCHING — Factors affecting day-to-day life of PWDs: Factors related to acquired or congenital disabilities",
+  "q": "Match: Factors related to acquired or congenital disabilities",
   "o": [
    "Economic factor",
    "Family factors",
@@ -57,10 +57,10 @@
    "Factors related to the disability (acquired/congenital)"
   ],
   "a": 4,
-  "e": "Correct match: E. Factors related to the disability (acquired/congenital)."
+  "e": "Set: Factors affecting day-to-day life of PWDs. Correct match: E. Factors related to the disability (acquired/congenital)."
  },
  {
-  "q": "MATCHING — Environmental modification for PWDs: Voice amplifier",
+  "q": "Match: Voice amplifier",
   "o": [
    "Accessibility features",
    "Accessibility of infrastructure elements",
@@ -70,10 +70,10 @@
    "Mobility"
   ],
   "a": 2,
-  "e": "Correct match: C. Communication aid."
+  "e": "Set: Environmental modification for PWDs. Correct match: C. Communication aid."
  },
  {
-  "q": "MATCHING — Environmental modification for PWDs: Building-up handle",
+  "q": "Match: Building-up handle",
   "o": [
    "Accessibility features",
    "Accessibility of infrastructure elements",
@@ -83,10 +83,10 @@
    "Mobility"
   ],
   "a": 0,
-  "e": "Correct match: A. Accessibility features. Could also be read as Job accommodation (adaptive equipment); Accessibility features is the best fit."
+  "e": "Set: Environmental modification for PWDs. Correct match: A. Accessibility features. Could also be read as Job accommodation (adaptive equipment); Accessibility features is the best fit."
  },
  {
-  "q": "MATCHING — Environmental modification for PWDs: Wider doors",
+  "q": "Match: Wider doors",
   "o": [
    "Accessibility features",
    "Accessibility of infrastructure elements",
@@ -96,10 +96,10 @@
    "Mobility"
   ],
   "a": 1,
-  "e": "Correct match: B. Accessibility of infrastructure elements."
+  "e": "Set: Environmental modification for PWDs. Correct match: B. Accessibility of infrastructure elements."
  },
  {
-  "q": "MATCHING — Environmental modification for PWDs: Canes",
+  "q": "Match: Canes",
   "o": [
    "Accessibility features",
    "Accessibility of infrastructure elements",
@@ -109,10 +109,10 @@
    "Mobility"
   ],
   "a": 5,
-  "e": "Correct match: F. Mobility."
+  "e": "Set: Environmental modification for PWDs. Correct match: F. Mobility."
  },
  {
-  "q": "MATCHING — Environmental modification for PWDs: Note taker",
+  "q": "Match: Note taker",
   "o": [
    "Accessibility features",
    "Accessibility of infrastructure elements",
@@ -122,10 +122,10 @@
    "Mobility"
   ],
   "a": 3,
-  "e": "Correct match: D. Differential use of personnel."
+  "e": "Set: Environmental modification for PWDs. Correct match: D. Differential use of personnel."
  },
  {
-  "q": "MATCHING — Employment programs: Supported employment",
+  "q": "Match: Supported employment",
   "o": [
    "Provides financial assistance to employers who hire PWDs",
    "Organization required to employ 5% PWDs",
@@ -137,10 +137,10 @@
    "Training environment specially designed for limitations arising from disability"
   ],
   "a": 3,
-  "e": "Correct match: D. Helping people with significant disabilities enter the labour force."
+  "e": "Set: Employment programs. Correct match: D. Helping people with significant disabilities enter the labour force."
  },
  {
-  "q": "MATCHING — Employment programs: Workplace Accommodation Schemes",
+  "q": "Match: Workplace Accommodation Schemes",
   "o": [
    "Provides financial assistance to employers who hire PWDs",
    "Organization required to employ 5% PWDs",
@@ -152,10 +152,10 @@
    "Training environment specially designed for limitations arising from disability"
   ],
   "a": 0,
-  "e": "Correct match: A. Provides financial assistance to employers who hire PWDs. G is the other possible reading; the scheme funds accommodations."
+  "e": "Set: Employment programs. Correct match: A. Provides financial assistance to employers who hire PWDs. G is the other possible reading; the scheme funds accommodations."
  },
  {
-  "q": "MATCHING — Employment programs: Sheltered workshops",
+  "q": "Match: Sheltered workshops",
   "o": [
    "Provides financial assistance to employers who hire PWDs",
    "Organization required to employ 5% PWDs",
@@ -167,10 +167,10 @@
    "Training environment specially designed for limitations arising from disability"
   ],
   "a": 7,
-  "e": "Correct match: H. Training environment specially designed for limitations arising from disability."
+  "e": "Set: Employment programs. Correct match: H. Training environment specially designed for limitations arising from disability."
  },
  {
-  "q": "MATCHING — Employment programs: Social enterprises",
+  "q": "Match: Social enterprises",
   "o": [
    "Provides financial assistance to employers who hire PWDs",
    "Organization required to employ 5% PWDs",
@@ -182,10 +182,10 @@
    "Training environment specially designed for limitations arising from disability"
   ],
   "a": 2,
-  "e": "Correct match: C. A business with social objectives that serve its primary purpose."
+  "e": "Set: Employment programs. Correct match: C. A business with social objectives that serve its primary purpose."
  },
  {
-  "q": "MATCHING — Employment programs: Quota systems",
+  "q": "Match: Quota systems",
   "o": [
    "Provides financial assistance to employers who hire PWDs",
    "Organization required to employ 5% PWDs",
@@ -197,10 +197,10 @@
    "Training environment specially designed for limitations arising from disability"
   ],
   "a": 1,
-  "e": "Correct match: B. Organization required to employ 5% PWDs."
+  "e": "Set: Employment programs. Correct match: B. Organization required to employ 5% PWDs."
  },
  {
-  "q": "MATCHING — Employment programs: Wage subsidies",
+  "q": "Match: Wage subsidies",
   "o": [
    "Provides financial assistance to employers who hire PWDs",
    "Organization required to employ 5% PWDs",
@@ -212,10 +212,10 @@
    "Training environment specially designed for limitations arising from disability"
   ],
   "a": 4,
-  "e": "Correct match: E. Government gives limited-time financial help to any employer who hires a PWD."
+  "e": "Set: Employment programs. Correct match: E. Government gives limited-time financial help to any employer who hires a PWD."
  },
  {
-  "q": "MATCHING — Characteristics of an inclusive community: Brings people and organizations together to work together",
+  "q": "Match: Brings people and organizations together to work together",
   "o": [
    "Equitable",
    "Accessible",
@@ -225,10 +225,10 @@
    "Safe"
   ],
   "a": 2,
-  "e": "Correct match: C. Cooperative."
+  "e": "Set: Characteristics of an inclusive community. Correct match: C. Cooperative."
  },
  {
-  "q": "MATCHING — Characteristics of an inclusive community: Public and private sectors commit resources to the whole community’s well-being",
+  "q": "Match: Public and private sectors commit resources to the whole community’s well-being",
   "o": [
    "Equitable",
    "Accessible",
@@ -238,10 +238,10 @@
    "Safe"
   ],
   "a": 4,
-  "e": "Correct match: E. Invested."
+  "e": "Set: Characteristics of an inclusive community. Correct match: E. Invested."
  },
  {
-  "q": "MATCHING — Characteristics of an inclusive community: Everyone can live decently and develop their capacities",
+  "q": "Match: Everyone can live decently and develop their capacities",
   "o": [
    "Equitable",
    "Accessible",
@@ -251,10 +251,10 @@
    "Safe"
   ],
   "a": 0,
-  "e": "Correct match: A. Equitable."
+  "e": "Set: Characteristics of an inclusive community. Correct match: A. Equitable."
  },
  {
-  "q": "MATCHING — Characteristics of an inclusive community: Readily available supports and services for social, health and developmental needs",
+  "q": "Match: Readily available supports and services for social, health and developmental needs",
   "o": [
    "Equitable",
    "Accessible",
@@ -264,10 +264,10 @@
    "Safe"
   ],
   "a": 1,
-  "e": "Correct match: B. Accessible."
+  "e": "Set: Characteristics of an inclusive community. Correct match: B. Accessible."
  },
  {
-  "q": "MATCHING — Characteristics of an inclusive community: Ensures individual and community security so no one feels at risk",
+  "q": "Match: Ensures individual and community security so no one feels at risk",
   "o": [
    "Equitable",
    "Accessible",
@@ -277,10 +277,10 @@
    "Safe"
   ],
   "a": 5,
-  "e": "Correct match: F. Safe."
+  "e": "Set: Characteristics of an inclusive community. Correct match: F. Safe."
  },
  {
-  "q": "MATCHING — Characteristics of an inclusive community: Involves all members in planning and decision-making",
+  "q": "Match: Involves all members in planning and decision-making",
   "o": [
    "Equitable",
    "Accessible",
@@ -290,10 +290,10 @@
    "Safe"
   ],
   "a": 3,
-  "e": "Correct match: D. Participatory."
+  "e": "Set: Characteristics of an inclusive community. Correct match: D. Participatory."
  },
  {
-  "q": "MATCHING — Identity terms: The physical characteristics of a person",
+  "q": "Match: The physical characteristics of a person",
   "o": [
    "Ethnicity",
    "Gender",
@@ -302,10 +302,10 @@
    "Violence"
   ],
   "a": 2,
-  "e": "Correct match: C. Race."
+  "e": "Set: Identity terms. Correct match: C. Race."
  },
  {
-  "q": "MATCHING — Identity terms: A social science construct",
+  "q": "Match: A social science construct",
   "o": [
    "Ethnicity",
    "Gender",
@@ -314,10 +314,10 @@
    "Violence"
   ],
   "a": 0,
-  "e": "Correct match: A. Ethnicity."
+  "e": "Set: Identity terms. Correct match: A. Ethnicity."
  },
  {
-  "q": "MATCHING — Identity terms: An individual’s concept of themselves",
+  "q": "Match: An individual’s concept of themselves",
   "o": [
    "Ethnicity",
    "Gender",
@@ -326,10 +326,10 @@
    "Violence"
   ],
   "a": 1,
-  "e": "Correct match: B. Gender."
+  "e": "Set: Identity terms. Correct match: B. Gender."
  },
  {
-  "q": "MATCHING — Identity terms: The genitalia and genetic differences",
+  "q": "Match: The genitalia and genetic differences",
   "o": [
    "Ethnicity",
    "Gender",
@@ -338,10 +338,10 @@
    "Violence"
   ],
   "a": 3,
-  "e": "Correct match: D. Sex."
+  "e": "Set: Identity terms. Correct match: D. Sex."
  },
  {
-  "q": "MATCHING — Inclusive leadership behaviors: Stand up for what you believe is right",
+  "q": "Match: Stand up for what you believe is right",
   "o": [
    "Accountability",
    "Courage",
@@ -350,10 +350,10 @@
    "Training"
   ],
   "a": 1,
-  "e": "Correct match: B. Courage."
+  "e": "Set: Inclusive leadership behaviors. Correct match: B. Courage."
  },
  {
-  "q": "MATCHING — Inclusive leadership behaviors: Enable team members to come up with new ideas",
+  "q": "Match: Enable team members to come up with new ideas",
   "o": [
    "Accountability",
    "Courage",
@@ -362,10 +362,10 @@
    "Training"
   ],
   "a": 2,
-  "e": "Correct match: C. Empowerment."
+  "e": "Set: Inclusive leadership behaviors. Correct match: C. Empowerment."
  },
  {
-  "q": "MATCHING — Inclusive leadership behaviors: Admit mistakes, learn from criticism and other points of view",
+  "q": "Match: Admit mistakes, learn from criticism and other points of view",
   "o": [
    "Accountability",
    "Courage",
@@ -374,10 +374,10 @@
    "Training"
   ],
   "a": 3,
-  "e": "Correct match: D. Humility."
+  "e": "Set: Inclusive leadership behaviors. Correct match: D. Humility."
  },
  {
-  "q": "MATCHING — Inclusive leadership behaviors: Show confidence in team members",
+  "q": "Match: Show confidence in team members",
   "o": [
    "Accountability",
    "Courage",
@@ -386,6 +386,6 @@
    "Training"
   ],
   "a": 0,
-  "e": "Correct match: A. Accountability."
+  "e": "Set: Inclusive leadership behaviors. Correct match: A. Accountability."
  }
 ]
