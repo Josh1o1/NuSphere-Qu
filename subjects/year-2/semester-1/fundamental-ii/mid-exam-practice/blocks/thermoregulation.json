@@ -1,0 +1,152 @@
+[
+  {
+    "q": "Which part of the brain acts as the body's thermostat by regulating heat production and heat loss?",
+    "o": ["Cerebellum", "Hypothalamus", "Medulla oblongata", "Thalamus"],
+    "a": 1,
+    "e": "The hypothalamus regulates body temperature by coordinating heat-producing and heat-losing responses. It functions as the body's thermostat."
+  },
+  {
+    "q": "Which mechanism helps the body lose heat when environmental temperature rises?",
+    "o": ["Vasoconstriction and shivering", "Vasodilation and sweating", "Increased muscle activity", "Reduced blood flow to the skin"],
+    "a": 1,
+    "e": "Vasodilation increases blood flow to the skin, allowing heat to escape. Sweating also cools the body through evaporation."
+  },
+  {
+    "q": "What is the normal approximate adult body temperature range?",
+    "o": ["34.0–35.0°C", "36.5–37.5°C", "38.0–39.0°C", "39.5–40.5°C"],
+    "a": 1,
+    "e": "Normal adult body temperature is commonly around 36.5–37.5°C, although it varies with the measurement site, time of day, and individual."
+  },
+  {
+    "q": "Which response helps conserve body heat when a person is exposed to cold?",
+    "o": ["Sweating", "Peripheral vasoconstriction", "Peripheral vasodilation", "Increased evaporation"],
+    "a": 1,
+    "e": "Peripheral vasoconstriction reduces blood flow near the skin surface and limits heat loss to the environment."
+  },
+  {
+    "q": "What is the main purpose of shivering during exposure to cold?",
+    "o": ["To increase heat loss", "To produce heat through involuntary muscle contractions", "To reduce metabolic activity", "To increase evaporation"],
+    "a": 1,
+    "e": "Shivering consists of involuntary skeletal muscle contractions that increase metabolic heat production."
+  },
+  {
+    "q": "Which term describes an abnormally elevated body temperature due to failure of normal heat regulation?",
+    "o": ["Hypothermia", "Normothermia", "Hyperthermia", "Hypoglycemia"],
+    "a": 2,
+    "e": "Hyperthermia occurs when the body accumulates excessive heat and cannot adequately dissipate it. It differs from fever, which involves a raised hypothalamic temperature set point."
+  },
+  {
+    "q": "Which condition is characterized by a regulated increase in the hypothalamic temperature set point, commonly in response to infection?",
+    "o": ["Fever", "Hypothermia", "Heat exhaustion", "Frostbite"],
+    "a": 0,
+    "e": "Fever occurs when pyrogens cause the hypothalamus to raise its temperature set point. The body then responds as if its current temperature is too low."
+  },
+  {
+    "q": "Which substance released during infection can contribute to raising the hypothalamic temperature set point?",
+    "o": ["Insulin", "Pyrogens", "Hemoglobin", "Bile"],
+    "a": 1,
+    "e": "Pyrogens are fever-producing substances. They stimulate the production of prostaglandins, which act on the hypothalamus and raise the temperature set point."
+  },
+  {
+    "q": "What is a common early response when the hypothalamic set point rises during the onset of fever?",
+    "o": ["Sweating and skin flushing", "Chills and shivering", "Immediate vasodilation", "Reduced heat production"],
+    "a": 1,
+    "e": "When the set point rises, the body perceives its existing temperature as too low. Vasoconstriction and shivering help raise body temperature, producing chills."
+  },
+  {
+    "q": "Which finding commonly occurs when a fever breaks and the hypothalamic set point returns toward normal?",
+    "o": ["Severe shivering", "Sweating and vasodilation", "Reduced skin blood flow", "Increased heat conservation"],
+    "a": 1,
+    "e": "As the set point returns to normal, the body attempts to lose excess heat through sweating and peripheral vasodilation."
+  },
+  {
+    "q": "Which method is an example of heat loss through radiation?",
+    "o": ["Heat transfer from the body to cooler surrounding objects without direct contact", "Heat loss through evaporation of sweat", "Heat transfer through direct contact with a cold surface", "Heat loss caused by moving air over wet skin"],
+    "a": 0,
+    "e": "Radiation is the transfer of heat from a warmer body to cooler surrounding objects without direct physical contact."
+  },
+  {
+    "q": "Which method of heat loss occurs when heat is transferred through direct contact with a cooler object?",
+    "o": ["Radiation", "Conduction", "Evaporation", "Metabolism"],
+    "a": 1,
+    "e": "Conduction is heat transfer through direct contact, such as when a person loses heat by touching a cold surface."
+  },
+  {
+    "q": "Which heat-loss mechanism involves the movement of air or water carrying heat away from the body?",
+    "o": ["Conduction", "Radiation", "Convection", "Insulation"],
+    "a": 2,
+    "e": "Convection occurs when moving air or water carries heat away from the body. A fan or breeze can increase convective heat loss."
+  },
+  {
+    "q": "Which process accounts for heat loss when sweat changes from liquid into vapor?",
+    "o": ["Conduction", "Evaporation", "Radiation", "Convection"],
+    "a": 1,
+    "e": "Evaporation removes heat from the skin as liquid sweat changes into vapor. High humidity can reduce this cooling effect."
+  },
+  {
+    "q": "Which group of people is particularly vulnerable to temperature regulation problems?",
+    "o": ["Healthy young adults only", "Infants and older adults", "Only professional athletes", "Only people living in cold climates"],
+    "a": 1,
+    "e": "Infants have immature temperature-regulation mechanisms, while older adults may have reduced physiological responses and difficulty sensing or responding to temperature changes."
+  },
+  {
+    "q": "Which nursing action is appropriate when caring for a client with fever who is experiencing chills?",
+    "o": ["Apply ice directly to the skin", "Provide comfort and a light covering while monitoring temperature", "Force the client to exercise", "Ignore the chills because they are harmless"],
+    "a": 0,
+    "e": "During chills, the client may feel cold because the hypothalamic set point has risen. Provide comfort, avoid excessive bundling, and monitor the temperature and clinical condition. Do not apply ice directly to the skin."
+  },
+  {
+    "q": "Which finding is most consistent with hypothermia?",
+    "o": ["Core body temperature below 35°C", "Core body temperature above 40°C", "Increased sweating with warm skin", "Persistent high fever"],
+    "a": 0,
+    "e": "Hypothermia is an unintended fall in core body temperature below 35°C. It can impair neurological, cardiovascular, and respiratory function."
+  },
+  {
+    "q": "Which intervention is appropriate for a client with suspected hypothermia?",
+    "o": ["Remove wet clothing and begin appropriate gradual rewarming", "Give an ice bath", "Massage frostbitten areas vigorously", "Expose the client to cold air"],
+    "a": 0,
+    "e": "Remove wet clothing, protect the client from further heat loss, and begin appropriate rewarming. Severe hypothermia requires urgent medical assessment and careful management."
+  },
+  {
+    "q": "Which condition is a medical emergency characterized by severe hyperthermia and central nervous system dysfunction?",
+    "o": ["Mild fever", "Heat stroke", "Simple fatigue", "Mild hypothermia"],
+    "a": 1,
+    "e": "Heat stroke is a life-threatening emergency involving severe heat-related illness and central nervous system dysfunction, such as confusion, seizures, or altered consciousness. Immediate cooling and emergency treatment are required."
+  },
+  {
+    "q": "Which finding is commonly associated with heat exhaustion?",
+    "o": ["Severe CNS dysfunction as the defining feature", "Heavy sweating, weakness, dizziness, and nausea", "Core temperature below 35°C", "Complete absence of perspiration in every case"],
+    "a": 1,
+    "e": "Heat exhaustion commonly causes heavy sweating, weakness, headache, dizziness, nausea, and dehydration. Altered mental status or other neurological dysfunction should raise concern for heat stroke."
+  },
+  {
+    "q": "Which nursing assessment is especially important when a client has an elevated body temperature?",
+    "o": ["Temperature only", "Temperature, pulse, respirations, hydration, and level of consciousness", "Hair and nail growth", "Visual acuity only"],
+    "a": 1,
+    "e": "Assess vital signs, hydration, skin condition, urine output, and mental status. These findings help identify complications and determine the client's response to treatment."
+  },
+  {
+    "q": "Why should fluid intake be encouraged when appropriate for a client experiencing fever?",
+    "o": ["To increase heat production", "To replace fluid lost through sweating and increased insensible water loss", "To suppress all immune responses", "To prevent the hypothalamus from functioning"],
+    "a": 1,
+    "e": "Fever can increase fluid loss through sweating and respiration. Replacing fluids, when not contraindicated, helps prevent dehydration."
+  },
+  {
+    "q": "Which measurement site is generally considered to provide a closer estimate of core temperature than an axillary measurement?",
+    "o": ["Forehead skin surface only", "Rectal measurement", "Fingertip measurement", "Palm measurement"],
+    "a": 1,
+    "e": "Rectal temperature generally reflects core temperature more closely than axillary temperature, although it has limitations and is not appropriate for every client."
+  },
+  {
+    "q": "Which action is appropriate when a client is experiencing heat-related illness?",
+    "o": ["Move the client to a cooler environment and begin appropriate cooling", "Encourage strenuous activity", "Keep the client in direct sunlight", "Give hot drinks to increase body temperature"],
+    "a": 1,
+    "e": "Move the client away from heat, remove excess clothing, and initiate appropriate cooling. Suspected heat stroke requires emergency medical services and rapid cooling."
+  },
+  {
+    "q": "Which factor can impair the body's ability to regulate temperature?",
+    "o": ["Some medications and illnesses", "Normal hydration only", "A comfortable room temperature", "Appropriate clothing"],
+    "a": 1,
+    "e": "Certain medications, neurological disorders, endocrine conditions, dehydration, and acute illness can interfere with normal thermoregulation."
+  }
+]

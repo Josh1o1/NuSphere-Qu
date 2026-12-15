@@ -1,0 +1,277 @@
+[
+  {
+    "q": "Which feature distinguishes sleep from a coma?",
+    "o": [
+      "Complete absence of brain electrical activity",
+      "Readily reversible state of altered consciousness",
+      "Permanent loss of environmental perception",
+      "Continuous muscle rigidity throughout the night"
+    ],
+    "a": 1,
+    "e": "Sleep is a reversible state of altered consciousness. A sleeping person can usually be awakened by appropriate stimulation, unlike a person in a coma."
+  },
+  {
+    "q": "Approximately what percentage of human life does sleep occupy, and how many clients in pain experience sleep disturbances?",
+    "o": [
+      "One-half of life; 20–30% in pain",
+      "One-third of life; 50–70% in pain",
+      "One-quarter of life; 30–40% in pain",
+      "Two-thirds of life; 70–85% in pain"
+    ],
+    "a": 1,
+    "e": "Sleep occupies approximately one-third of human life. Pain commonly interferes with sleep, and the study guide estimates that 50–70% of clients experiencing pain have sleep disturbances."
+  },
+  {
+    "q": "Which sequence accurately describes the neurophysiological cascade leading to sleep in darkness and quiet?",
+    "o": [
+      "Cortisol surge → RAS activation → GABA inhibition → Melatonin suppression",
+      "Decreased RAS stimulation + Anterior hypothalamus GABA release → Pineal melatonin secretion",
+      "Pineal GABA release → RAS stimulation → Cortisol elevation",
+      "Anterior hypothalamus melatonin release → RAS hyperarousal → Decreased GABA"
+    ],
+    "a": 1,
+    "e": "Reduced stimulation of the Reticular Activating System (RAS) and inhibitory Gamma-Aminobutyric Acid (GABA) activity from the anterior hypothalamus promote sleep. Darkness also supports melatonin secretion by the pineal gland."
+  },
+  {
+    "q": "Which hormone peaks with daylight to promote alertness and wakefulness?",
+    "o": [
+      "Melatonin",
+      "GABA",
+      "Cortisol",
+      "Serotonin"
+    ],
+    "a": 2,
+    "e": "Cortisol normally rises around the morning and supports alertness and wakefulness. Melatonin generally increases in darkness and helps regulate sleep timing."
+  },
+  {
+    "q": "Which brain region initiates sleep by activating sleep-promoting neurons that release GABA to inhibit wake-promoting neurons?",
+    "o": [
+      "Posterior medulla",
+      "Anterior hypothalamus (preoptic area)",
+      "Cerebellar cortex",
+      "Pons varolii"
+    ],
+    "a": 1,
+    "e": "The preoptic area of the anterior hypothalamus contains sleep-promoting neurons. These neurons release GABA, which inhibits wake-promoting pathways."
+  },
+  {
+    "q": "Approximately how long is a full sleep cycle from NREM into REM, and how long does a REM period typically last?",
+    "o": [
+      "Every 30 minutes; REM lasts 2–5 minutes",
+      "Every 60 minutes; REM lasts 45–60 minutes",
+      "Every 90 minutes; REM lasts 5–30 minutes",
+      "Every 120 minutes; REM lasts 30–45 minutes"
+    ],
+    "a": 2,
+    "e": "A sleep cycle lasts approximately 90 minutes. REM (Rapid Eye Movement) periods commonly last around 5–30 minutes and tend to become longer later in the night."
+  },
+  {
+    "q": "What proportion of the night is typically spent in NREM sleep versus REM sleep?",
+    "o": [
+      "NREM 25%; REM 75–80%",
+      "NREM 50%; REM 50%",
+      "NREM 75–80%; REM 25%",
+      "NREM 85–90%; REM 10%"
+    ],
+    "a": 2,
+    "e": "Approximately 75–80% of sleep is NREM (Non-Rapid Eye Movement) sleep, while about 20–25% is REM sleep."
+  },
+  {
+    "q": "Which physiological pattern is characteristic of NREM sleep?",
+    "o": [
+      "Vivid, colorful dreams and skeletal muscle atonia",
+      "Fluctuating HR, RR, and BP with increased gastric secretions",
+      "Decreased metabolism with lowered HR, BP, temperature, and respiratory rate",
+      "EEG pattern closely resembling an awake state"
+    ],
+    "a": 2,
+    "e": "During NREM sleep, metabolism and many physiological functions decrease. Heart rate, blood pressure, body temperature, and respiratory rate generally become lower."
+  },
+  {
+    "q": "Which finding is characteristic of REM sleep?",
+    "o": [
+      "Restful tissue repair and bone/muscle growth",
+      "Loss/depression of skeletal muscle tone and vivid, colorful dreams",
+      "Maintenance of strong postural muscle tone without dreaming",
+      "Steady, low heart rate and minimal metabolic demand"
+    ],
+    "a": 1,
+    "e": "REM sleep is associated with vivid dreaming, rapid eye movements, and temporary loss of most skeletal muscle tone. Heart rate and breathing may become irregular."
+  },
+  {
+    "q": "Which normal daily sleep requirement range is matched correctly to its developmental stage?",
+    "o": [
+      "Newborns: 8–10 hours",
+      "Toddlers: 10–12 hours",
+      "School-age children: 6–8 hours",
+      "Adults: 12–14 hours"
+    ],
+    "a": 1,
+    "e": "The study guide gives approximately 10–12 hours for toddlers. Newborns and school-age children generally need more sleep than the ranges shown in options A and C."
+  },
+  {
+    "q": "What is the normal daily sleep duration for infants and adolescents, respectively?",
+    "o": [
+      "Infants: 12–14 hrs; Adolescents: 8–10 hrs",
+      "Infants: 16–18 hrs; Adolescents: 6–8 hrs",
+      "Infants: 10–12 hrs; Adolescents: 11–12 hrs",
+      "Infants: 8–12 hrs; Adolescents: 6 hrs"
+    ],
+    "a": 0,
+    "e": "The study guide identifies approximately 12–14 hours for infants and 8–10 hours for adolescents. Actual sleep needs vary with age and individual development."
+  },
+  {
+    "q": "What is the typical daily sleep duration for adults and older adults (elders)?",
+    "o": [
+      "Adults: 8–10 hrs; Elders: 8 hrs",
+      "Adults: 6–8 hrs; Elders: 6 hrs",
+      "Adults: 10–12 hrs; Elders: 6–8 hrs",
+      "Adults: 6 hrs; Elders: 4–5 hrs"
+    ],
+    "a": 1,
+    "e": "The study guide gives approximately 6–8 hours for adults and around 6 hours for older adults. Individual sleep requirements can differ."
+  },
+  {
+    "q": "Which disorder is defined as a chronic inability to initiate sleep, frequent awakening, or poor sleep quality—often acting as a symptom of another issue like chronic pain?",
+    "o": [
+      "Hypersomnia",
+      "Narcolepsy",
+      "Insomnia",
+      "Central sleep apnea"
+    ],
+    "a": 2,
+    "e": "Insomnia involves difficulty falling asleep, staying asleep, or obtaining restorative sleep. Pain, stress, medications, and other health problems can contribute."
+  },
+  {
+    "q": "A client sleeps late into the morning and takes multiple daytime naps yet still feels unrefreshed. Which condition is described?",
+    "o": [
+      "Sleep deprivation",
+      "Hypersomnia",
+      "Insomnia",
+      "Obstructive sleep apnea"
+    ],
+    "a": 1,
+    "e": "Hypersomnia involves excessive sleepiness or prolonged sleep, often with difficulty remaining awake during the day despite sleeping for long periods."
+  },
+  {
+    "q": "Sleep apnea is characterized by cessation of airflow lasting at least how long during sleep, leading to which blood gas changes?",
+    "o": [
+      "3–5 seconds; O2 excess and CO2 depletion",
+      "10–20 seconds or more; O2 desaturation and CO2 retention",
+      "60 seconds; metabolic alkalosis only",
+      "5–8 seconds; hyperoxia and hypocapnia"
+    ],
+    "a": 1,
+    "e": "Sleep apnea involves repeated pauses or marked reductions in breathing during sleep. These episodes can cause oxygen desaturation and carbon dioxide retention. The commonly used adult scoring threshold for an apnea event is at least 10 seconds."
+  },
+  {
+    "q": "Which type of sleep apnea occurs when oral cavity structures relax and block the airway, frequently associated with obesity or enlarged tonsils/adenoids?",
+    "o": [
+      "Central sleep apnea (CSA)",
+      "Mixed sleep apnea",
+      "Obstructive sleep apnea (OSA)",
+      "Idiopathic apnea"
+    ],
+    "a": 2,
+    "e": "Obstructive Sleep Apnea (OSA) occurs when the upper airway repeatedly narrows or becomes blocked during sleep, despite continued effort to breathe. Obesity and enlarged tonsils can increase the risk."
+  },
+  {
+    "q": "Which mechanism underlies Central Sleep Apnea (CSA)?",
+    "o": [
+      "Enlarged uvula and soft palate obstructing airflow",
+      "Brain respiratory control center failing to send breathing impulses",
+      "Excessive daytime napping from circadian misalignment",
+      "Alcohol-induced pharyngeal muscle relaxation alone"
+    ],
+    "a": 1,
+    "e": "Central Sleep Apnea (CSA) occurs when the brain temporarily fails to send appropriate signals to the respiratory muscles. Unlike obstructive apnea, the main problem is not physical airway blockage."
+  },
+  {
+    "q": "Which complication can result from untreated sleep apnea?",
+    "o": [
+      "Hypotension and bradycardia exclusively",
+      "Hypertension, cardiac dysrhythmias, right-sided CHF, pulmonary hypertension, and stroke",
+      "Decreased intracranial pressure and hyperthyroidism",
+      "Acute appendicitis and peptic ulcer perforation"
+    ],
+    "a": 1,
+    "e": "Repeated oxygen drops and sleep disruption can increase cardiovascular strain. Untreated sleep apnea is associated with hypertension, dysrhythmias, pulmonary hypertension, stroke, and heart disease."
+  },
+  {
+    "q": "During a sleep assessment, what should a sleep diary record?",
+    "o": [
+      "Only nightly blood pressure and ECG strips",
+      "Total hours of sleep, pre-sleep activities 2–3 hours prior, and worries",
+      "Lifetime childhood immunizations and surgical dates",
+      "Daily caloric intake without sleep times"
+    ],
+    "a": 1,
+    "e": "A sleep diary records sleep and wake times, total sleep duration, awakenings, activities before bedtime, naps, and factors such as worries that may affect sleep."
+  },
+  {
+    "q": "Which diagnostic test simultaneously monitors EEG, EMG, EOG, ECG, airflow/respiratory effort, leg movement, and O2 saturation?",
+    "o": [
+      "Electroencephalogram alone",
+      "Polysomnography",
+      "Holter monitor",
+      "Arterial blood gas panel"
+    ],
+    "a": 1,
+    "e": "Polysomnography is a comprehensive sleep study. It records brain activity, muscle activity, eye movements, heart activity, breathing, leg movements, and oxygen saturation."
+  },
+  {
+    "q": "Which physical examination findings may suggest chronic sleep disturbance?",
+    "o": [
+      "Dark circles under eyes, puffy eyelids, reddened/dull eyes, yawning, slumped posture",
+      "Hyperactive reflexes, flushed cheeks, and brisk pupillary constriction",
+      "Bradycardia, warm dry skin, and bounding pedal pulses",
+      "Jaundice, ascites, and spider angiomas"
+    ],
+    "a": 0,
+    "e": "Sleep disturbance may be associated with dark circles, puffy eyelids, red or dull eyes, frequent yawning, fatigue, and slumped posture."
+  },
+  {
+    "q": "What is the primary NANDA nursing diagnosis for a client whose sleep disruption causes discomfort or interferes with desired lifestyle?",
+    "o": [
+      "Ineffective Breathing Pattern",
+      "Disturbed Sleep Pattern",
+      "Risk for Fluid Volume Deficit",
+      "Impaired Swallowing"
+    ],
+    "a": 1,
+    "e": "Disturbed Sleep Pattern describes disruption in the amount or quality of sleep that negatively affects the client's functioning, comfort, or lifestyle."
+  },
+  {
+    "q": "When planning care for a client with a long-standing sleep problem, what goal-setting and scheduling approach is recommended?",
+    "o": [
+      "Short-term 24-hour cures and frequent nighttime checks",
+      "Individualized, long-term goals and clustering nursing care to avoid waking the client",
+      "Complete elimination of all daytime rest and napping",
+      "Relying solely on high-dose long-acting sedatives"
+    ],
+    "a": 1,
+    "e": "Sleep care should use realistic, individualized goals. Clustering nursing activities reduces unnecessary nighttime interruptions and supports continuous rest."
+  },
+  {
+    "q": "Which foods contain tryptophan and can help stimulate serotonin when included in sleep-supportive nutrition?",
+    "o": [
+      "Fried meats and caffeinated sodas",
+      "Milk and bananas",
+      "Pickled vegetables and black coffee",
+      "Refined sugar candies and energy drinks"
+    ],
+    "a": 1,
+    "e": "Milk and bananas contain tryptophan, an amino acid used in the production of serotonin and melatonin. They can be part of a balanced diet that supports healthy sleep."
+  },
+  {
+    "q": "When a low-dose sedating medication such as amitriptyline (10–25 mg) is ordered for sleep support, when is it typically administered?",
+    "o": [
+      "Immediately upon waking in the morning",
+      "1–3 hours before bedtime",
+      "Every 4 hours around the clock",
+      "Only during daytime meals"
+    ],
+    "a": 1,
+    "e": "The study guide gives 1–3 hours before bedtime. Amitriptyline is not a routine first-line treatment for insomnia; it should only be used for this purpose when prescribed by an authorized clinician."
+  }
+]

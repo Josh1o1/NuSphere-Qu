@@ -1,0 +1,152 @@
+[
+  {
+    "q": "Which cognitive function involves receiving, interpreting, and organizing information from the environment?",
+    "o": ["Memory", "Perception", "Judgment", "Language"],
+    "a": 1,
+    "e": "Perception is the process of organizing and interpreting sensory information to understand the environment."
+  },
+  {
+    "q": "Which part of the brain is primarily responsible for higher cognitive functions such as reasoning, planning, and problem-solving?",
+    "o": ["Cerebral cortex", "Medulla oblongata", "Spinal cord", "Cerebellum"],
+    "a": 0,
+    "e": "The cerebral cortex supports higher functions, including reasoning, planning, language, memory, and decision-making."
+  },
+  {
+    "q": "Which term refers to the ability to store and retrieve information?",
+    "o": ["Attention", "Memory", "Perception", "Orientation"],
+    "a": 1,
+    "e": "Memory is the ability to encode, store, retain, and retrieve information when needed."
+  },
+  {
+    "q": "Which type of memory temporarily holds a small amount of information for immediate use?",
+    "o": ["Long-term memory", "Sensory memory", "Short-term memory", "Procedural memory"],
+    "a": 2,
+    "e": "Short-term memory temporarily holds a limited amount of information. Working memory allows a person to actively use and manipulate that information."
+  },
+  {
+    "q": "Which cognitive process allows a person to concentrate on a particular stimulus while ignoring distractions?",
+    "o": ["Attention", "Amnesia", "Agnosia", "Aphasia"],
+    "a": 0,
+    "e": "Attention is the ability to focus mental resources on selected information or activities while filtering out competing stimuli."
+  },
+  {
+    "q": "Which assessment evaluates a client's awareness of person, place, time, and situation?",
+    "o": ["Orientation", "Reflexes", "Muscle strength", "Sensory acuity"],
+    "a": 0,
+    "e": "Orientation assessment checks whether the client recognizes who they are, where they are, the current time, and the circumstances or situation."
+  },
+  {
+    "q": "Which condition is characterized by an acute, often fluctuating disturbance in attention and awareness?",
+    "o": ["Dementia", "Chronic amnesia", "Delirium", "Normal aging"],
+    "a": 2,
+    "e": "Delirium develops relatively suddenly and often fluctuates. It is commonly caused by an underlying medical problem and may be reversible when the cause is treated."
+  },
+  {
+    "q": "Which condition typically develops gradually and causes progressive decline in memory and other cognitive abilities?",
+    "o": ["Delirium", "Dementia", "Syncope", "Acute confusion"],
+    "a": 1,
+    "e": "Dementia is a syndrome involving progressive decline in cognitive function that interferes with daily activities. Unlike delirium, it usually develops gradually."
+  },
+  {
+    "q": "Which finding is most characteristic of delirium rather than dementia?",
+    "o": ["Sudden onset and fluctuating level of attention", "Slow progressive decline over several years", "Stable cognitive function throughout the day", "Gradual loss of independent functioning only"],
+    "a": 0,
+    "e": "Delirium usually has an acute onset and fluctuating symptoms, especially impaired attention and awareness. Dementia generally progresses more gradually."
+  },
+  {
+    "q": "Which term describes the inability to recognize familiar objects despite adequate sensory function?",
+    "o": ["Aphasia", "Agnosia", "Apraxia", "Amnesia"],
+    "a": 1,
+    "e": "Agnosia is impaired recognition of familiar objects, people, or sounds despite adequate sensory input. It results from dysfunction in specific brain processing areas."
+  },
+  {
+    "q": "Which term refers to difficulty performing learned purposeful movements despite having the physical ability to do them?",
+    "o": ["Aphasia", "Apraxia", "Agnosia", "Dysarthria"],
+    "a": 1,
+    "e": "Apraxia is difficulty carrying out learned purposeful movements that cannot be explained by weakness, paralysis, or lack of understanding."
+  },
+  {
+    "q": "Which condition involves impairment of language production or comprehension?",
+    "o": ["Agnosia", "Aphasia", "Apraxia", "Ataxia"],
+    "a": 1,
+    "e": "Aphasia is a language disorder that may affect speaking, understanding, reading, or writing. It commonly follows damage to language-related brain areas."
+  },
+  {
+    "q": "Which assessment tool is commonly used to evaluate a client's level of consciousness through eye, verbal, and motor responses?",
+    "o": ["Braden Scale", "Glasgow Coma Scale", "Morse Fall Scale", "APGAR Score"],
+    "a": 1,
+    "e": "The Glasgow Coma Scale (GCS) assesses eye opening, verbal response, and motor response. The total score ranges from 3 to 15."
+  },
+  {
+    "q": "What is the highest possible score on the Glasgow Coma Scale?",
+    "o": ["10", "12", "15", "20"],
+    "a": 2,
+    "e": "The highest GCS score is 15, indicating the best possible responses in eye opening, verbal response, and motor response."
+  },
+  {
+    "q": "A client has a Glasgow Coma Scale score of 3. What does this indicate?",
+    "o": ["Normal consciousness", "Mild confusion", "The lowest possible score and profound impairment of responsiveness", "Moderate cognitive impairment"],
+    "a": 2,
+    "e": "A GCS score of 3 is the lowest possible score and indicates profound impairment of responsiveness. It requires urgent clinical assessment and airway evaluation."
+  },
+  {
+    "q": "Which brain system is particularly important in maintaining arousal and wakefulness?",
+    "o": ["Limbic system only", "Reticular Activating System", "Basal ganglia only", "Optic nerve"],
+    "a": 1,
+    "e": "The Reticular Activating System (RAS) is a network involved in maintaining alertness, arousal, and wakefulness."
+  },
+  {
+    "q": "Which nursing action is appropriate when assessing a client with altered cognition?",
+    "o": ["Ask several complicated questions at once", "Use clear, simple questions and allow time for responses", "Assume the client cannot understand anything", "Avoid assessing orientation"],
+    "a": 1,
+    "e": "Use simple, direct communication, ask one question at a time, and allow adequate response time. Assess the client's baseline and changes in cognition."
+  },
+  {
+    "q": "Which factor can contribute to an acute change in a client's cognitive status?",
+    "o": ["Normal hair growth", "Infection, medication effects, or metabolic disturbances", "Stable vision only", "Normal sleep habits alone"],
+    "a": 1,
+    "e": "Infection, medication toxicity, dehydration, hypoxia, and metabolic abnormalities can cause acute confusion or delirium, particularly in older adults."
+  },
+  {
+    "q": "Which intervention can help reduce confusion in a hospitalized client?",
+    "o": ["Frequently changing the room environment", "Providing clocks, calendars, familiar objects, and regular reorientation", "Keeping the room completely dark all day", "Avoiding communication with the client"],
+    "a": 1,
+    "e": "Clocks, calendars, familiar belongings, adequate lighting, and regular reorientation can help clients maintain awareness of their surroundings."
+  },
+  {
+    "q": "Which sensory deficit can contribute to confusion in an older adult?",
+    "o": ["Improved hearing", "Untreated hearing or visual impairment", "Normal taste sensation", "Normal skin sensation"],
+    "a": 1,
+    "e": "Uncorrected hearing and visual impairment can make communication and environmental interpretation difficult, contributing to apparent confusion."
+  },
+  {
+    "q": "Which statement about cognitive impairment and communication is correct?",
+    "o": ["All clients with cognitive impairment are unable to communicate", "Communication should be adapted to the client's abilities", "Speaking loudly and rapidly always improves understanding", "The nurse should avoid eye contact"],
+    "a": 1,
+    "e": "Communication should be individualized. Use an appropriate pace, simple language, a calm tone, and supportive nonverbal communication."
+  },
+  {
+    "q": "Which nursing action is most appropriate for a client with memory impairment?",
+    "o": ["Give several instructions at once", "Use reminders, routines, and written cues when appropriate", "Frequently change the client's daily schedule", "Avoid repeating information"],
+    "a": 1,
+    "e": "Consistent routines, written reminders, labels, and simple instructions can support independence and compensate for memory difficulties."
+  },
+  {
+    "q": "Why should nurses communicate with a client who has impaired consciousness?",
+    "o": ["Because hearing is always completely absent", "Because the client may retain some ability to hear and perceive communication", "Because communication immediately restores consciousness", "Because it replaces neurological assessment"],
+    "a": 1,
+    "e": "Some clients with impaired consciousness may retain auditory processing. Speak respectfully, explain care before procedures, and never assume the client cannot hear."
+  },
+  {
+    "q": "Which finding should be reported promptly when a client's cognitive status changes?",
+    "o": ["A sudden change in attention, behavior, or level of consciousness", "A stable preference for familiar food", "Normal orientation unchanged from baseline", "A long-standing learning preference"],
+    "a": 0,
+    "e": "A sudden change in cognition or consciousness may indicate delirium, stroke, hypoxia, infection, or another acute problem. Prompt assessment and reporting are essential."
+  },
+  {
+    "q": "Which nursing approach best supports a client experiencing cognitive impairment?",
+    "o": ["Use a calm approach, maintain safety, and provide structured familiar routines", "Argue with the client about incorrect memories", "Restrict all social interaction", "Give complex instructions without assistance"],
+    "a": 0,
+    "e": "A calm, respectful approach with familiar routines and a safe environment can reduce distress and support the client's remaining abilities."
+  }
+]

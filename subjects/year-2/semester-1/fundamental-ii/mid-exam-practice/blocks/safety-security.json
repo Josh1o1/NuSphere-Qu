@@ -1,0 +1,277 @@
+[
+  {
+    "q": "How does the study guide define safety?",
+    "o": [
+      "A feeling of emotional calm during a storm",
+      "Protecting oneself from harm (such as mechanical injury); freedom from physical and psychological injury",
+      "Locking hospital doors only at night",
+      "A post-discharge billing review"
+    ],
+    "a": 1,
+    "e": "Safety means protection from harm and freedom from physical and psychological injury. It is a basic human need and an important nursing responsibility."
+  },
+  {
+    "q": "How does security differ from safety in the study guide?",
+    "o": [
+      "Security is an emotional state involving the perception that there is no risk of physical, psychological, or emotional harm (feeling safe)",
+      "Security means avoiding all physical exercise",
+      "Security applies only to medication dosing",
+      "Security is synonymous with wound healing"
+    ],
+    "a": 0,
+    "e": "Security refers to the feeling or perception of being protected from possible physical, psychological, or emotional harm."
+  },
+  {
+    "q": "What is emergency preparedness?",
+    "o": [
+      "Steps taken to stay safe before, during, and after an emergency or natural disaster",
+      "Filing insurance claims after a routine checkup",
+      "Scheduling elective surgeries a year ahead",
+      "Measuring body temperature twice daily"
+    ],
+    "a": 0,
+    "e": "Emergency preparedness involves planning and taking appropriate actions before, during, and after emergencies or disasters to reduce harm and protect lives."
+  },
+  {
+    "q": "Facility security plans include which three types of measures?",
+    "o": [
+      "Preventive, protective, and response",
+      "Diagnostic, curative, and palliative",
+      "Immediate, intermediate, and late",
+      "Verbal, written, and electronic"
+    ],
+    "a": 0,
+    "e": "Facility security plans commonly include preventive measures to reduce threats, protective measures to safeguard people and property, and response measures to manage incidents."
+  },
+  {
+    "q": "Which of the following is included among the 10 factors affecting safety?",
+    "o": [
+      "Age, lifestyle, sensory perception, and mobility",
+      "Blood type, shoe size, and eye color",
+      "Favorite season, hair length, and birth order",
+      "Room number, bed height, and meal tray color"
+    ],
+    "a": 0,
+    "e": "Age, lifestyle, sensory ability, and mobility influence how people recognize hazards and protect themselves from injury."
+  },
+  {
+    "q": "How can emotional state and psychological state affect safety?",
+    "o": [
+      "Depression and anger can alter hazard perception/risk-taking; stress can narrow attention span",
+      "Stress always widens peripheral vision and improves reflexes",
+      "Emotional state has no connection to safety",
+      "Anger prevents all accidental injuries"
+    ],
+    "a": 0,
+    "e": "Depression, anger, anxiety, and stress can affect judgment, attention, hazard recognition, and risk-taking behavior. These changes may increase the chance of injury."
+  },
+  {
+    "q": "Which item is listed under physical environmental hazards?",
+    "o": [
+      "Motor vehicle accidents, poison, falls, fire, and natural/man-made disasters",
+      "Elevated serum potassium",
+      "Low hemoglobin concentration",
+      "Sinus bradycardia"
+    ],
+    "a": 0,
+    "e": "Physical environmental hazards include falls, motor vehicle accidents, poisoning, fires, and natural or human-caused disasters."
+  },
+  {
+    "q": "Under the three types of accidents by causative agent (C-T-E), what does Client Behavior refer to?",
+    "o": [
+      "Accidents precipitated by the client's own actions/behavior, such as poisonings, burns, or self-inflicted cuts/bruises",
+      "Equipment power cord failure",
+      "Wrong medication dispensed by pharmacy",
+      "Sterile glove tear during surgery"
+    ],
+    "a": 0,
+    "e": "Client behavior-related accidents result from the client's own actions or behavior, such as accidental poisoning, burns, or self-inflicted injuries."
+  },
+  {
+    "q": "Which example illustrates an accident caused by a Therapeutic Procedure?",
+    "o": [
+      "A client tripping over their own shoelaces at home",
+      "A medication error, a fall during a transfer, contamination of sterile instruments/wounds, or improper nursing performance",
+      "A lightning strike hitting a hospital roof",
+      "A frayed electrical plug on a monitor"
+    ],
+    "a": 1,
+    "e": "Therapeutic procedure-related accidents occur during healthcare interventions. Examples include medication errors, unsafe transfers, contamination, and improper nursing procedures."
+  },
+  {
+    "q": "Which example illustrates an Equipment accident?",
+    "o": [
+      "Malfunction or improper use of medical equipment",
+      "A client deciding not to take oral pills",
+      "Emotional grief after bad news",
+      "Poor outdoor street lighting"
+    ],
+    "a": 0,
+    "e": "Equipment accidents may result from malfunction, defective equipment, or improper use of medical devices."
+  },
+  {
+    "q": "Which of the following are listed as potential occupational hazards for healthcare workers?",
+    "o": [
+      "Latex allergy, blood-borne pathogens, work-related musculoskeletal disorders, chemotherapeutic agents, environmental pollution, and workplace violence",
+      "None; healthcare settings carry zero occupational risk",
+      "Only sunburn from outdoor work",
+      "Only seasonal allergies"
+    ],
+    "a": 0,
+    "e": "Healthcare workers may be exposed to latex, blood-borne pathogens, hazardous drugs, environmental hazards, workplace violence, and musculoskeletal injuries from physical work."
+  },
+  {
+    "q": "During patient-centered safety assessment, what should the nurse evaluate?",
+    "o": [
+      "Client's perception of risks, healthcare setting concerns, ability/knowledge to adapt to risks, past accidents, immediate environment, developmental status, health/underlying conditions, and medication reconciliation on admission and discharge",
+      "Only the client's family tree",
+      "Only future vacation plans",
+      "Only hair styling preferences"
+    ],
+    "a": 0,
+    "e": "A patient-centered assessment includes perceived risks, previous accidents, environment, developmental level, health conditions, ability to respond to hazards, and medication reconciliation."
+  },
+  {
+    "q": "When must a fall risk assessment be completed at a minimum?",
+    "o": [
+      "On admission, following a change in condition, after a fall, and when transferred",
+      "Once a year only",
+      "Only at discharge and never on admission",
+      "Only when a family member requests it"
+    ],
+    "a": 0,
+    "e": "Fall risk should be assessed on admission, after a change in condition, following a fall, and when the client is transferred. Follow facility policy for additional assessments."
+  },
+  {
+    "q": "Which items are part of environmental hazard checks?",
+    "o": [
+      "Indoor/outdoor lighting, presence of safety devices, furniture barriers, flooring condition, kitchen/bathroom safety, and home walk-through",
+      "Only checking the client's pulse rate",
+      "Only reviewing laboratory electrolyte values",
+      "Only ordering physical therapy"
+    ],
+    "a": 0,
+    "e": "Environmental assessment includes lighting, floor condition, obstacles, safety devices, and hazards in areas such as kitchens and bathrooms. A home walk-through can identify risks."
+  },
+  {
+    "q": "Which diagnosis is among the seven safety nursing diagnoses in the study guide?",
+    "o": [
+      "Risk for falls",
+      "Ineffective airway clearance",
+      "Activity intolerance",
+      "Constipation"
+    ],
+    "a": 0,
+    "e": "Risk for falls is a safety-related nursing diagnosis used when client characteristics or environmental factors increase the likelihood of falling."
+  },
+  {
+    "q": "Which additional diagnoses belong to the seven safety nursing diagnoses?",
+    "o": [
+      "Impaired home maintenance, risk for injury, deficient knowledge, risk for poisoning, risk for suffocation, and risk for trauma",
+      "Hyperthermia, hypothermia, and insomnia",
+      "Acute confusion and chronic confusion only",
+      "Hemorrhage and shock"
+    ],
+    "a": 0,
+    "e": "The study guide lists impaired home maintenance, risk for injury, deficient knowledge, risk for poisoning, risk for suffocation, and risk for trauma alongside risk for falls."
+  },
+  {
+    "q": "Why must nurses always identify accurate related/contributing factors when selecting safety nursing diagnoses?",
+    "o": [
+      "To avoid unsafe care and tailor interventions to actual risks",
+      "To increase chart length without changing care",
+      "Because diagnoses do not require clinical reasoning",
+      "To replace patient assessments"
+    ],
+    "a": 0,
+    "e": "Accurate contributing factors help nurses select appropriate interventions that address the client's actual risks rather than relying on assumptions."
+  },
+  {
+    "q": "Goals in safety planning should be measurable, realistic, and tailored to:",
+    "o": [
+      "Risk severity, developmental stage, health level, lifestyle, culture, and available resources",
+      "A single standard template for every client regardless of age or risk",
+      "Hospital budget alone",
+      "Nursing shift preferences"
+    ],
+    "a": 0,
+    "e": "Safety goals should be individualized according to the client's risks, developmental stage, health, lifestyle, culture, and available support or resources."
+  },
+  {
+    "q": "Which set of safety priorities belongs in implementation?",
+    "o": [
+      "Verify patient ID and allergies, keep environment uncluttered, explain call light use, and apply fall protocols",
+      "Dim all lights and place clutter near walkways",
+      "Skip allergy checks if the patient looks calm",
+      "Hide the call light to encourage independence"
+    ],
+    "a": 0,
+    "e": "Implementation includes confirming identity and allergies, maintaining a clear environment, ensuring the call light is accessible, and following fall-prevention procedures."
+  },
+  {
+    "q": "During evaluation of safety care, what does the nurse verify?",
+    "o": [
+      "Safe environment, met expectations, safety knowledge, injury-free status, and any ongoing support needs such as home care, PT, counseling, or further teaching",
+      "Only whether the bedsheet was tucked tightly",
+      "Only whether the TV remote worked",
+      "Only the client's birth weight"
+    ],
+    "a": 0,
+    "e": "Evaluation determines whether safety goals were achieved, the client remains free from injury, and further teaching or support such as home care or physical therapy is needed."
+  },
+  {
+    "q": "How does knowledge affect a client's safety?",
+    "o": [
+      "Understanding medications, procedures, and safety precautions helps prevent injury; lack of knowledge increases risk",
+      "Knowledge has no effect on injury prevention",
+      "More knowledge always increases fall risk",
+      "Only healthcare workers need safety knowledge"
+    ],
+    "a": 0,
+    "e": "Knowledge helps clients recognize hazards, understand medication instructions, follow precautions, and participate safely in their care."
+  },
+  {
+    "q": "How can ability to communicate influence safety?",
+    "o": [
+      "Hearing, concentration, attentiveness, and responsiveness affect how well a client perceives warnings and follows safety instructions",
+      "Communication only matters during discharge paperwork",
+      "Deafness or inattentiveness never changes hazard risk",
+      "Communication only affects visitors"
+    ],
+    "a": 0,
+    "e": "Hearing, attention, understanding, and responsiveness influence a client's ability to recognize warnings, communicate needs, and follow safety instructions. Communication should be adapted to individual needs."
+  },
+  {
+    "q": "How can occupation, social behavior, and environment impact safety?",
+    "o": [
+      "Long work hours, chemicals, loud noise, helmet/seatbelt use, substance abuse, crime, violence, and pollution can all affect safety",
+      "Only indoor office work affects safety",
+      "Substance use and lack of seatbelts reduce injury risk",
+      "Noise and pollution are irrelevant to safety"
+    ],
+    "a": 0,
+    "e": "Work conditions, chemical exposure, noise, protective equipment use, substance use, violence, crime, and pollution can all influence exposure to injury and illness."
+  },
+  {
+    "q": "A client with impaired mobility and depression is at heightened risk particularly for:",
+    "o": [
+      "Falls and altered hazard perception/risk-taking",
+      "Instantaneous bone fusion",
+      "Hyperthyroidism",
+      "Bradycardia from cold exposure"
+    ],
+    "a": 0,
+    "e": "Impaired mobility increases fall risk. Depression may affect concentration, motivation, and risk perception, making individualized safety assessment important."
+  },
+  {
+    "q": "Which statement best summarizes safe environment nursing care across settings?",
+    "o": [
+      "Safety is a basic need of all clients in any setting, a major nursing responsibility, and positively linked to health promotion and illness prevention",
+      "Safety is optional in home settings",
+      "Safety is solely the responsibility of security guards",
+      "Safety only applies to surgical patients"
+    ],
+    "a": 0,
+    "e": "Safety is a basic need in hospitals, homes, and community settings. Nurses promote health and prevent illness and injury by identifying risks and maintaining safe environments."
+  }
+]

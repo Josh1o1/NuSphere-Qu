@@ -1,0 +1,152 @@
+[
+  {
+    "q": "Which phase of perioperative nursing care begins when the decision for surgery is made and ends when the client enters the operating room?",
+    "o": ["Intraoperative phase", "Preoperative phase", "Postoperative phase", "Recovery phase"],
+    "a": 0,
+    "e": "The preoperative phase begins when surgery is planned or decided and ends when the client is transferred to the operating room. It includes assessment, preparation, and education."
+  },
+  {
+    "q": "Which phase of perioperative care begins when the client enters the operating room and ends when the client is transferred to the recovery area?",
+    "o": ["Preoperative phase", "Intraoperative phase", "Postoperative phase", "Rehabilitation phase"],
+    "a": 1,
+    "e": "The intraoperative phase covers care during the surgical procedure, from entry into the operating room until transfer to the post-anesthesia care area."
+  },
+  {
+    "q": "Which phase of perioperative care begins when the client is admitted to the recovery area and continues until recovery from surgery?",
+    "o": ["Preoperative phase", "Intraoperative phase", "Postoperative phase", "Diagnostic phase"],
+    "a": 1,
+    "e": "The postoperative phase begins after surgery, usually in the Post-Anesthesia Care Unit (PACU), and continues through recovery and rehabilitation."
+  },
+  {
+    "q": "Which is a major purpose of the preoperative nursing assessment?",
+    "o": ["Identify risks and establish baseline health information", "Administer general anesthesia independently", "Perform the surgical procedure", "Determine the final surgical outcome"],
+    "a": 0,
+    "e": "The preoperative assessment identifies health risks, allergies, medications, previous surgical experiences, and baseline findings to support safe surgical care."
+  },
+  {
+    "q": "Which factor should the nurse assess because it can increase the risk of complications during surgery?",
+    "o": ["Favorite color", "Age, nutritional status, and existing medical conditions", "Preferred television program", "Hair length only"],
+    "a": 1,
+    "e": "Age, poor nutrition, chronic diseases, and other medical conditions can affect anesthesia, wound healing, and surgical outcomes."
+  },
+  {
+    "q": "Why is it important to verify the client's identity and surgical procedure before surgery?",
+    "o": ["To reduce operating time only", "To prevent wrong-patient, wrong-site, and wrong-procedure errors", "To replace informed consent", "To avoid documenting the procedure"],
+    "a": 1,
+    "e": "Identity and procedure verification are essential safety measures. They help prevent wrong-patient, wrong-site, and wrong-procedure surgery."
+  },
+  {
+    "q": "What is the main purpose of obtaining informed consent before surgery?",
+    "o": ["Ensure the client understands the procedure, risks, benefits, and alternatives", "Guarantee that no complications will occur", "Transfer all responsibility to the nurse", "Replace the preoperative assessment"],
+    "a": 0,
+    "e": "Informed consent supports the client's right to make an informed, voluntary decision after receiving appropriate information about the procedure, risks, benefits, and alternatives. The responsible practitioner explains the procedure; the nurse verifies and witnesses according to policy."
+  },
+  {
+    "q": "Which nursing action is appropriate when preparing a client for surgery?",
+    "o": ["Verify required preoperative instructions and completion of the checklist", "Allow the client to eat immediately before anesthesia", "Ignore allergies if surgery is urgent", "Remove all identification bands"],
+    "a": 0,
+    "e": "The nurse verifies the preoperative checklist, instructions, identity, allergies, consent status, investigations, and other requirements according to facility policy."
+  },
+  {
+    "q": "Why is the client's fasting status checked before anesthesia?",
+    "o": ["To increase blood glucose", "To reduce the risk of aspiration of stomach contents", "To prevent all postoperative pain", "To increase intestinal activity"],
+    "a": 1,
+    "e": "Fasting instructions help reduce the risk of regurgitation and aspiration during anesthesia. Follow the specific fasting orders and current institutional guidance."
+  },
+  {
+    "q": "Which assessment is especially important before administering a preoperative medication?",
+    "o": ["Favorite food", "Allergies, current medications, and vital signs", "Clothing preference", "Preferred sleeping position only"],
+    "a": 1,
+    "e": "Assess allergies, medications, vital signs, relevant medical history, and the prescribed medication's safety before administration."
+  },
+  {
+    "q": "Which is the primary purpose of the surgical time-out?",
+    "o": ["Allow staff to leave the operating room", "Confirm the correct patient, procedure, and surgical site immediately before the procedure", "Record postoperative fluid intake", "Replace the surgical consent process"],
+    "a": 1,
+    "e": "The surgical time-out is a final team verification of the patient's identity, planned procedure, and correct surgical site before incision."
+  },
+  {
+    "q": "Which position is commonly used for abdominal surgery when the client is lying flat on the back?",
+    "o": ["Supine position", "Prone position", "Lithotomy position", "Sims' position"],
+    "a": 0,
+    "e": "The supine position places the client flat on the back. It is commonly used for many abdominal and anterior surgical procedures."
+  },
+  {
+    "q": "Which position is commonly used for procedures involving the perineal or pelvic region?",
+    "o": ["Prone position", "Lithotomy position", "Supine position", "Trendelenburg position"],
+    "a": 1,
+    "e": "The lithotomy position involves lying on the back with hips and knees flexed and legs supported. It is commonly used for certain gynecological, urological, and perineal procedures."
+  },
+  {
+    "q": "Which position places the client lying face down?",
+    "o": ["Supine", "Prone", "Lithotomy", "Sims'"],
+    "a": 1,
+    "e": "The prone position places the client on the abdomen with the face turned to the side or supported appropriately. Pressure points and airway access must be protected."
+  },
+  {
+    "q": "What is the main responsibility of the circulating nurse during surgery?",
+    "o": ["Maintain the sterile field by directly handling sterile instruments only", "Coordinate care, document events, and maintain patient safety outside the sterile field", "Perform the operation", "Administer anesthesia without authorization"],
+    "a": 1,
+    "e": "The circulating nurse works outside the sterile field, coordinates operating-room activities, documents care, obtains supplies, and advocates for patient safety."
+  },
+  {
+    "q": "What is the main responsibility of the scrub nurse?",
+    "o": ["Maintain the sterile field and pass instruments to the surgical team", "Manage hospital billing", "Transport clients to the ward only", "Obtain consent independently"],
+    "a": 0,
+    "e": "The scrub nurse works within the sterile field, prepares instruments, maintains sterility, and passes instruments and supplies to the surgical team."
+  },
+  {
+    "q": "Which action helps prevent surgical site infection?",
+    "o": ["Following surgical aseptic technique and appropriate skin preparation", "Touching sterile equipment with unsterile gloves", "Leaving contaminated instruments in the sterile field", "Ignoring breaks in sterile technique"],
+    "a": 0,
+    "e": "Appropriate skin antisepsis, hand hygiene, sterile technique, and correct instrument handling help reduce surgical site infection risk."
+  },
+  {
+    "q": "Why are surgical counts performed?",
+    "o": ["To estimate the length of the operation", "To prevent retention of sponges, needles, and instruments inside the client", "To calculate the client's blood pressure", "To determine the type of anesthesia"],
+    "a": 0,
+    "e": "Surgical counts help ensure that sponges, sharps, and instruments are accounted for and are not unintentionally retained in the surgical site."
+  },
+  {
+    "q": "Which finding should be monitored closely in the immediate postoperative period?",
+    "o": ["Airway patency, breathing, circulation, and level of consciousness", "Hair growth", "Long-term educational performance", "Appetite preferences only"],
+    "a": 0,
+    "e": "Immediate postoperative assessment prioritizes airway, breathing, circulation, consciousness, vital signs, bleeding, pain, and other signs of complications."
+  },
+  {
+    "q": "What is the first priority when a postoperative client has signs of airway obstruction?",
+    "o": ["Offer a full meal", "Assess and maintain airway patency and obtain urgent assistance", "Encourage the client to walk alone", "Remove the monitoring equipment"],
+    "a": 0,
+    "e": "Airway obstruction can rapidly become life-threatening. Assess airway and breathing, call for assistance, and initiate appropriate emergency interventions."
+  },
+  {
+    "q": "Which action helps prevent postoperative respiratory complications?",
+    "o": ["Encourage deep breathing, coughing, and incentive spirometry when appropriate", "Keep the client immobile for several days", "Avoid repositioning", "Restrict all fluid intake without an order"],
+    "a": 0,
+    "e": "Deep breathing, coughing, appropriate positioning, and incentive spirometry help expand the lungs and reduce atelectasis and other respiratory complications."
+  },
+  {
+    "q": "Which intervention helps reduce the risk of postoperative deep vein thrombosis?",
+    "o": ["Early ambulation and prescribed venous thromboembolism prevention measures", "Prolonged immobility", "Keeping the knees continuously flexed", "Avoiding leg movement"],
+    "a": 0,
+    "e": "Early mobilization, leg exercises, prescribed compression devices, and anticoagulants when ordered can reduce the risk of venous thromboembolism."
+  },
+  {
+    "q": "Which finding may indicate postoperative hemorrhage?",
+    "o": ["Increasing pulse rate, falling blood pressure, and excessive wound drainage", "Improved appetite", "Normal urine output and stable vital signs", "Mild thirst alone"],
+    "a": 0,
+    "e": "Tachycardia, hypotension, pallor, weakness, and excessive bleeding or drainage may indicate hemorrhage and require urgent assessment."
+  },
+  {
+    "q": "Which nursing action is appropriate when assessing a postoperative wound?",
+    "o": ["Inspect for redness, swelling, warmth, drainage, and wound separation", "Remove all dressings without an order or indication", "Ignore increasing pain", "Apply nonsterile material to an open wound"],
+    "a": 0,
+    "e": "Assess the wound and surrounding skin for infection, bleeding, drainage, swelling, and dehiscence. Report concerning changes promptly."
+  },
+  {
+    "q": "Which list includes common postoperative complications?",
+    "o": ["Shock, bleeding, wound infection, DVT, pulmonary embolism, respiratory problems, urinary retention, and reactions to anesthesia", "Improved circulation, normal breathing, and normal wound healing only", "Increased appetite, hair growth, and improved vision", "Normal sleep, normal urination, and normal mobility only"],
+    "a": 0,
+    "e": "Common postoperative complications include shock, hemorrhage, infection, deep vein thrombosis (DVT), pulmonary embolism, respiratory problems, urinary retention, and adverse reactions to anesthesia."
+  }
+]

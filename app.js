@@ -107,6 +107,13 @@ const library = [
                 description: 'Inclusiveness Chapter One — 40 questions. Source: Chapter One.pptx.',
                 file: 'subjects/year-2/semester-1/inclusiveness/chapter-one/questions.json',
                 count: 40
+              },
+{
+                name: 'Final Exam — All Question Types',
+                subjectName: 'Inclusiveness',
+                description: 'Inclusiveness final exam — 165 questions: true/false, matching, multiple choice and short answer.',
+                file: 'subjects/year-2/semester-1/inclusiveness/final-exam-practice/questions.json',
+                count: 165
               }
             ]
           }) : name === 'Fundamental II' ? ({
