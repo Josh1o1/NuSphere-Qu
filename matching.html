@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Matching — NuSphere</title>
+<link rel="stylesheet" href="theme.css">
+<style>
+.shell{max-width:760px;margin:auto;padding:0 20px 70px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0 10px}
+.top button{border:0;background:none;color:var(--green);font:600 14px Inter,sans-serif;cursor:pointer;padding:8px 0}
+h1{font-size:clamp(28px,7vw,40px)!important;letter-spacing:-1px!important;margin:6px 0 4px!important}
+.sub{color:var(--muted);font-size:14px;margin:0 0 16px}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0;display:flex;gap:10px;align-items:center;border-bottom:1px solid var(--line)}
+.bar .sc{flex:1;font-weight:700;font-size:13px;letter-spacing:.8px;color:var(--muted)}
+.bar button,.chk{border:1px solid var(--line);background:var(--paper);color:var(--ink);padding:8px 14px;border-radius:999px;font:600 13px Inter,sans-serif;cursor:pointer}
+.bar button:hover,.chk:hover{border-color:var(--gold)}
+.set{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:20px;margin:18px 0;animation:nuCard .5s backwards}
+.set h2{font:700 20px Fraunces,Georgia,serif;margin:0 0 12px}
+.set h2::before{content:"\2726\00a0";color:var(--gold);font-size:.7em}
+.leg{background:var(--soft);border-radius:14px;padding:12px 14px;margin-bottom:14px;font-size:14px}
+.leg div{padding:3px 0}.leg b{color:var(--green);display:inline-block;min-width:22px}
+.it{border-top:1px solid var(--line);padding:14px 0}
+.it p{margin:0 0 8px;font-size:15px;line-height:1.45}
+.it .n{color:var(--gold);font-weight:700;margin-right:6px}
+select{width:100%;font:500 15px Inter,sans-serif;padding:11px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.res{margin-top:8px;font-size:14px;font-weight:600}
+.ok select{border-color:var(--green)}.ok .res{color:var(--green)}
+.bad select{border-color:var(--red)}.bad .res{color:var(--red)}
+</style></head>
+<body>
+<div class="shell">
+<div class="top"><button id="back">&larr; Back</button><button id="th">&#9728;</button></div>
+<h1>Matching</h1>
+<p class="sub">Final Exam &middot; Part II. Pick the letter for each item &mdash; you'll see the answer right away.</p>
+<div class="bar"><span class="sc" id="sc">&#9670; 0 / 0 CORRECT</span><button id="show">Show answers</button><button id="rst">Reset</button></div>
+<div id="app"><p class="sub">Loading&hellip;</p></div>
+</div>
+<script>
+const F='subjects/year-2/semester-1/inclusiveness/final-exam-matching/questions.json',L='ABCDEFGH';
+let sets=[],st={},reveal=false;
+try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(/theme/i.test(k)&&/dark/i.test(localStorage.getItem(k)))document.body.classList.add('dark-theme')}}catch(e){}
+document.getElementById('th').onclick=()=>document.body.classList.toggle('dark-theme');
+document.getElementById('back').onclick=()=>history.length>1?history.back():location.href='index.html';
+function render(){
+ let ok=0,tot=0,h='';
+ sets.forEach((s,x)=>{
+  h+='<section class="set"><h2>'+s.t+'</h2><div class="leg">'+s.o.map((o,j)=>'<div><b>'+L[j]+'.</b> '+o+'</div>').join('')+'</div>';
+  s.i.forEach((it,i)=>{
+   const k=x+'_'+i,v=st[k],has=v!==undefined&&v!=='',good=has&&+v===it[1];tot++;if(good)ok++;
+   const show=has||reveal;
+   h+='<div class="it '+(has?(good?'ok':'bad'):'')+'"><p><span class="n">'+(i+1)+'.</span>'+it[0]+'</p><select data-k="'+k+'"><option value="">Choose a letter&hellip;</option>'+s.o.map((o,j)=>'<option value="'+j+'"'+(has&&+v===j?' selected':'')+'>'+L[j]+'. '+o+'</option>').join('')+'</select>'
+    +(show?'<div class="res">'+(good?'&#10003; Correct':(has?'&#10007; Answer: ':'Answer: ')+L[it[1]]+'. '+s.o[it[1]])+'</div>':'')+'</div>';
+  });
+  h+='</section>';
+ });
+ document.getElementById('app').innerHTML=h;
+ document.getElementById('sc').textContent='\u25C6 '+ok+' / '+tot+' CORRECT';
+}
+document.addEventListener('change',e=>{if(e.target.tagName==='SELECT'){st[e.target.dataset.k]=e.target.value;const y=scrollY;render();scrollTo(0,y)}});
+document.getElementById('show').onclick=function(){reveal=!reveal;this.textContent=reveal?'Hide answers':'Show answers';render()};
+document.getElementById('rst').onclick=()=>{st={};reveal=false;document.getElementById('show').textContent='Show answers';render()};
+fetch(F).then(r=>r.json()).then(qs=>{
+ qs.forEach(x=>{const k=JSON.stringify(x.o);let s=sets[sets.length-1];
+  if(!s||s.k!==k){const m=/^Set: (.*?)\. Correct/.exec(x.e||'');s={k,t:m?m[1]:'Matching set '+(sets.length+1),o:x.o,i:[]};sets.push(s)}
+  s.i.push([x.q.replace(/^Match: /,''),x.a])});
+ render();
+}).catch(()=>{document.getElementById('app').innerHTML='<p class="sub">Could not load the matching questions.</p>'});
+</script></body></html>
