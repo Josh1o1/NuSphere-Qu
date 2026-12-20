@@ -1,0 +1,1101 @@
+[
+ {
+  "q": "Which one is not a host factor for pathogenicity?",
+  "o": [
+   "Strain of the parasite and adaptation to human host",
+   "Genetic constitution",
+   "Age and sex",
+   "Immune response of the individuals"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Strain of the parasite and adaptation to human host. This is a factor related to the pathogen, not the host."
+ },
+ {
+  "q": "Which cestode completes its life cycle in two hosts except?",
+  "o": [
+   "E. granulosus",
+   "H. nana",
+   "T. saginata",
+   "T. solium"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. H. nana. Hymenolepis nana can complete its life cycle in a single host."
+ },
+ {
+  "q": "What is the appropriate specimen for the diagnosis of Dracunculus medinensis?",
+  "o": [
+   "Skin",
+   "Blood",
+   "Nodule",
+   "Water"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Water. Dracunculus medinensis larvae are typically found in water."
+ },
+ {
+  "q": "During a blood meal, an infected mosquito introduces which stage filarial larvae onto the skin of the human host where they penetrate into the bite wound?",
+  "o": [
+   "Third stage larvae",
+   "Fourth stage larvae",
+   "First stage larvae",
+   "Second stage larvae"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Third stage larvae. This is the infective stage of filarial larvae."
+ },
+ {
+  "q": "Which one is incorrect about general features of nemathehelminths",
+  "o": [
+   "segmented cylindrical worms",
+   "Possess a shiny cuticle which may be smooth, spined, or ridged",
+   "All of the above",
+   "Digestive system complete"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. segmented cylindrical worms. Nemathehelminths are not segmented; they are cylindrical but unsegmented."
+ },
+ {
+  "q": "Select the wrong statement about general features of blood flukes:",
+  "o": [
+   "The sexes are separate",
+   "Males are broader and females",
+   "The eggs are main pathogenic stage",
+   "eggs are with operculum, but without spine"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. eggs are with operculum, but without spine. Blood fluke eggs typically have spines and do not have an operculum."
+ },
+ {
+  "q": "Which blood fluke/schistosome causes urinary schistosomiasis?",
+  "o": [
+   "S. mansoni",
+   "S. japonicum",
+   "S. hematobium",
+   "S. intrecalatum"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. S. hematobium. Schistosoma haematobium is known to cause urinary schistosomiasis."
+ },
+ {
+  "q": "Which statement is incorrect about Entamoeba histolytica transmission?",
+  "o": [
+   "Ingestion of a single cyst has been known to produce infection",
+   "The average infective dose exceeds 1000 organisms",
+   "Ingestion of immature cyst",
+   "Ingestion of mature cyst"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Ingestion of immature cyst. Only mature cysts are infective"
+ },
+ {
+  "q": "Which one is not the effect of a parasite on their host?",
+  "o": [
+   "Repair of damaged tissue",
+   "Distraction of tissues",
+   "Bleeding",
+   "Obstruction of passages"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Repair of damaged tissue. Parasites typically cause harm rather than repair tissue."
+ },
+ {
+  "q": "Incorrect statement about general characteristics of luminal flagellates:",
+  "o": [
+   "Usually possess 2-6 flagella",
+   "They have trophozoites and cyst stage",
+   "Inhabit the urogenital and oral cavity",
+   "Direct life cycle/no biological vector"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Inhabit the urogenital and oral cavity. Luminal flagellates typically inhabit the intestinal tract, not the urogenital or oral cavity."
+ },
+ {
+  "q": "The site from where micro-organisms leave the host to enter another host and cause disease or infection:",
+  "o": [
+   "portal of entry",
+   "Route of exit",
+   "Route of entry",
+   "portal of exit"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. portal of exit. This is the site where micro-organisms leave the host to infect another host"
+ },
+ {
+  "q": "What is the infective stage of Plasmodium infections to mosquitoes?",
+  "o": [
+   "Shizoint stages",
+   "Gametocyte stages",
+   "Merozoite stages",
+   "Sporozoite stages"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Gametocyte stages. Gametocytes are the stage of Plasmodium that infect mosquitoes."
+ },
+ {
+  "q": "Which statement is incorrect about the general features of urogenital flagellates ?",
+  "o": [
+   "Has trophozoite and cyst stage",
+   "Inhabit the urogenital tract of male and female",
+   "Most frequent STD pathogen",
+   "Longitudinal binary fission"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Has trophozoite and cyst stage. Urogenital flagellates, such as Trichomonas vaginalis, typically do not have a cyst stage."
+ },
+ {
+  "q": "Select the incorrect statement about general characteristics of free-living amoeba:",
+  "o": [
+   "Usually free living",
+   "They are transmitted from human to human",
+   "Acquired by soil/water contact",
+   "Rarely infect humans"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. They are transmitted from human to human. Free-living amoebae are not typically transmitted from human to human; they are acquired from the environment."
+ },
+ {
+  "q": "A host that serves as a source of infection and potential re-infection of humans and as a means of sustaining a parasite when it is not infecting humans is called:",
+  "o": [
+   "Definitive host",
+   "Incidental host",
+   "Intermediate host",
+   "Reservoir host"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Reservoir host. A reservoir host harbors the parasite and serves as a source of infection for other hosts."
+ },
+ {
+  "q": "Which factor is not considered when collecting blood specimens for lymphatic filariasis?",
+  "o": [
+   "Collect blood at the correct time",
+   "Concentration techniques are not recommended",
+   "In LF Mf are higher in capillary blood than venous blood",
+   "In chronic infection Mf is rarely found in blood"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Concentration techniques are not recommended. Concentration techniques are actually recommended to increase the detection of microfilariae in blood samples."
+ },
+ {
+  "q": "Which Plasmodium species has gametocytes present in the peripheral bloodstream with a crescent or banana shape?",
+  "o": [
+   "P. falciparum",
+   "P. ovale",
+   "P. malariae",
+   "P. vivax"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. P. falciparum. The gametocytes of Plasmodium falciparum are characteristically crescent or banana-shaped."
+ },
+ {
+  "q": "Internal auto-infection is caused by the following cestodes except:",
+  "o": [
+   "H. nana",
+   "E. vermicularis",
+   "T. saginata",
+   "T. solium"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. T. saginata. Taenia saginata does not cause internal auto-infection."
+ },
+ {
+  "q": "The only/main definitive host for T. saginata, T. solium, H. nana, and D. latum is:",
+  "o": [
+   "Man",
+   "Rat",
+   "Fish",
+   "Dog"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Man. Humans are the definitive hosts for these parasites."
+ },
+ {
+  "q": "Which one is not correct about the transmission of hookworm infections?",
+  "o": [
+   "Transplacental",
+   "Ingestion of infective egg in the stool",
+   "Ingestion of the filariform larvae present in the soil",
+   "Penetration of the skin by filariform larvae"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Transplacental. Hookworm infections are not transmitted transplacentally."
+ },
+ {
+  "q": "Which one is the infective stage of Plasmodium species during blood transfusion?",
+  "o": [
+   "Sporozoite stages",
+   "Shizoint stages",
+   "Hypnozoite stage",
+   "Merozoite stages"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Merozoite stages. Merozoites are the stage of Plasmodium that can be transmitted through blood transfusion."
+ },
+ {
+  "q": "Which one is not a small intestine nematode?",
+  "o": [
+   "Ascaris lumbricoides",
+   "Hook worm",
+   "Enterobius vermicularis",
+   "Strongyloides stercoralis"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Enterobius vermicularis. Enterobius vermicularis, also known as pinworm, primarily inhabits the large intestine."
+ },
+ {
+  "q": "An infection of both humans and pigs with the larval stages of the parasitic cestode, Taenia solium, is called:",
+  "o": [
+   "Spargnosis",
+   "Hydate cyst",
+   "Coenurusi",
+   "Cysticercosis"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Cysticercosis. Cysticercosis is the infection caused by the larval stage of Taenia solium."
+ },
+ {
+  "q": "Which filarial nematodes have sheathed microfilariae except:",
+  "o": [
+   "Mansonella ozzardi",
+   "Loa loa",
+   "Brugia malayi",
+   "Wuchereria bancrofti"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Mansonella ozzardi. Mansonella ozzardi has unsheathed microfilariae."
+ },
+ {
+  "q": "Which statement is incorrect about the general features of schistosomes?",
+  "o": [
+   "The sexes are separate (they are dioecious",
+   "They are leaf-shaped worms",
+   "They reside in the blood vessels of the definitive host in their life cycles",
+   "They are segmented"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. They are segmented. Schistosomes are not segmented; they are unsegmented flatworms."
+ },
+ {
+  "q": "The dormant liver stages that can activate and invade the blood cells several months or years after the infecting mosquito bite are called:",
+  "o": [
+   "Hypnozoite stages",
+   "Merozoite stage",
+   "Sporozoite stages",
+   "Shizoint stages"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Hypnozoite stages. Hypnozoites are dormant liver stages of Plasmodium species that can reactivate and cause relapses."
+ },
+ {
+  "q": "The species of mosquito most commonly known to serve as a vector for the Plasmodium infection is",
+  "o": [
+   "Glossina",
+   "Anopheles",
+   "Ixodes",
+   "Culex"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Anopheles. Anopheles mosquitoes are the primary vectors for Plasmodium, the causative agent of malaria."
+ },
+ {
+  "q": "Which statement is wrong about Entamoeba histolytica?",
+  "o": [
+   "Dwell in the oral cavity",
+   "Feed on bacteria and tissue cells",
+   "Multiply rapidly in the anaerobic environment of the gut",
+   "When diarrhea occurs, the trophozoites are passed unchanged in the liquid stool"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Dwell in the oral cavity. Entamoeba histolytica typically inhabits the intestines, not the oral cavity."
+ },
+ {
+  "q": "Which form of lymphatic filariasis is characterized by lymphoedema and elephantiasis?",
+  "o": [
+   "Acute lymphatic filariasis",
+   "Both",
+   "Chronic lymphatic filariasis"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Chronic lymphatic filariasis. Chronic lymphatic filariasis is characterized by lymphoedema and elephantiasis."
+ },
+ {
+  "q": "Which one is not a clinical feature of E. vermicularis?",
+  "o": [
+   "Heamaturia",
+   "Nocturnal anal pruritis",
+   "Sleeplessness",
+   "Vulvovaginitis"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Heamaturia. Hematuria (blood in urine) is not a clinical feature of Enterobius vermicularis infection."
+ },
+ {
+  "q": "The host which harbors the adult stage of the parasite or in which the parasites reach sexual maturity is called:",
+  "o": [
+   "Intermediate host",
+   "Reservoir host",
+   "Accidental host",
+   "Definitive host"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Definitive host. The definitive host harbors the adult stage of the parasite or where the parasite reaches sexual maturity."
+ },
+ {
+  "q": "Non-pathogenic species of genus Entamoeba that occur commonly in the human mouth is:",
+  "o": [
+   "E. hartmanni",
+   "E. gingivalis",
+   "E. dispar",
+   "E. coli"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. E. gingivalis. Entamoeba gingivalis is a non-pathogenic species commonly found in the human mouth."
+ },
+ {
+  "q": "What is the infective stage of Plasmodium infection to human beings?",
+  "o": [
+   "Merozoite stages",
+   "Sporozoite stages",
+   "Gametocyte stages",
+   "Shizoint stages"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Sporozoite stages. Sporozoites are the infective stage of Plasmodium that is transmitted to humans through the bite of an infected mosquito."
+ },
+ {
+  "q": "Which is incorrect about cestodes?",
+  "o": [
+   "They have a very elongated body, often hundreds of times shorter than broad",
+   "They have segmented body",
+   "Adult tapeworms usually inhabit the alimentary canal of their hosts",
+   "They possess no gut"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. They have a very elongated body, often hundreds of times shorter than broad. Cestodes have a very elongated body, often hundreds of times longer than broad."
+ },
+ {
+  "q": "Cysticercosis is usually diagnosed by the following except:",
+  "o": [
+   "Stool examination",
+   "X-ray",
+   "Serology",
+   "CT scan"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Stool examination. Cysticercosis is typically diagnosed using imaging techniques like X-ray, CT scan, and serology, not stool examination."
+ },
+ {
+  "q": "From the following cestodes, humans can act as accidental intermediate hosts for:",
+  "o": [
+   "E. granulosus",
+   "D. latum",
+   "T. solium",
+   "H. nana"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. T. solium. Humans can act as accidental intermediate hosts for Taenia solium, leading to cysticercosis. (Check your notes: many textbooks give E. granulosus, hydatid disease, for accidental intermediate host.)"
+ },
+ {
+  "q": "How do sporozoans move from place to place?",
+  "o": [
+   "Tumbling motion",
+   "Gliding motion",
+   "Pseudopodia",
+   "Ameboid movement"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Gliding motion. Sporozoans move using a gliding motion."
+ },
+ {
+  "q": "The biological pathogen that causes a disease, such as a virus, parasite, fungus, or bacterium is called:",
+  "o": [
+   "Causative agent",
+   "Carrier",
+   "Host",
+   "None of the above"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Causative agent. The causative agent is the pathogen that causes a disease."
+ },
+ {
+  "q": "From the following blood fluke/schistosomes, which one has a lateral spine?",
+  "o": [
+   "S. hematobium",
+   "S. japonicum",
+   "S. intrecalatum",
+   "S. mansoni"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. S. mansoni. Schistosoma mansoni has a lateral spine."
+ },
+ {
+  "q": "From the following Plasmodium species, which preferentially invades reticulocytes?",
+  "o": [
+   "P. malariae",
+   "P. falciparum",
+   "P. knowlesi",
+   "P. vivax"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. P. vivax. Plasmodium vivax preferentially invades reticulocytes."
+ },
+ {
+  "q": "Which of the intestinal roundworms is usually transmitted by ingestion of the egg stage?",
+  "o": [
+   "A. duodenale",
+   "Ascaris lumbricoides",
+   "Strongyloides stercoralis",
+   "N. americanus"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Ascaris lumbricoides. Ascaris lumbricoides is transmitted by ingestion of its eggs"
+ },
+ {
+  "q": "From the following cestodes, which has the smallest adult form and the biggest larval form?",
+  "o": [
+   "T. solium",
+   "E. granulosus",
+   "H. nana",
+   "D. latum"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. E. granulosus. Echinococcus granulosus has the smallest adult form and the largest larval form."
+ },
+ {
+  "q": "Infections of Naegleria fowleri through the nasal cavity by aspiration of water contaminated with trophozoites occur while:",
+  "o": [
+   "Under chlorinated swimming pool",
+   "Snuffing water from lakes/ponds",
+   "Bathing in stagnant fresh water/lakes/pools contaminated with sewage/decaying matter",
+   "All are correct"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. All are correct. Infections can occur through all these activities."
+ },
+ {
+  "q": "What is the infective stage for blood flukes/Schistosomes?",
+  "o": [
+   "Miracidium",
+   "Cercaria",
+   "Metacercaria",
+   "Redia"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Cercaria. Cercariae are the infective stage for blood flukes/Schistosomes."
+ },
+ {
+  "q": "Which one is not a solid form of larvae?",
+  "o": [
+   "Coenurus cyst",
+   "Plerocercoid",
+   "Cysticercoids",
+   "Procercoid"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Procercoid. Procercoid is not considered a solid form of larvae. (Check your notes: solid larvae are procercoid, plerocercoid and cysticercoid; coenurus is a cystic form.)"
+ },
+ {
+  "q": "Which statement is not correct about non-invasive amoebiasis?",
+  "o": [
+   "Non-dysenteric diarrhea, abdominal cramps, other GI symptoms",
+   "Ameba colony on intestinal mucosa",
+   "Asymptomatic cyst passer",
+   "Dysenteric diarrhea"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Dysenteric diarrhea. Non-invasive amoebiasis does not typically cause dysenteric diarrhea."
+ },
+ {
+  "q": "Which nematode parasite causes the physical obstruction of the intestine tract?",
+  "o": [
+   "Trichuris trichuria",
+   "Ancylostoma duodenale",
+   "Necator americanus",
+   "Ascaris lumbricoides"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Ascaris lumbricoides. Ascaris lumbricoides can cause physical obstruction of the intestine."
+ },
+ {
+  "q": "Amoebic liver abscess is the most common form of:",
+  "o": [
+   "Extra-intestinal amoebiasis",
+   "Cutaneous amoebiasis",
+   "Pulmonary amoebiasis",
+   "Rectal amoebiasis"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Extra-intestinal amoebiasis. Amoebic liver abscess is the most common form of extra- intestinal amoebiasis"
+ },
+ {
+  "q": "The largest intestinal roundworm is:",
+  "o": [
+   "Trichuris trichiura",
+   "Ascaris lumbricoides",
+   "Strongyloides stercoralis",
+   "Enterobius vermicularis"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Ascaris lumbricoides. Ascaris lumbricoides is the largest intestinal roundworm."
+ },
+ {
+  "q": "Which is the most pathogenic Plasmodium species?",
+  "o": [
+   "P. ovale",
+   "P. falciparum",
+   "P. vivax",
+   "P. malariae"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. P. falciparum. Plasmodium falciparum is the most pathogenic species."
+ },
+ {
+  "q": "Which species of Plasmodium causes the most serious form of malaria and is responsible for the majority of deaths?",
+  "o": [
+   "P. falciparum",
+   "P. ovale",
+   "P. malariae",
+   "P. vivax"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. P. falciparum. Plasmodium falciparum causes the most serious form of malaria and is responsible for the majority of deaths."
+ },
+ {
+  "q": "Which intestinal larvae do not have heart-lung migration?",
+  "o": [
+   "Strongyloides stercoralis",
+   "Hookworm",
+   "Trichuris trichiura",
+   "Ascaris lumbricoides"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Trichuris trichiura. Trichuris trichiura larvae do not undergo heart-lung migration."
+ },
+ {
+  "q": "Which developmental stage is absent in the life cycles of blood fluke?",
+  "o": [
+   "Metacercariae",
+   "Sporocyst",
+   "Miracidium",
+   "Cercaria"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Metacercariae. Blood flukes do not have a metacercariae stage in their life cycle."
+ },
+ {
+  "q": "Which blood fluke eggs are not acid-fast in Ziehl-Neelsen staining?",
+  "o": [
+   "S. japonicum",
+   "S. intrecalatum",
+   "S. hematobium",
+   "S. Mekong"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. S. hematobium. Schistosoma haematobium eggs are not acid-fast in Ziehl-Neelsen staining."
+ },
+ {
+  "q": "What is the infective stage of Giardia lamblia?",
+  "o": [
+   "Oocyst stage",
+   "Cyst stage",
+   "Trophozoite stage",
+   "Sporozoites"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Cyst stage. The cyst stage is the infective stage of Giardia lamblia."
+ },
+ {
+  "q": "Which statement is incorrect about the characteristics of filarial worms?",
+  "o": [
+   "Microfilaria are motile which may be found in blood",
+   "The adults mate in the tissue, producing many progeny called microfilaria",
+   "Inhabit virtually any tissue, blood, and lymphatic vessels",
+   "The microfilaria are small, slender, non-motile forms which may be found in the circulating blood"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. The microfilaria are small, slender, non-motile forms which may be found in the circulating blood. Microfilariae are actually motile."
+ },
+ {
+  "q": "The internal granular portion of the cytoplasm which contains various food inclusions in amoeba is called:",
+  "o": [
+   "Pseudopod",
+   "Endoplasm",
+   "Ectoplasm",
+   "Cytoplasm"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Endoplasm. The endoplasm is the internal granular portion of the cytoplasm that contains various food inclusions."
+ },
+ {
+  "q": "Which one is the sexual cycle in the mosquito that leads to the formation of sporozoites?",
+  "o": [
+   "Gametogony",
+   "Shizogony",
+   "Merogony",
+   "Sporogony"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Sporogony. Sporogony is the sexual cycle in the mosquito that leads to the formation of sporozoites."
+ },
+ {
+  "q": "A branch of biology that deals with the metabolic dependence of parasites on their host for growth and reproduction is called:",
+  "o": [
+   "Bacteriology",
+   "Parasitology",
+   "Virology",
+   "Parasite"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Parasitology. Parasitology is the branch of biology that deals with the metabolic dependence of parasites on their host for growth and reproduction."
+ },
+ {
+  "q": "Which one is not an escape mechanism of parasites from the host immune system?",
+  "o": [
+   "Mimics of host tissue",
+   "Activation of immune response",
+   "Site and cyst formation",
+   "Avoidance of recognition"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Activation of immune response. Parasites escape the immune system by mimicking host tissue, avoiding recognition and forming cysts; activating the immune response works against them."
+ },
+ {
+  "q": "Which one is not a characteristic of S. stercoralis?",
+  "o": [
+   "Parasitic males are present",
+   "Can develop into a free-living generation in the soil outside the human host",
+   "Egg is the infective stage",
+   "Has internal auto-infection"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Parasitic males are present. In Strongyloides stercoralis, parasitic males are not present; only females are parasitic."
+ },
+ {
+  "q": "Which Plasmodium species invades all ages of RBCs?",
+  "o": [
+   "P. ovale",
+   "P. malariae",
+   "P. falciparum",
+   "P. vivax"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. P. falciparum. Plasmodium falciparum can invade red blood cells of all ages."
+ },
+ {
+  "q": "Which stage of amoeba is called feeding, motile, and replicative?",
+  "o": [
+   "Oocyst",
+   "Sporozoites",
+   "Trophozoites",
+   "Cyst"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Trophozoites. Trophozoites are the feeding, motile, and replicative stage of amoebae."
+ },
+ {
+  "q": "The possible parasitic agent causing mild intestinal distress, sleeplessness, itching, and anxiety in a preschool child attending play school is:",
+  "o": [
+   "Enterobius vermicularis",
+   "Trichomonas vaginalis",
+   "Ascaris lumbricoides",
+   "Necator americanus"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Enterobius vermicularis. Enterobius vermicularis, also known as pinworm, commonly causes these symptoms in children."
+ },
+ {
+  "q": "Which statement is not correct about features of parasites?",
+  "o": [
+   "Have longer life span than the host",
+   "Outnumber the host",
+   "Have greater reproductive potential than the host",
+   "Smaller than their host"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Have longer life span than the host. Parasites typically do not have a longer lifespan than their hosts."
+ },
+ {
+  "q": "Which stage is called resistant and infective form?",
+  "o": [
+   "Cyst",
+   "Oocyst",
+   "Sporozoites",
+   "Trophozoites"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Cyst. The cyst stage is resistant and infective."
+ },
+ {
+  "q": "The microfilariae of filarial worms that cause lymphatic filariasis and loiasis can be found in the blood and often show what is called:",
+  "o": [
+   "Sub-nocturnal periodicity",
+   "Periodicity",
+   "Subperiodicity",
+   "Window period"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Periodicity. The microfilariae show periodicity in their presence in the blood."
+ },
+ {
+  "q": "Which nematode parasite male dies after copulation in their life cycles?",
+  "o": [
+   "Wuchereria bancrofti",
+   "Onchocerca volvulus",
+   "Dracunculus medinensis",
+   "Trichinella spiralis"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Dracunculus medinensis. The male Dracunculus medinensis dies after copulation."
+ },
+ {
+  "q": "Amoebic dysentery in man and animals is caused by:",
+  "o": [
+   "Entamoeba (E.) coli",
+   "E. histolytica",
+   "E. gingivalis",
+   "E. dispar"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. E. histolytica. Entamoeba histolytica is the causative agent of amoebic dysentery."
+ },
+ {
+  "q": "All are causative agents for lymphatic filariasis except:",
+  "o": [
+   "Wuchereria bancrofti",
+   "Onchocerca volvulus",
+   "Brugia timori",
+   "Brugia malayi"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Onchocerca volvulus. Onchocerca volvulus causes river blindness, not lymphatic filariasis."
+ },
+ {
+  "q": "Which blood and tissue nematode causes river blindness?",
+  "o": [
+   "Loa loa",
+   "Wuchereria bancrofti",
+   "Brugia malayi",
+   "Onchocerca volvulus"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Onchocerca volvulus. Onchocerca volvulus is the causative agent of river blindness."
+ },
+ {
+  "q": "Which is often referred to as the ‘eye worm’ because the adult worms sometimes migrate across the conjunctiva?",
+  "o": [
+   "Loa loa",
+   "Wuchereria bancrofti",
+   "Brugia malayi",
+   "Brugia timori"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Loa loa. Loa loa is often referred to as the ‘eye worm’ because the adult worms sometimes migrate across the conjunctiva."
+ },
+ {
+  "q": "Which cestode egg is acid-fast stain?",
+  "o": [
+   "E. granulosus",
+   "T. saginata",
+   "H. nana",
+   "T. solium"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. H. nana. Hymenolepis nana eggs are acid-fast stain."
+ },
+ {
+  "q": "The permanent association of two specifically different organisms which depend on each other and the life of one depends on the other is called:",
+  "o": [
+   "Commensalism",
+   "Symbiosis",
+   "Parasitism",
+   "Mutualism"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Symbiosis. Symbiosis is the permanent association of two different organisms that depend on each other."
+ },
+ {
+  "q": "Which cell is first affected by the sporozoites of Plasmodium species upon entering the human host?",
+  "o": [
+   "Lung cells",
+   "Liver cells",
+   "Intestinal cells",
+   "Brain cells"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Liver cells. Sporozoites first infect liver cells upon entering the human host."
+ },
+ {
+  "q": "The key virulence factor used to bind parasites to galactose-containing sugars on host cells is:",
+  "o": [
+   "Amebic protease",
+   "Amebic lectin",
+   "Amoebapores",
+   "Cysteine protease"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Amebic lectin. Amebic lectin binds parasites to galactose-containing sugars on host cells."
+ },
+ {
+  "q": "The transmission of a parasite from an infected mother to child is:",
+  "o": [
+   "Port of transmission",
+   "Vertical mode of transmission",
+   "Horizontal mode of transmission",
+   "Root of transmission"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Vertical mode of transmission. Vertical transmission refers to the transmission of a parasite from mother to child."
+ },
+ {
+  "q": "Which statement is incorrect about the feature that helps to differentially diagnose podoconiosis from parasitic elephantiasis?",
+  "o": [
+   "Durinal microfilaria",
+   "There is hydrocoele, eosinophilia",
+   "Nocturnal microfilaraemia",
+   "Very slow onset of oedema"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Durinal microfilaria. Podoconiosis is not associated with microfilariae, which are characteristic of parasitic elephantiasis."
+ },
+ {
+  "q": "Which one is not a source of exposure to parasitic infections?",
+  "o": [
+   "Contaminated water",
+   "Contaminated soil",
+   "Sterile blood",
+   "Contaminated food"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Sterile blood. Sterile blood is not a source of exposure to parasitic infections."
+ },
+ {
+  "q": "Entamoeba histolytica moves from place to place with the help of:",
+  "o": [
+   "Pseudopodia",
+   "Gliding movement",
+   "Cilia",
+   "Flagella"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Pseudopodia. Entamoeba histolytica moves using pseudopodia."
+ },
+ {
+  "q": "An association where the metabolism of an individual at a species depends on another species is called:",
+  "o": [
+   "Symbiosis",
+   "Mutualism",
+   "Parasitism",
+   "Commensalism"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Parasitism. Parasitism is an association where the metabolism of an individual at a species depends on another species."
+ },
+ {
+  "q": "Which specimen is not used for the diagnosis of filarial nematodes?",
+  "o": [
+   "Skin",
+   "Nodule",
+   "Blood",
+   "Stool"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Stool. Stool is not typically used for the diagnosis of filarial nematodes."
+ },
+ {
+  "q": "Which intestinal nematode is characterized by chronic profuse mucus and bloody diarrhea with abdominal pains and edematous prolapsed rectum?",
+  "o": [
+   "Ascaris lumbricoides",
+   "Enterobius vermicularic",
+   "Strongyloides stercoralis",
+   "Trichuris trichiura"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Trichuris trichiura. Trichuris trichiura can cause chronic profuse mucus and bloody diarrhea with abdominal pains and edematous prolapsed rectum."
+ },
+ {
+  "q": "Which intestinal flagellate causes lactose intolerance?",
+  "o": [
+   "E. histolytica",
+   "G. lamblia",
+   "T. vaginalis",
+   "T. hominis"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. G. lamblia. Giardia lamblia is known to cause lactose intolerance."
+ },
+ {
+  "q": "Which malaria paroxysm stages are correctly sequenced?",
+  "o": [
+   "The hot stages, the loss of weight stages and the sweating stage",
+   "The cold stage, the hot stage and the sweating stage",
+   "The cold stage, the itching stage and the fever stage",
+   "The asymptomatic stage, the symptomatic stage and the sweating stage"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. The cold stage, the hot stage and the sweating stage. This sequence correctly describes the stages of malaria paroxysm."
+ },
+ {
+  "q": "Giardiasis can be transmitted from person to person through different ways except:",
+  "o": [
+   "Person to person",
+   "Blood transfusion",
+   "Sexually among homosexuals (fecal-oral contact)",
+   "Ingestion of fecally contaminated food or water"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Blood transfusion. Giardiasis is not typically transmitted through blood transfusion."
+ },
+ {
+  "q": "Which of the following is not a prevention and control measure for A. lumbricoides?",
+  "o": [
+   "Avoiding using night soil as fertilizer",
+   "Using latrine",
+   "Washing hands before eating",
+   "Wearing shoes"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Wearing shoes. Wearing shoes is not directly related to the prevention and control of Ascaris lumbricoides."
+ },
+ {
+  "q": "An organism which transmits a parasite from an infected host to a non-infected host is called:",
+  "o": [
+   "Vector",
+   "Causative agent",
+   "Carrier",
+   "Host"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Vector. A vector is an organism that transmits a parasite from an infected host to a non- infected host."
+ },
+ {
+  "q": "An animal host to a parasite which is not the usual host species for that parasite is called:",
+  "o": [
+   "Intermediate host",
+   "Accidental host",
+   "Definitive host",
+   "Reservoir host"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Accidental host. An accidental host is an animal host to a parasite that is not the usual host species for that parasite."
+ },
+ {
+  "q": "Which statement is incorrect about Loa loa parasite infections?",
+  "o": [
+   "They can be seen under the eyelids",
+   "Adult worms also migrate in subconjunctival tiss",
+   "They can cause inflammation and irritation but also blindness",
+   "The arms are most frequently affected"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. The arms are most frequently affected. Loa loa typically affects the eyes and surrounding tissues, not the arms."
+ },
+ {
+  "q": "What are types of larva migrans?",
+  "o": [
+   "Cutaneous Larva Migrans",
+   "All Of The Above",
+   "Ocular Larva Migrans",
+   "Visceral Larva Migrans"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. All Of The Above. Larva migrans can be cutaneous, ocular, or visceral."
+ },
+ {
+  "q": "Which one is the asexual cycle that leads to the formation of merozoite, and leads to the formation of gametocytes?",
+  "o": [
+   "Sporogony",
+   "Gametogony",
+   "Merogony",
+   "Shizogony"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Shizogony. Shizogony is the asexual cycle that leads to the formation of merozoites and subsequently gametocytes."
+ },
+ {
+  "q": "Which filarial nematode has unsheathed microfilariae except?",
+  "o": [
+   "Mansonella ozzardi",
+   "Onchocerca volvulus",
+   "M. streptocerca",
+   "W. bancrofti"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. W. bancrofti. Wuchereria bancrofti has sheathed microfilariae."
+ },
+ {
+  "q": "What is the infective stage of T. saginata infections?",
+  "o": [
+   "Cysticercus bovis",
+   "Hydrated cyst",
+   "Sparganum",
+   "Cysticercus cellulose"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Cysticercus bovis. The infective stage of Taenia saginata is the cysticercus bovis."
+ },
+ {
+  "q": "Which larval form of the following nematodes is found in stool except?",
+  "o": [
+   "Necator americanus",
+   "Ancylostoma duodenale",
+   "Strongyloides stercoralis",
+   "Ascaris lumbricoides"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Ascaris lumbricoides. The larval form of Ascaris lumbricoides is not typically found in stool."
+ },
+ {
+  "q": "Which form of skin disease during onchocerciasis does not occur?",
+  "o": [
+   "Sowda",
+   "Elephant skin",
+   "Leopard skin depigmentation",
+   "Larval currens"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Larval currens. Larval currens is not a form of skin disease associated with onchocerciasis."
+ },
+ {
+  "q": "Which statement is incorrect about the general characteristics of cestodes?",
+  "o": [
+   "Dorsoventerally flattened",
+   "They have a digestive system, or when present it is rudimentary and with anus.",
+   "They are provided with a nervous system and an elaborate excretory apparatus.",
+   "Bilaterally symmetrical"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. They have a digestive system, or when present it is rudimentary and with anus. Cestodes do not have a digestive system; they absorb nutrients directly through their body surface."
+ },
+ {
+  "q": "The most serious complicated cerebral malaria is mostly caused by:",
+  "o": [
+   "P. falciparum",
+   "P. vivax",
+   "P. ovalev",
+   "P. malariae"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. P. falciparum. Plasmodium falciparum is responsible for the most serious and complicated cases of cerebral malaria."
+ },
+ {
+  "q": "The host on which some development of the parasite occurs or on which the parasite possesses its asexual stage is called:",
+  "o": [
+   "Accidental host",
+   "None of the above",
+   "Definitive host",
+   "Intermediate host"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Intermediate host. An intermediate host is where some development of the parasite occurs or where the parasite possesses its asexual stage."
+ },
+ {
+  "q": "Select the incorrect statement about nematodes:",
+  "o": [
+   "Larva of hookworm species found in urine",
+   "Adult worm of S. stercoralis can be found in soil",
+   "Adult worm of A. lumbricoides inhabit small intestinel",
+   "Adult worms of E. vermicularis can be found in stool"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Larva of hookworm species found in urine. Hookworm larvae are not typically found in urine; they are found in soil."
+ }
+]
