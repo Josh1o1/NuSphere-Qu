@@ -2,31 +2,31 @@
  {
   "type": "short",
   "q": "Mention at least four medical importance of studying protozoan parasites.",
-  "answer": "Protozoa cause major human and animal illness worldwide; about 10,000 species are parasites; knowing their life cycles allows diagnosis, treatment and control; their organelles resemble the host's, so drug development is difficult; they cause opportunistic infections in AIDS; they reproduce fast and can be used in research.",
+  "answer": "Medical importance of protozoan parasites:\n◆ Cause major illness in humans and animals worldwide (e.g. malaria, amoebiasis, giardiasis)\n◆ About 10,000 species are parasites, so knowing them is needed for diagnosis, treatment and control\n◆ Their cells resemble the host’s, so drug development is difficult\n◆ Cause opportunistic infections in AIDS patients (e.g. Cryptosporidium, microsporidia)\n◆ Reproduce quickly and tend to cause immunity, which helps vaccine and research work\n◆ Harmless commensals must be told apart from true pathogens",
   "e": "Cover these key points in your answer."
  },
  {
   "type": "short",
   "q": "List and describe the basic structure of protozoan parasites.",
-  "answer": "Cell membrane or pellicle (covering); cytoplasm with ectoplasm (clear outer layer) and endoplasm (granular, with food inclusions); one or more nuclei with karyosome; organelles of locomotion (pseudopodia, flagella, cilia); food vacuoles, cytostome or peristome for feeding; contractile vacuole in free-living forms; mitochondria and other organelles.",
+  "answer": "Basic structure of a protozoan parasite:\n◆ Cell membrane or pellicle — the outer covering\n◆ Cytoplasm — clear outer ectoplasm and granular inner endoplasm with food inclusions\n◆ Nucleus — one or more, with a karyosome\n◆ Organelles of movement — pseudopodia, flagella or cilia\n◆ Feeding structures — food vacuoles, cytostome or peristome\n◆ Contractile vacuole — in free-living forms, expels water\n◆ Mitochondria and other organelles",
   "e": "Cover these key points in your answer."
  },
  {
   "type": "short",
   "q": "Mention conditions for encystment and the importance of encystation in protozoa.",
-  "answer": "Conditions: loss of food, desiccation, increased salt/tonicity, and changes in oxygen, pH or temperature. Importance: the cyst is a resistant, dormant stage that survives outside the host, is usually the infective stage, and protects against drying and harsh conditions; some species multiply inside the cyst.",
+  "answer": "Conditions for encystment:\n◆ Loss of food\n◆ Drying (desiccation)\n◆ Increased salt or tonicity\n◆ Changes in oxygen, pH or temperature\n\nImportance of encystation:\n◆ The cyst is a resistant, dormant stage\n◆ Survives outside the host and is usually the infective stage\n◆ Protects the parasite from drying and harsh conditions\n◆ Some species multiply inside the cyst",
   "e": "Cover these key points in your answer."
  },
  {
   "type": "short",
   "q": "Mention and explain laboratory diagnosis of intestinal and extra-intestinal amoebiasis.",
-  "answer": "Intestinal: examine at least 3 stool samples; cysts in formalin with concentration and wet mount; trophozoites in PVA or SAF with trichrome or iron-hematoxylin smear; antigen (ELISA) or PCR to separate E. histolytica from E. dispar (do not concentrate stool for antigen tests). Extra-intestinal: antibody (IgG) in blood; ultrasound, CT or MRI for liver abscess; biopsy or aspirate when needed.",
+  "answer": "Intestinal amoebiasis:\n◆ Examine at least 3 stool samples, 2–3 days apart\n◆ Cysts: formalin, concentration, wet mount\n◆ Trophozoites: PVA or SAF, then a trichrome or iron-hematoxylin stained smear\n◆ Antigen test (ELISA) separates E. histolytica from E. dispar — do not concentrate the stool first\n◆ PCR: very accurate but expensive\n\nExtra-intestinal amoebiasis:\n◆ Antibody (IgG) test in blood — positive in 75–85% of active cases\n◆ Ultrasound, CT or MRI to show a liver abscess\n◆ Barium enema or biopsy for ulcers and ameboma",
   "e": "Cover these key points in your answer."
  },
  {
   "type": "short",
   "q": "Mention the similarities and differences between Naegleria fowleri and Acanthamoeba species.",
-  "answer": "Similarities: both are free-living in water or soil, both can infect the brain, neither spreads from person to person, and both have a trophozoite and a cyst. Differences: Naegleria has 3 forms (trophozoite, flagellate, cyst), enters through the nose, and causes acute PAM in healthy swimmers; Acanthamoeba has 2 forms, enters through skin, eye or lungs, and causes chronic GME in immunosuppressed people or keratitis in contact lens wearers.",
+  "answer": "Similarities:\n◆ Both are free-living in water and soil\n◆ Both can infect the brain\n◆ Neither spreads from person to person\n◆ Both have a trophozoite and a cyst stage\n\nDifferences:\n◆ Forms — Naegleria: 3 (trophozoite, flagellate, cyst) | Acanthamoeba: 2 (trophozoite, cyst)\n◆ Entry — Naegleria: nose while swimming | Acanthamoeba: skin cuts, eye or inhalation\n◆ Disease — Naegleria: acute PAM, death in days | Acanthamoeba: chronic GME or keratitis\n◆ Patients — Naegleria: healthy swimmers | Acanthamoeba: immunosuppressed people or contact lens wearers",
   "e": "Cover these key points in your answer."
  }
 ]
