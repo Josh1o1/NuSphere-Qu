@@ -1,0 +1,162 @@
+[
+ {
+  "q": "Membrane-bound vacuole in the amoeba cytoplasm that collects and expels water is the:",
+  "o": [
+   "Endoplasm",
+   "Contractile vacuole",
+   "Karyosome",
+   "Chromatin"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Contractile vacuole. The contractile vacuole removes excess water."
+ },
+ {
+  "q": "Amoebic dysentery is prevalent among:",
+  "o": [
+   "Females",
+   "Males",
+   "Female homosexuals",
+   "Male homosexuals"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Male homosexuals. Oral-anal contact raises risk in male homosexuals."
+ },
+ {
+  "q": "Contamination of contact lenses could lead to eye infection with:",
+  "o": [
+   "Acanthamoeba species",
+   "Balamuthia species",
+   "Naegleria fowleri",
+   "A and B",
+   "None"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Acanthamoeba species. Acanthamoeba causes keratitis in lens wearers."
+ },
+ {
+  "q": "Select the best sample for hepatic amoebiasis:",
+  "o": [
+   "Stool",
+   "Blood",
+   "Sputum",
+   "CSF"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Blood. Antibody tests on blood help; stool is often negative in liver abscess."
+ },
+ {
+  "q": "When are you most likely to observe amoeba trophozoites on faecal examination?",
+  "o": [
+   "Flotation of a well-formed sample",
+   "Flotation of a watery sample",
+   "Direct smear of a well-formed sample",
+   "Direct smear of a watery sample",
+   "All"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Direct smear of a watery sample. Trophozoites are passed in watery stool and must be seen fresh."
+ },
+ {
+  "q": "The main basis of classification of phylum Protozoa is:",
+  "o": [
+   "Size",
+   "Locomotory organelle",
+   "Shape",
+   "Number of nuclei"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Locomotory organelle. Groups are named by how they move."
+ },
+ {
+  "q": "Which of the following is NOT a locomotory organ of protozoa?",
+  "o": [
+   "Pseudopodia",
+   "Cilia",
+   "Flagella",
+   "None"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. None. All three are locomotory organs, so the answer is None."
+ },
+ {
+  "q": "Entamoeba histolytica is usually found in the:",
+  "o": [
+   "Lung",
+   "Intestine",
+   "Liver",
+   "Mouth",
+   "None"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Intestine. It lives in the large intestine."
+ },
+ {
+  "q": "Pseudopodia is the characteristic feature of:",
+  "o": [
+   "Sarcodina",
+   "Sporozoa",
+   "Ciliophora",
+   "Mastigophora",
+   "None"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Sarcodina. Sarcodina (amoebas) move by pseudopodia."
+ },
+ {
+  "q": "Amoebic dysentery is caused by:",
+  "o": [
+   "E. histolytica",
+   "E. gingivalis",
+   "E. coli",
+   "E. hartmanni",
+   "All"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. E. histolytica. Only E. histolytica causes dysentery."
+ },
+ {
+  "q": "The disease caused by E. gingivalis spreads through:",
+  "o": [
+   "Housefly",
+   "Kissing",
+   "Anopheles",
+   "Air"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Kissing. Direct oral contact."
+ },
+ {
+  "q": "Which one resides in the mouth of human beings?",
+  "o": [
+   "E. histolytica",
+   "E. gingivalis",
+   "E. coli",
+   "E. hartmanni"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. E. gingivalis. E. gingivalis lives on gums and tonsils."
+ },
+ {
+  "q": "Infection with E. histolytica is prevented by:",
+  "o": [
+   "Avoiding kissing",
+   "Uncontaminated food and water",
+   "Avoiding the patient’s clothes",
+   "None of the above"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Uncontaminated food and water. It spreads by the fecal-oral route."
+ },
+ {
+  "q": "Which statement about Entamoeba is FALSE?",
+  "o": [
+   "All species of Entamoeba cause disease",
+   "They have two life stages: trophozoites and cysts",
+   "They move by pseudopod motion",
+   "Areas with poor sanitation have the most cases",
+   "None"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. All species of Entamoeba cause disease. Most Entamoeba species are harmless commensals."
+ }
+]

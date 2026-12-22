@@ -1,0 +1,80 @@
+[
+ {
+  "q": "Match: Naegleria fowleri",
+  "o": [
+   "Granulomatous amoebic encephalitis",
+   "Hepatic amoebiasis",
+   "Mouth amoeba with trophozoite stage only",
+   "Small race of E. histolytica",
+   "The largest amoeba in the human intestine",
+   "Primary meningoencephalitis"
+  ],
+  "a": 5,
+  "e": "Correct answer: F. Primary meningoencephalitis. Naegleria causes primary amoebic meningoencephalitis (PAM)."
+ },
+ {
+  "q": "Match: Acanthamoeba species",
+  "o": [
+   "Granulomatous amoebic encephalitis",
+   "Hepatic amoebiasis",
+   "Mouth amoeba with trophozoite stage only",
+   "Small race of E. histolytica",
+   "The largest amoeba in the human intestine",
+   "Primary meningoencephalitis"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Granulomatous amoebic encephalitis. Acanthamoeba causes granulomatous amoebic encephalitis (GME)."
+ },
+ {
+  "q": "Match: E. gingivalis",
+  "o": [
+   "Granulomatous amoebic encephalitis",
+   "Hepatic amoebiasis",
+   "Mouth amoeba with trophozoite stage only",
+   "Small race of E. histolytica",
+   "The largest amoeba in the human intestine",
+   "Primary meningoencephalitis"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Mouth amoeba with trophozoite stage only. E. gingivalis lives in the mouth and has no cyst stage."
+ },
+ {
+  "q": "Match: E. hartmanni",
+  "o": [
+   "Granulomatous amoebic encephalitis",
+   "Hepatic amoebiasis",
+   "Mouth amoeba with trophozoite stage only",
+   "Small race of E. histolytica",
+   "The largest amoeba in the human intestine",
+   "Primary meningoencephalitis"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Small race of E. histolytica. E. hartmanni is the small race of E. histolytica."
+ },
+ {
+  "q": "Match: E. coli",
+  "o": [
+   "Granulomatous amoebic encephalitis",
+   "Hepatic amoebiasis",
+   "Mouth amoeba with trophozoite stage only",
+   "Small race of E. histolytica",
+   "The largest amoeba in the human intestine",
+   "Primary meningoencephalitis"
+  ],
+  "a": 4,
+  "e": "Correct answer: E. The largest amoeba in the human intestine. E. coli is the large non-pathogenic intestinal amoeba."
+ },
+ {
+  "q": "Match: Extra-intestinal amoebiasis",
+  "o": [
+   "Granulomatous amoebic encephalitis",
+   "Hepatic amoebiasis",
+   "Mouth amoeba with trophozoite stage only",
+   "Small race of E. histolytica",
+   "The largest amoeba in the human intestine",
+   "Primary meningoencephalitis"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Hepatic amoebiasis. The liver abscess is the commonest extra-intestinal form."
+ }
+]

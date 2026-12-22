@@ -1,0 +1,162 @@
+[
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: All protozoan parasites have a wide range of hosts.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False. Many protozoa are host-specific."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Trophozoite of E. histolytica is found in stool of chronic asymptomatic patients.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False. Asymptomatic carriers pass cysts in formed stool; trophozoites appear in diarrheic stool."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: E. histolytica can be transmitted through ingestion of mature cyst from contaminated food and water.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True. The mature cyst is the infective stage."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Excystation of E. histolytica occurs in the lower part of the large intestine.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False. Excystation happens in the small intestine; trophozoites then colonize the large intestine."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Matured cyst is the infective form of free-living pathogenic amoeba.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False. Naegleria infects as a trophozoite; Acanthamoeba can infect as trophozoite or cyst."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Most protozoan parasites are commensals.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True. Most intestinal protozoa are harmless commensals; only a few cause disease. (Check with your notes.)"
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: There are no known animal reservoir hosts for T. b. gambiense.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False. Domestic animals can be reservoirs for gambiense."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: The primary diagnostic form of all trypanosomiasis is the trypomastigote.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True. Trypomastigotes are seen in blood."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: The symptoms of hemoflagellate infections range from minor, such as irritation at the infection site, to serious.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True. Severity varies from local irritation to fatal disease."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Chlorinated water is sufficient to kill Giardia lamblia cysts.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False. Cysts resist chlorine; boil, filter or use iodine."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Acute stage of giardiasis is associated with vitamin B12 malabsorption and lactose intolerance.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False. These belong to the subacute or chronic stage."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Both female and male sexes are equally susceptible to T. vaginalis.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True. Both are susceptible, but women show symptoms more often."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Species of Leishmania are differentiated on the basis of geographical distribution.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True. Species look alike; clinical, geographic and immunologic features separate them."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Amastigote of visceral leishmaniasis multiplies in skin macrophages.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False. In visceral disease they multiply in macrophages of the spleen, liver and bone marrow."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Giardia lamblia nuclei are not visible in an unstained saline wet mount.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True. Nuclei show up after staining."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: The amastigote serves as the infective stage for the sand fly.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True. The sand fly picks up amastigotes with its blood meal."
+ }
+]
