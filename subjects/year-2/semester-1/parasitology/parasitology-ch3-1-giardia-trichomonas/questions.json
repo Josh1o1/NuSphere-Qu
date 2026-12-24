@@ -1,0 +1,233 @@
+[
+ {
+  "q": "Which luminal flagellates have NO cyst stage?",
+  "o": [
+   "Chilomastix",
+   "Trichomonas",
+   "Giardia",
+   "Retortamonas"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Trichomonas. All Trichomonas species exist only as trophozoites."
+ },
+ {
+  "q": "Where does Giardia lamblia live?",
+  "o": [
+   "Mouth",
+   "Vagina",
+   "Large intestine",
+   "Small intestine"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Small intestine. It lives in the duodenum and jejunum."
+ },
+ {
+  "q": "What is the infective stage of Giardia lamblia?",
+  "o": [
+   "Cyst",
+   "Trophozoite",
+   "Oocyst",
+   "Sporozoite"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Cyst. Swallowed cysts excyst in the duodenum."
+ },
+ {
+  "q": "How many nuclei does a Giardia trophozoite have?",
+  "o": [
+   "1",
+   "2",
+   "8",
+   "4"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. 2. Trophozoite = 2 nuclei; cyst = 4 nuclei."
+ },
+ {
+  "q": "Which stool picture is typical of giardiasis?",
+  "o": [
+   "Greasy, foul-smelling and without blood",
+   "Rice-water",
+   "Black tarry stool",
+   "Bloody and mucoid"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Greasy, foul-smelling and without blood. Fatty, foul, frothy stool with no blood or mucus."
+ },
+ {
+  "q": "What is the drug of choice for giardiasis?",
+  "o": [
+   "Metronidazole",
+   "Suramin",
+   "Chloroquine",
+   "Amphotericin B"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Metronidazole. Metronidazole cures over 90%."
+ },
+ {
+  "q": "Which method reliably kills Giardia cysts in water?",
+  "o": [
+   "Chlorination in cold water",
+   "Cold storage",
+   "Boiling for at least 1 minute",
+   "Sedimentation"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Boiling for at least 1 minute. Cysts resist chlorine; boil, filter or use iodine."
+ },
+ {
+  "q": "Which protozoan is the most frequent STD pathogen?",
+  "o": [
+   "Giardia lamblia",
+   "Trichomonas vaginalis",
+   "Entamoeba histolytica",
+   "Balantidium coli"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Trichomonas vaginalis. T. vaginalis is transmitted sexually as a trophozoite."
+ },
+ {
+  "q": "How does T. vaginalis move under the microscope?",
+  "o": [
+   "Slow pseudopodia",
+   "Gliding",
+   "Cilia waves",
+   "Jerky, on the spot"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Jerky, on the spot. Jerky, non-directional motility on a wet mount."
+ },
+ {
+  "q": "“Strawberry cervix” is a sign of:",
+  "o": [
+   "Giardiasis",
+   "Chagas disease",
+   "Amoebiasis",
+   "Trichomoniasis"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Trichomoniasis. Seen in about 2% of women with T. vaginalis."
+ },
+ {
+  "q": "Which culture medium grows Trichomonas vaginalis?",
+  "o": [
+   "Blood agar",
+   "Diamond’s medium",
+   "Sabouraud agar",
+   "MacConkey agar"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Diamond’s medium. Diamond’s medium is used for in vitro culture."
+ },
+ {
+  "q": "How does a Giardia trophozoite attach to the gut wall?",
+  "o": [
+   "Cilia",
+   "Adhesive disk",
+   "Pseudopodia",
+   "Hooks"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Adhesive disk. The adhesive disk sticks to the microvilli."
+ },
+ {
+  "q": "Giardia reproduces by:",
+  "o": [
+   "Conjugation",
+   "Longitudinal binary fission",
+   "Sporogony",
+   "Schizogony"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Longitudinal binary fission. It divides lengthwise."
+ },
+ {
+  "q": "Why can giardiasis cause lactose intolerance?",
+  "o": [
+   "It infects red cells",
+   "It destroys the liver",
+   "Villus damage lowers enzymes such as lactase",
+   "It blocks the colon"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Villus damage lowers enzymes such as lactase. Damaged villi cause malabsorption."
+ },
+ {
+  "q": "How should stool be collected for Giardia?",
+  "o": [
+   "Only after a meal",
+   "One sample only",
+   "3 samples on non-consecutive days",
+   "Daily for a week"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. 3 samples on non-consecutive days. Cysts are passed irregularly."
+ },
+ {
+  "q": "Which drug can be used for giardiasis in pregnancy?",
+  "o": [
+   "Paromomycin",
+   "Suramin",
+   "Chloroquine",
+   "Melarsoprol"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Paromomycin. Paromomycin is the alternative in pregnancy."
+ },
+ {
+  "q": "Trichomoniasis in men is often:",
+  "o": [
+   "Asymptomatic",
+   "The cause of bloody diarrhea",
+   "The cause of strawberry cervix",
+   "Fatal"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Asymptomatic. 50–90% of infected men have no symptoms."
+ },
+ {
+  "q": "Which stain makes T. vaginalis glow orange among green pus cells?",
+  "o": [
+   "Gram stain",
+   "India ink",
+   "Ziehl-Neelsen",
+   "Acridine orange"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Acridine orange. Acridine orange fluoresces the parasite orange."
+ },
+ {
+  "q": "Which Trichomonas species lives in the mouth?",
+  "o": [
+   "Trichomonas hominis",
+   "Giardia",
+   "Trichomonas tenax",
+   "Trichomonas vaginalis"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Trichomonas tenax. T. tenax is the oral commensal."
+ },
+ {
+  "q": "A single 2 g dose of metronidazole can treat:",
+  "o": [
+   "Chagas disease",
+   "Trichomonas vaginalis",
+   "Naegleria infection",
+   "Sleeping sickness"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Trichomonas vaginalis. Treat the partner too."
+ },
+ {
+  "q": "Which of these is spread by the fecal-oral route?",
+  "o": [
+   "Trichomonas vaginalis",
+   "Giardia lamblia",
+   "Leishmania donovani",
+   "Trypanosoma brucei"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Giardia lamblia. Trichomonas is sexual; Giardia is by cysts in food or water."
+ }
+]

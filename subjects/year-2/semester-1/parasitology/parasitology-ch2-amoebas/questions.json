@@ -1,0 +1,266 @@
+[
+ {
+  "q": "What is the infective stage of Entamoeba histolytica?",
+  "o": [
+   "Oocyst",
+   "Trophozoite",
+   "Immature cyst",
+   "Mature cyst"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Mature cyst. Infection follows swallowing mature cysts."
+ },
+ {
+  "q": "How many nuclei does a mature E. histolytica cyst have?",
+  "o": [
+   "1",
+   "2",
+   "8",
+   "4"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. 4. E. histolytica cysts have 4 nuclei (E. coli has 8)."
+ },
+ {
+  "q": "Which non-pathogenic amoeba has 8 nuclei in its mature cyst?",
+  "o": [
+   "Entamoeba hartmanni",
+   "Entamoeba coli",
+   "Entamoeba histolytica",
+   "Endolimax nana"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Entamoeba coli. E. coli cysts have 8 nuclei."
+ },
+ {
+  "q": "Amoebic dysentery gives stools that contain:",
+  "o": [
+   "Rice-water fluid",
+   "Fat and foam only",
+   "Blood and mucus",
+   "Undigested food only"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Blood and mucus. Invasive amoebiasis causes bloody, mucoid stools with tenesmus."
+ },
+ {
+  "q": "The most common extra-intestinal site of amoebiasis is the:",
+  "o": [
+   "Liver",
+   "Brain",
+   "Lung",
+   "Skin"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Liver. Amoebic liver abscess is the most common extra-intestinal form."
+ },
+ {
+  "q": "Which drug is used for acute amoebic dysentery?",
+  "o": [
+   "Suramin",
+   "Metronidazole",
+   "Benznidazole",
+   "Chloroquine alone"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Metronidazole. Metronidazole or tinidazole, then a luminal agent."
+ },
+ {
+  "q": "Which preservative suits trophozoites for permanent stained smears?",
+  "o": [
+   "Plain tap water",
+   "PVA or SAF",
+   "Alcohol only",
+   "5% formalin"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. PVA or SAF. Formalin preserves cysts; PVA/SAF preserves trophozoites."
+ },
+ {
+  "q": "Which stool specimen should NOT be concentrated before testing?",
+  "o": [
+   "Specimen for EIA antigen test",
+   "Specimen for cyst search",
+   "Specimen for wet mount",
+   "Specimen for formalin fixation"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Specimen for EIA antigen test. Antigens are lost during concentration."
+ },
+ {
+  "q": "Which amoeba lives in the mouth and has no cyst stage?",
+  "o": [
+   "Iodamoeba bütschlii",
+   "Endolimax nana",
+   "Entamoeba gingivalis",
+   "Entamoeba coli"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Entamoeba gingivalis. E. gingivalis is spread by direct oral contact."
+ },
+ {
+  "q": "Naegleria fowleri usually enters the body through the:",
+  "o": [
+   "Skin cuts",
+   "Mosquito bite",
+   "Mouth in food",
+   "Nose while swimming"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Nose while swimming. It travels up the olfactory nerve to the brain."
+ },
+ {
+  "q": "Naegleria fowleri causes:",
+  "o": [
+   "Amoebic keratitis",
+   "Amoebic dysentery",
+   "Liver abscess",
+   "Primary amoebic meningoencephalitis (PAM)"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Primary amoebic meningoencephalitis (PAM). PAM is acute and usually fatal within days."
+ },
+ {
+  "q": "Contact lens wearers are at risk of keratitis from:",
+  "o": [
+   "Entamoeba histolytica",
+   "Acanthamoeba",
+   "Naegleria fowleri",
+   "Giardia lamblia"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Acanthamoeba. Acanthamoeba infects the cornea; use sterile lens solution."
+ },
+ {
+  "q": "Entamoeba hartmanni is mainly distinguished from E. histolytica by its:",
+  "o": [
+   "Apical complex",
+   "Number of flagella",
+   "Cilia",
+   "Small size (under 10 µm)"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Small size (under 10 µm). E. hartmanni is the “small race”."
+ },
+ {
+  "q": "How many stool samples should be examined for amoebiasis?",
+  "o": [
+   "2 on the same day",
+   "At least 3, 2–3 days apart",
+   "10 in one week",
+   "Only 1"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. At least 3, 2–3 days apart. Several samples are needed because excretion varies."
+ },
+ {
+  "q": "Diarrheic stool in amoebiasis mainly contains:",
+  "o": [
+   "Oocysts",
+   "Eggs",
+   "Trophozoites",
+   "Cysts"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Trophozoites. Diarrhea passes trophozoites; formed stool passes cysts."
+ },
+ {
+  "q": "E. histolytica trophozoites mainly colonize the:",
+  "o": [
+   "Stomach",
+   "Cecum and rectosigmoid",
+   "Duodenum",
+   "Gallbladder"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Cecum and rectosigmoid. They live in the large intestine."
+ },
+ {
+  "q": "E. histolytica and E. dispar can be told apart by:",
+  "o": [
+   "Wet mount alone",
+   "Number of cyst nuclei",
+   "Antigen test or PCR",
+   "Cyst size"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Antigen test or PCR. They look identical under the microscope."
+ },
+ {
+  "q": "Chromatoid bodies are found in the genus:",
+  "o": [
+   "Entamoeba",
+   "Giardia",
+   "Trichomonas",
+   "Naegleria"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Entamoeba. Chromatoid bodies are RNA-protein masses in Entamoeba."
+ },
+ {
+  "q": "Which test is best for chronic or extra-intestinal amoebiasis?",
+  "o": [
+   "Urine test",
+   "Skin test",
+   "Antibody (IgG) test",
+   "Wet mount only"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Antibody (IgG) test. IgG stays high for years and suits chronic or liver disease."
+ },
+ {
+  "q": "An ameboma is:",
+  "o": [
+   "A granuloma or mass in the colon wall",
+   "A brain cyst",
+   "A liver abscess",
+   "A skin ulcer"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. A granuloma or mass in the colon wall. It can cause bowel obstruction."
+ },
+ {
+  "q": "Which is NOT reliable for making water safe from amoebic cysts?",
+  "o": [
+   "Boiling then cooling",
+   "Chlorine",
+   "Boiling",
+   "Iodine"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Chlorine. Boil or use iodine; chlorine is not reliable."
+ },
+ {
+  "q": "How many forms does Naegleria fowleri have?",
+  "o": [
+   "Two",
+   "Three: trophozoite, flagellate and cyst",
+   "One",
+   "Four"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Three: trophozoite, flagellate and cyst. Naegleria is an amoeboflagellate with 3 forms."
+ },
+ {
+  "q": "How can PAM be prevented?",
+  "o": [
+   "Washing hands only",
+   "Cooking meat well",
+   "Mosquito nets",
+   "Nose plugs or head above warm fresh water"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Nose plugs or head above warm fresh water. The amoeba enters through the nose."
+ },
+ {
+  "q": "GME caused by Acanthamoeba mainly affects:",
+  "o": [
+   "Immunosuppressed people, e.g. AIDS",
+   "Newborns only",
+   "Healthy swimmers",
+   "Contact lens wearers only"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Immunosuppressed people, e.g. AIDS. It is chronic and usually fatal."
+ }
+]

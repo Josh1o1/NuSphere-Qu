@@ -1,0 +1,145 @@
+[
+ {
+  "q": "Sleeping sickness is spread by the:",
+  "o": [
+   "Anopheles mosquito",
+   "Reduviid bug",
+   "Sandfly",
+   "Tsetse fly"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Tsetse fly. The tsetse fly (Glossina) transmits African trypanosomiasis."
+ },
+ {
+  "q": "Chagas disease is spread by the:",
+  "o": [
+   "Reduviid (triatomine) bug",
+   "Blackfly",
+   "Sandfly",
+   "Tsetse fly"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Reduviid (triatomine) bug. Infective feces of the bug enter the bite wound."
+ },
+ {
+  "q": "The diagnostic stage of Trypanosoma in blood is the:",
+  "o": [
+   "Amastigote",
+   "Promastigote",
+   "Trypomastigote",
+   "Cyst"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Trypomastigote. Trypomastigotes are seen in peripheral blood."
+ },
+ {
+  "q": "The only intracellular form of Leishmania is the:",
+  "o": [
+   "Trypomastigote",
+   "Promastigote",
+   "Amastigote",
+   "Epimastigote"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Amastigote. Leishmania amastigotes live inside macrophages."
+ },
+ {
+  "q": "Winterbottom’s sign means enlarged:",
+  "o": [
+   "Posterior cervical lymph nodes",
+   "Spleen",
+   "Axillary nodes",
+   "Inguinal nodes"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Posterior cervical lymph nodes. A feature of gambiense sleeping sickness."
+ },
+ {
+  "q": "Which is true of T. b. rhodesiense?",
+  "o": [
+   "Rapid disease, high parasitemia",
+   "Carried by sandflies",
+   "Has no animal reservoir",
+   "Slow disease, low parasitemia"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Rapid disease, high parasitemia. East African type: rapid, wild animal reservoir, high parasitemia."
+ },
+ {
+  "q": "Which drug is used for sleeping sickness with CNS involvement?",
+  "o": [
+   "Pentamidine",
+   "Suramin",
+   "Metronidazole",
+   "Melarsoprol"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Melarsoprol. Melarsoprol or eflornithine for CNS stage."
+ },
+ {
+  "q": "Romaña’s sign is swelling around one eye in:",
+  "o": [
+   "Chagas disease",
+   "Malaria",
+   "Sleeping sickness",
+   "Kala-azar"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Chagas disease. It marks the entry site of T. cruzi."
+ },
+ {
+  "q": "Which is a chronic problem of Chagas disease?",
+  "o": [
+   "Hematuria",
+   "Megaesophagus and megacolon",
+   "River blindness",
+   "Elephantiasis"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Megaesophagus and megacolon. Also cardiomegaly and conduction disturbances."
+ },
+ {
+  "q": "Why is immunity not protective in African trypanosomiasis?",
+  "o": [
+   "Variable surface glycoprotein (VSG)",
+   "Parasite lives in RBCs",
+   "No antibodies are made",
+   "Parasite hides in bone"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Variable surface glycoprotein (VSG). VSG changes keep the parasite ahead of antibodies."
+ },
+ {
+  "q": "Which luminal flagellates cause disease in humans?",
+  "o": [
+   "All of them",
+   "Chilomastix and T. tenax",
+   "None of them",
+   "Only Giardia lamblia and Trichomonas vaginalis"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Only Giardia lamblia and Trichomonas vaginalis. The rest are harmless commensals."
+ },
+ {
+  "q": "Chilomastix mesnili is:",
+  "o": [
+   "The cause of trichomoniasis",
+   "The cause of sleeping sickness",
+   "The cause of dysentery",
+   "A non-pathogenic intestinal commensal"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. A non-pathogenic intestinal commensal. It is a harmless luminal flagellate."
+ },
+ {
+  "q": "Which Trypanosoma form is infective in the insect vector?",
+  "o": [
+   "Promastigote",
+   "Metacyclic trypomastigote",
+   "Cyst",
+   "Amastigote"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Metacyclic trypomastigote. It is the final short, stumpy stage in the vector."
+ }
+]

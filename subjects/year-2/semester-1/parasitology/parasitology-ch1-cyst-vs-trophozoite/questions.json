@@ -1,0 +1,167 @@
+[
+ {
+  "q": "Who first described protozoa and called them “animalcules”?",
+  "o": [
+   "Louis Pasteur",
+   "Joseph Lister",
+   "Antonie van Leeuwenhoek",
+   "Robert Koch"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Antonie van Leeuwenhoek. Leeuwenhoek described protozoa in 1676."
+ },
+ {
+  "q": "Which protozoan group moves using pseudopodia?",
+  "o": [
+   "Amoebas",
+   "Flagellates",
+   "Apicomplexans",
+   "Ciliates"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Amoebas. Amoebas use pseudopodia (false feet) to move and feed."
+ },
+ {
+  "q": "Which is the largest protozoan and the only ciliate that infects humans?",
+  "o": [
+   "Giardia lamblia",
+   "Trichomonas vaginalis",
+   "Balantidium coli",
+   "Plasmodium vivax"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Balantidium coli. Balantidium coli is the only human ciliate pathogen."
+ },
+ {
+  "q": "Which protozoan stage is dormant, resistant and often infective?",
+  "o": [
+   "Cyst",
+   "Trophozoite",
+   "Schizont",
+   "Merozoite"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Cyst. The cyst is the resistant stage that passes between hosts."
+ },
+ {
+  "q": "Which stage is the active, feeding and usually pathogenic form?",
+  "o": [
+   "Spore",
+   "Oocyst",
+   "Trophozoite",
+   "Cyst"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Trophozoite. Trophozoites feed, multiply and cause disease."
+ },
+ {
+  "q": "In multiple fission (schizogony), the parent cell is called a:",
+  "o": [
+   "Schizont",
+   "Sporozoite",
+   "Merozoite",
+   "Gametocyte"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Schizont. The schizont divides to form merozoites."
+ },
+ {
+  "q": "Which group has an apical complex and no organ of movement when mature?",
+  "o": [
+   "Amoebas",
+   "Ciliates",
+   "Flagellates",
+   "Apicomplexans"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Apicomplexans. Apicomplexans (e.g. Plasmodium) are non-motile or glide."
+ },
+ {
+  "q": "The change from trophozoite to cyst is called:",
+  "o": [
+   "Schizogony",
+   "Excystation",
+   "Syngamy",
+   "Encystation"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Encystation. Encystation = trophozoite to cyst; excystation is the reverse."
+ },
+ {
+  "q": "Which statement describes a cyst?",
+  "o": [
+   "Stage that moves with pseudopodia",
+   "Stage found only in the mosquito",
+   "Non-feeding stage with a protective wall",
+   "Active feeding stage that multiplies"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Non-feeding stage with a protective wall. Cysts are dormant and protected; trophozoites are the active stage."
+ },
+ {
+  "q": "Which stage is usually found in formed (solid) stool?",
+  "o": [
+   "Schizont",
+   "Gametocyte",
+   "Trophozoite",
+   "Cyst"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Cyst. Formed stool carries cysts; diarrheic stool carries trophozoites."
+ },
+ {
+  "q": "Why is the cyst important for transmission?",
+  "o": [
+   "It feeds on bacteria in water",
+   "It dies quickly when dry",
+   "It survives outside the host",
+   "It swims to the next host"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. It survives outside the host. The tough wall lets cysts live in the environment until swallowed."
+ },
+ {
+  "q": "Which condition can trigger encystation?",
+  "o": [
+   "Plenty of food",
+   "Rich nutrient broth",
+   "Loss of food or drying",
+   "A constant warm gut"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Loss of food or drying. Loss of food, drying, salt, pH or temperature changes cause encystation."
+ },
+ {
+  "q": "Where does excystation happen?",
+  "o": [
+   "In soil only",
+   "Inside a mosquito only",
+   "Inside the host intestine",
+   "On the skin"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Inside the host intestine. The cyst releases active trophozoites inside the host."
+ },
+ {
+  "q": "Which stage is motile and feeds actively?",
+  "o": [
+   "Trophozoite",
+   "Oocyst wall",
+   "Cyst",
+   "Spore"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Trophozoite. Trophozoites move, feed and multiply."
+ },
+ {
+  "q": "A pre-cyst is:",
+  "o": [
+   "A trophozoite leaving the cyst",
+   "A mature cyst with 4 nuclei",
+   "A flagellated stage",
+   "A rounded trophozoite before the cyst wall forms"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. A rounded trophozoite before the cyst wall forms. Pre-cyst comes before the wall forms; metacyst is the trophozoite emerging."
+ }
+]
