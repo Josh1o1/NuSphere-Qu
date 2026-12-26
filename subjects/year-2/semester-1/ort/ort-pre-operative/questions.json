@@ -1,0 +1,178 @@
+[
+ {
+  "q": "The pre-operative phase ends when:",
+  "o": [
+   "The patient is transferred onto the operating table",
+   "Surgery is decided",
+   "The patient wakes up",
+   "Stitches are removed"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. The patient is transferred onto the operating table. Intra-operative begins on the table."
+ },
+ {
+  "q": "Informed consent must be:",
+  "o": [
+   "Verbal only",
+   "Voluntary, written and in plain language",
+   "Given by the nurse",
+   "Signed after surgery"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Voluntary, written and in plain language. It lists risks, benefits and alternatives."
+ },
+ {
+  "q": "In informed consent, the patient has the right to:",
+  "o": [
+   "Refuse consent",
+   "Choose the nurse",
+   "Skip the surgeon’s name",
+   "Avoid all risks"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Refuse consent. The right to refuse must be explained."
+ },
+ {
+  "q": "Aspirin and anticoagulants are stopped at least:",
+  "o": [
+   "1 hour before",
+   "48 hours before surgery",
+   "1 week after",
+   "On the day of surgery"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. 48 hours before surgery. They increase bleeding."
+ },
+ {
+  "q": "Before surgery, hair at the operative site should be:",
+  "o": [
+   "Trimmed with scissors, not shaved",
+   "Pulled out",
+   "Shaved the night before",
+   "Left uncut always"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Trimmed with scissors, not shaved. Shaving causes tiny cuts that raise infection risk."
+ },
+ {
+  "q": "The main reason for NPO before surgery is to prevent:",
+  "o": [
+   "Constipation",
+   "Weight gain",
+   "Thirst",
+   "Aspiration"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Aspiration. At least 4 hours, usually 6–8 hours."
+ },
+ {
+  "q": "Nail polish and makeup are removed to:",
+  "o": [
+   "Look clean",
+   "Avoid gossip",
+   "Check circulation and oxygenation",
+   "Save time"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Check circulation and oxygenation. Skin and nail beds show colour changes."
+ },
+ {
+  "q": "Which vitamin deficiencies delay wound healing?",
+  "o": [
+   "Vitamins A and C",
+   "Vitamin B12 only",
+   "Vitamins D and K",
+   "Vitamin E only"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Vitamins A and C. Nutrition affects healing."
+ },
+ {
+  "q": "Obesity increases the risk of:",
+  "o": [
+   "Lower infection",
+   "Faster healing",
+   "Wound dehiscence",
+   "Better circulation"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Wound dehiscence. Fatty tissue has poor blood supply."
+ },
+ {
+  "q": "Blood grouping and cross-match are done to:",
+  "o": [
+   "Check the lungs",
+   "Check the heart",
+   "Check kidneys",
+   "Be ready for a possible transfusion"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Be ready for a possible transfusion. Done before major surgery."
+ },
+ {
+  "q": "BUN is a test of:",
+  "o": [
+   "Heart rhythm",
+   "Liver size",
+   "Lung function",
+   "Kidney function"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Kidney function. Blood urea nitrogen."
+ },
+ {
+  "q": "An ECG is done to evaluate:",
+  "o": [
+   "Fluid balance",
+   "Kidney disorders",
+   "Blood groups",
+   "Heart disorders"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Heart disorders. Chest X-ray checks the lungs."
+ },
+ {
+  "q": "Deep breathing exercises mainly prevent:",
+  "o": [
+   "Fractures",
+   "Nausea only",
+   "Hair loss",
+   "Atelectasis"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Atelectasis. They also expel anaesthetic gases."
+ },
+ {
+  "q": "When teaching coughing after surgery, the patient should:",
+  "o": [
+   "Avoid coughing",
+   "Splint the incision with a pillow",
+   "Hold their breath",
+   "Cough lightly while lying flat"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Splint the incision with a pillow. Take 3 deep breaths, then 2 short coughs."
+ },
+ {
+  "q": "Atropine or scopolamine is given before surgery to:",
+  "o": [
+   "Reduce oral and lung secretions",
+   "Relieve pain",
+   "Lower blood sugar",
+   "Cause sleep only"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Reduce oral and lung secretions. They also help prevent laryngospasm."
+ },
+ {
+  "q": "Before lower GI surgery, the bowel is prepared with:",
+  "o": [
+   "Antibiotics only",
+   "A large meal",
+   "Nothing",
+   "An enema or suppository the evening before"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. An enema or suppository the evening before. Done the night before surgery."
+ }
+]

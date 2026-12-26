@@ -1,0 +1,178 @@
+[
+ {
+  "q": "In the recovery room (PACU), the first priority is:",
+  "o": [
+   "Pain relief",
+   "Dressing change",
+   "Fluid chart",
+   "Airway"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Airway. Airway, breathing, circulation come first."
+ },
+ {
+  "q": "The commonest cause of airway obstruction in recovery is:",
+  "o": [
+   "Laryngospasm only",
+   "A blood clot",
+   "The tongue",
+   "Vomit"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. The tongue. The relaxed tongue falls back."
+ },
+ {
+  "q": "On the Aldrete score, a patient is usually ready to leave PACU with a score of:",
+  "o": [
+   "Exactly 2",
+   "9 or more",
+   "3 or more",
+   "5 or more"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. 9 or more. Each of 5 items scores 0–2."
+ },
+ {
+  "q": "An unconscious patient in PACU is placed in the:",
+  "o": [
+   "Prone position",
+   "Trendelenburg position",
+   "Lateral (recovery) position",
+   "Lithotomy position"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Lateral (recovery) position. This keeps the airway clear."
+ },
+ {
+  "q": "The fire triangle in the OR is:",
+  "o": [
+   "Smoke, light and oxygen",
+   "Heat, water and gas",
+   "Alcohol, drapes and gloves",
+   "Fuel, oxygen and ignition"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Fuel, oxygen and ignition. Let alcohol prep dry before using cautery."
+ },
+ {
+  "q": "In hazard control, PPE is:",
+  "o": [
+   "Not needed",
+   "Better than elimination",
+   "The last line of defence",
+   "The first step"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. The last line of defence. Eliminate or substitute the hazard first."
+ },
+ {
+  "q": "First action after a needle-stick injury:",
+  "o": [
+   "Squeeze the wound hard",
+   "Wash with soap and water; do not squeeze",
+   "Cover it and continue",
+   "Wait until the shift ends"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Wash with soap and water; do not squeeze. Then report at once."
+ },
+ {
+  "q": "HIV post-exposure prophylaxis should start within:",
+  "o": [
+   "1 month",
+   "7 days",
+   "72 hours",
+   "2 weeks"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. 72 hours. Start as soon as possible, within 72 hours."
+ },
+ {
+  "q": "Which stage of general anaesthesia is the surgical stage?",
+  "o": [
+   "Stage II",
+   "Stage III",
+   "Stage I",
+   "Stage IV"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Stage III. Surgery is done in stage III."
+ },
+ {
+  "q": "Which Guedel stage is excitement?",
+  "o": [
+   "Stage II",
+   "Stage IV",
+   "Stage III",
+   "Stage I"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Stage II. Struggling, irregular breathing, vomiting risk."
+ },
+ {
+  "q": "Muscle relaxants such as suxamethonium:",
+  "o": [
+   "Give strong pain relief",
+   "Give no pain relief or sleep",
+   "Replace general anaesthesia",
+   "Give deep sleep"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Give no pain relief or sleep. They only relax muscles."
+ },
+ {
+  "q": "Clear fluids are usually allowed until how long before anaesthesia?",
+  "o": [
+   "30 minutes",
+   "12 hours",
+   "Midnight only",
+   "2 hours"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. 2 hours. Light meal 6 h; fatty meal 8 h."
+ },
+ {
+  "q": "The WHO checklist “Time Out” is done:",
+  "o": [
+   "Before anaesthesia",
+   "Before the incision",
+   "After the patient wakes",
+   "Before leaving the OR"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Before the incision. Sign In, Time Out, Sign Out."
+ },
+ {
+  "q": "In lithotomy position, the legs should be moved:",
+  "o": [
+   "One at a time quickly",
+   "Only by the patient",
+   "With force",
+   "Together and slowly"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Together and slowly. This protects the common peroneal nerve."
+ },
+ {
+  "q": "To protect the brachial plexus, arm boards should be abducted:",
+  "o": [
+   "180°",
+   "90° or less",
+   "They should hang down",
+   "More than 90°"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. 90° or less. Over-abduction stretches the nerves."
+ },
+ {
+  "q": "The main risks of spinal anaesthesia are:",
+  "o": [
+   "Hearing loss",
+   "Hypotension and headache",
+   "Fire and burns",
+   "Kidney failure"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Hypotension and headache. Spinal goes into CSF below L2."
+ }
+]

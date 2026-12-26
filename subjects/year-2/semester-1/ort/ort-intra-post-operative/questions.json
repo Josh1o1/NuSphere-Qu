@@ -1,0 +1,178 @@
+[
+ {
+  "q": "The intra-operative phase begins when:",
+  "o": [
+   "The patient is transferred onto the OR table",
+   "The patient enters the ward",
+   "The decision for surgery is made",
+   "The skin is cut"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. The patient is transferred onto the OR table. It ends at PACU admission."
+ },
+ {
+  "q": "The post-operative phase begins when the patient:",
+  "o": [
+   "Leaves home",
+   "Is given pre-med",
+   "Is on the OR table",
+   "Is admitted to the PACU"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Is admitted to the PACU. It ends with follow-up evaluation."
+ },
+ {
+  "q": "The purpose of the anaesthesia room is to:",
+  "o": [
+   "Reduce fear so the patient does not see the OR while awake",
+   "Dress the surgeons",
+   "Store sutures",
+   "Sterilise instruments"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Reduce fear so the patient does not see the OR while awake. It helps the patient stay calm."
+ },
+ {
+  "q": "OR corners are rounded to:",
+  "o": [
+   "Prevent dust accumulation",
+   "Add shadows",
+   "Look better",
+   "Save space"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Prevent dust accumulation. Also makes cleaning easier."
+ },
+ {
+  "q": "The Mayo stand holds:",
+  "o": [
+   "Extra supplies",
+   "Saline basins",
+   "Soiled sponges",
+   "Frequently used instruments"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Frequently used instruments. It is kept close to the surgeon."
+ },
+ {
+  "q": "The back table holds:",
+  "o": [
+   "Anaesthetic drugs",
+   "Used sponges",
+   "Extra supplies and instruments",
+   "Only the patient’s chart"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Extra supplies and instruments. Mayo = frequent items; back table = extra."
+ },
+ {
+  "q": "The kick bucket is used to collect:",
+  "o": [
+   "Sharp blades",
+   "Clean gowns",
+   "Soiled sponges",
+   "Sterile water"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Soiled sponges. It is a wheeled bucket."
+ },
+ {
+  "q": "Which person is part of the sterile team?",
+  "o": [
+   "Scrub nurse",
+   "Circulating nurse",
+   "Cleaner",
+   "Anaesthesia provider"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Scrub nurse. Sterile = surgeon, assistant, scrub nurse."
+ },
+ {
+  "q": "Who opens sterile supplies and ties the gowns?",
+  "o": [
+   "Scrub nurse",
+   "Circulating nurse",
+   "Surgeon",
+   "Assistant surgeon"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Circulating nurse. The circulator works outside the sterile field."
+ },
+ {
+  "q": "Who gowns and gloves the team and passes instruments?",
+  "o": [
+   "Circulating nurse",
+   "Porter",
+   "Anaesthetist",
+   "Scrub nurse"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Scrub nurse. The scrub nurse also keeps the table neat."
+ },
+ {
+  "q": "How many sponge, sharp and instrument counts are done?",
+  "o": [
+   "One",
+   "Two",
+   "Five",
+   "Three"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Three. First, second (baseline) and third (closing)."
+ },
+ {
+  "q": "The second (baseline) count is done by:",
+  "o": [
+   "The patient",
+   "Scrub nurse and circulator together",
+   "The surgeon alone",
+   "The anaesthetist"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Scrub nurse and circulator together. Before surgery begins."
+ },
+ {
+  "q": "The third (closing) count is done before:",
+  "o": [
+   "Anaesthesia",
+   "The first incision",
+   "Closing a body cavity or deep incision",
+   "Sterilisation"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Closing a body cavity or deep incision. It prevents retained objects."
+ },
+ {
+  "q": "The three areas of the third count are:",
+  "o": [
+   "Head, chest and legs",
+   "Field, table and floor",
+   "Mayo, ring stand and clock",
+   "Door, wall and light"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Field, table and floor. Floor includes kick buckets."
+ },
+ {
+  "q": "If a count is interrupted or you are unsure, you should:",
+  "o": [
+   "Continue anyway",
+   "Skip it",
+   "Repeat the count",
+   "Ask the patient"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Repeat the count. Never interrupt a count."
+ },
+ {
+  "q": "Which door type is used in the OR?",
+  "o": [
+   "Sliding glass only",
+   "Double-acting (swinging) doors",
+   "Curtains",
+   "Revolving doors"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Double-acting (swinging) doors. They have rubber guards and a window."
+ }
+]

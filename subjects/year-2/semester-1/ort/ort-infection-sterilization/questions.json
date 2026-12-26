@@ -1,0 +1,178 @@
+[
+ {
+  "q": "The most practical step to prevent infection is:",
+  "o": [
+   "Hand washing",
+   "Wearing a watch",
+   "Closing the door",
+   "Using more gowns"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Hand washing. Wash before and after procedures."
+ },
+ {
+  "q": "If in doubt about the sterility of an item, you should:",
+  "o": [
+   "Wipe it with a gauze",
+   "Ask the patient",
+   "Consider it not sterile",
+   "Use it quickly"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Consider it not sterile. The rule: doubtful = not sterile."
+ },
+ {
+  "q": "A sterile table is sterile only:",
+  "o": [
+   "At the edges",
+   "At table level",
+   "Below table level",
+   "Everywhere"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. At table level. Never touch anything hanging below the table."
+ },
+ {
+  "q": "The sterile area of a surgical gown is:",
+  "o": [
+   "The back",
+   "The whole gown",
+   "Front from waist to shoulder, plus sleeves",
+   "Below the waist"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Front from waist to shoulder, plus sleeves. Keep hands visible at or above the waist."
+ },
+ {
+  "q": "The edges of sterile wrappers and containers are:",
+  "o": [
+   "Not sterile",
+   "Sterile on the inside only",
+   "Sterile if dry",
+   "Sterile"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Not sterile. Edges are never considered sterile."
+ },
+ {
+  "q": "What causes contamination of a sterile pack?",
+  "o": [
+   "Cold air",
+   "Silence",
+   "Light",
+   "Moisture"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Moisture. Wet packs must be discarded or re-sterilised."
+ },
+ {
+  "q": "Microorganisms multiplying on a host with NO cellular injury is called:",
+  "o": [
+   "Sepsis",
+   "Inflammation",
+   "Colonization",
+   "Infection"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Colonization. Normal flora is an example."
+ },
+ {
+  "q": "Which skin flora is almost fully removed by soap and water?",
+  "o": [
+   "Transient",
+   "Resident",
+   "Neither",
+   "Both equally"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Transient. Resident flora needs an antiseptic scrub."
+ },
+ {
+  "q": "Decontamination of used instruments uses:",
+  "o": [
+   "Alcohol for 1 second",
+   "Plain water only",
+   "0.5% chlorine for 10 minutes",
+   "5% chlorine for 1 hour"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. 0.5% chlorine for 10 minutes. Do not soak longer; it causes rust."
+ },
+ {
+  "q": "To make 0.5% chlorine from 5% bleach, mix:",
+  "o": [
+   "9 parts bleach with 1 part water",
+   "1 part bleach with 1 part water",
+   "1 part bleach with 9 parts water",
+   "Equal parts"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. 1 part bleach with 9 parts water. (5 ÷ 0.5) − 1 = 9 parts water."
+ },
+ {
+  "q": "Proper cleaning of instruments removes up to:",
+  "o": [
+   "10% of microbes",
+   "80% of microbes",
+   "100% of spores",
+   "None"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. 80% of microbes. Cleaning must come before HLD or sterilisation."
+ },
+ {
+  "q": "High-level disinfection by boiling takes:",
+  "o": [
+   "20 minutes with the lid on",
+   "2 minutes",
+   "24 hours",
+   "1 minute uncovered"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. 20 minutes with the lid on. Boiling kills all but some spores."
+ },
+ {
+  "q": "The standard autoclave cycle for wrapped items is:",
+  "o": [
+   "121 °C, 15 lbs pressure, 30 minutes",
+   "100 °C, 5 lbs, 5 minutes",
+   "200 °C, 1 lb, 1 hour",
+   "60 °C, 15 lbs, 30 minutes"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. 121 °C, 15 lbs pressure, 30 minutes. Unwrapped items need about 20 minutes."
+ },
+ {
+  "q": "A hot air oven works at:",
+  "o": [
+   "121 °C for 15 minutes",
+   "50 °C for 24 hours",
+   "160–170 °C for 2 hours",
+   "100 °C for 10 minutes"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. 160–170 °C for 2 hours. Used for powders, oils, glass and metal."
+ },
+ {
+  "q": "The most reliable test of sterilisation is a:",
+  "o": [
+   "Time check",
+   "Chemical tape alone",
+   "Biological indicator",
+   "Visual check"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Biological indicator. B. stearothermophilus is used for steam."
+ },
+ {
+  "q": "Sterile packages should be stored at:",
+  "o": [
+   "22–24 °C and 35–68% humidity",
+   "Any temperature",
+   "30–40 °C",
+   "Below 0 °C"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. 22–24 °C and 35–68% humidity. Sterility is event-related, not time-related."
+ }
+]

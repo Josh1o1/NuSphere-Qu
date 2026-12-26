@@ -1,0 +1,178 @@
+[
+ {
+  "q": "More zeros in a suture size (e.g. 5-0) means the suture is:",
+  "o": [
+   "Absorbable",
+   "Thicker",
+   "Stronger",
+   "Thinner"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Thinner. 5-0 is thinner than 2-0."
+ },
+ {
+  "q": "Which suture type causes less infection but has poorer knots?",
+  "o": [
+   "Monofilament",
+   "Braided",
+   "Multifilament",
+   "Silk"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Monofilament. Monofilament = one strand, less infection, poorer knots."
+ },
+ {
+  "q": "Compared with monofilament, a braided suture gives:",
+  "o": [
+   "Poorer knots and less infection",
+   "Longer absorption only",
+   "Better knots but more infection risk",
+   "No knots at all"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Better knots but more infection risk. Braids hold knots well but can harbour bacteria."
+ },
+ {
+  "q": "Which of these is an absorbable, natural suture?",
+  "o": [
+   "Nylon",
+   "Silk",
+   "Polypropylene",
+   "Plain catgut"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Plain catgut. Plain catgut is absorbable and natural."
+ },
+ {
+  "q": "Chromic catgut lasts about:",
+  "o": [
+   "Forever",
+   "10–21 days",
+   "1–2 days",
+   "About 1 year"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. 10–21 days. Plain catgut lasts 7–10 days; chromic lasts longer."
+ },
+ {
+  "q": "Which very inert, long-lasting suture is used for vessels and hernia repair?",
+  "o": [
+   "Silk",
+   "Plain catgut",
+   "Chromic catgut",
+   "Polypropylene (Prolene)"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Polypropylene (Prolene). Prolene is inert but slippery."
+ },
+ {
+  "q": "Which suture slowly loses strength over about a year and has a high infection risk?",
+  "o": [
+   "Stainless steel",
+   "Nylon",
+   "Silk",
+   "PDS"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Silk. Silk is cheap and easy to handle but reacts strongly."
+ },
+ {
+  "q": "Which needle is used for skin?",
+  "o": [
+   "Cutting needle",
+   "Blunt needle",
+   "Straight needle only",
+   "Taper (round) needle"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Cutting needle. Cutting needles pass through tough skin."
+ },
+ {
+  "q": "A taper (round) needle is best for:",
+  "o": [
+   "Skin",
+   "Bowel, muscle and soft tissue",
+   "Tendon only",
+   "Bone"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Bowel, muscle and soft tissue. Taper needles spread tissue instead of cutting it."
+ },
+ {
+  "q": "Which stitch is the most common, and if one breaks the others hold?",
+  "o": [
+   "Simple interrupted",
+   "Simple continuous",
+   "Purse-string",
+   "Subcuticular"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Simple interrupted. Interrupted stitches are safer."
+ },
+ {
+  "q": "Which stitch gives the best cosmetic result?",
+  "o": [
+   "Vertical mattress",
+   "Figure-of-eight",
+   "Subcuticular",
+   "Purse-string"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Subcuticular. It lies under the skin."
+ },
+ {
+  "q": "Which stitch is circular and used to close a stump or secure a tube?",
+  "o": [
+   "Subcuticular",
+   "Horizontal mattress",
+   "Simple interrupted",
+   "Purse-string"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Purse-string. Purse-string goes around the opening."
+ },
+ {
+  "q": "Continuous suturing is fast, but if it breaks:",
+  "o": [
+   "Only one stitch opens",
+   "The whole line can open",
+   "Nothing happens",
+   "The wound closes tighter"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. The whole line can open. That is why interrupted is safer."
+ },
+ {
+  "q": "Skin sutures on the face are usually removed after:",
+  "o": [
+   "About 3 weeks",
+   "7–10 days",
+   "10–14 days",
+   "3–5 days"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. 3–5 days. Face 3–5; scalp and trunk 7–10; limbs 10–14."
+ },
+ {
+  "q": "A scalpel blade should be mounted or removed using:",
+  "o": [
+   "A needle holder",
+   "Scissors tips",
+   "Bare fingers",
+   "A gloved thumb"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. A needle holder. Never load or remove a blade with fingers."
+ },
+ {
+  "q": "Which forceps is used to hold bowel gently?",
+  "o": [
+   "Kocher",
+   "Babcock",
+   "Towel clip",
+   "Allis"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Babcock. Babcock is the gentle bowel-holding clamp."
+ }
+]
