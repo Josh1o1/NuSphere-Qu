@@ -1,0 +1,191 @@
+[
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Lazarus defines stress as a perceived discrepancy between demands and resources.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True. Person–environment transaction."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Positive stress is long-lasting and harms health.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False. Positive stress is short-lived and part of healthy development."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Toxic stress means intense adverse experiences lasting weeks, months or years.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True. Example: abuse or household dysfunction."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Approach/avoidance conflict is the easiest conflict to resolve.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False. It is the hardest to resolve."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Problem-focused coping tries to reduce demands or expand resources.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True. Example: making a study schedule."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Withdrawing from friends and family is a healthy way of coping.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False. It is unhealthy coping: short relief, long-term harm."
+ },
+ {
+  "q": "Which type of stress is intense but short-lived, such as the death of a loved one?",
+  "o": [
+   "Normal stress",
+   "Tolerable stress",
+   "Positive stress",
+   "Toxic stress"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Tolerable stress. Tolerable stress is overcome with support."
+ },
+ {
+  "q": "Choosing between enjoying time with friends and preparing for an exam is a/an:",
+  "o": [
+   "Approach/avoidance conflict",
+   "Double-bind conflict",
+   "Avoidance/avoidance conflict",
+   "Approach/approach conflict"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Approach/approach conflict. Two attractive but incompatible goals."
+ },
+ {
+  "q": "Being forced to choose between two undesirable situations is a/an:",
+  "o": [
+   "Approach/avoidance conflict",
+   "Avoidance/avoidance conflict",
+   "Simple conflict",
+   "Approach/approach conflict"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Avoidance/avoidance conflict. Both options are bad."
+ },
+ {
+  "q": "Type A behavior is described as:",
+  "o": [
+   "Avoiding all work",
+   "Passive and withdrawn",
+   "Calm and relaxed",
+   "Angry, competitive and perfectionist"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Angry, competitive and perfectionist. Type A is a stressor within the person."
+ },
+ {
+  "q": "Which of the Four A’s means learning to say “no”?",
+  "o": [
+   "Alter",
+   "Adapt",
+   "Avoid",
+   "Accept"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Avoid. Avoid = change the situation by avoiding the stressor."
+ },
+ {
+  "q": "Viewing a traffic jam as time to listen to the radio is an example of:",
+  "o": [
+   "Adapt",
+   "Accept",
+   "Alter",
+   "Avoid"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Adapt. Adapt = change expectations or attitude."
+ },
+ {
+  "q": "Accepting the death of a loved one fits which of the Four A’s?",
+  "o": [
+   "Accept",
+   "Adapt",
+   "Alter",
+   "Avoid"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Accept. Accept unavoidable realities."
+ },
+ {
+  "q": "Which is an example of emotion-focused coping?",
+  "o": [
+   "Making a study schedule",
+   "Learning a new skill",
+   "Getting emotional support from a friend",
+   "Seeking medical treatment"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Getting emotional support from a friend. The others are problem-focused."
+ },
+ {
+  "q": "Which is an unhealthy way of coping?",
+  "o": [
+   "Talking to a trusted friend",
+   "Sleeping too much",
+   "Compromising",
+   "Learning to say no"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Sleeping too much. Unhealthy coping gives short-term relief only."
+ },
+ {
+  "type": "short",
+  "q": "FILL IN THE BLANK: Stressors are internal or external events that place a ____ on the organism for an adaptive response.",
+  "answer": "Demand",
+  "e": "Stressors demand adaptation."
+ },
+ {
+  "type": "short",
+  "q": "FILL IN THE BLANK: The Four A’s of healthy coping are Avoid, Alter, Adapt and ____.",
+  "answer": "Accept",
+  "e": "Avoid and Alter change the situation; Adapt and Accept change your reaction."
+ },
+ {
+  "type": "short",
+  "q": "FILL IN THE BLANK: Lazarus said stress is a perceived ____ between demands and resources.",
+  "answer": "Discrepancy",
+  "e": "This is the transactional definition."
+ },
+ {
+  "type": "short",
+  "q": "Describe the three types of stress.",
+  "answer": "◆ Positive: short-lived, minor changes in heart rate and hormones; normal for healthy development\n◆ Tolerable: more intense but short-lived (e.g. death of a loved one); overcome with support\n◆ Toxic: intense and sustained for weeks, months or years (e.g. abuse, household dysfunction); harms long-term health",
+  "e": "Cover these key points in your answer."
+ },
+ {
+  "type": "short",
+  "q": "List the three sources of stress and give one example of each.",
+  "answer": "◆ Within the person: Type A behavior, perfectionism, conflicts\n◆ From the family: financial pressure, illness, death\n◆ From the environment: new environment, peer pressure, exams, heavy workload",
+  "e": "Cover these key points in your answer."
+ }
+]

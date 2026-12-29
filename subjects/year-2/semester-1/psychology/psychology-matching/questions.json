@@ -1,0 +1,262 @@
+[
+ {
+  "q": "Match: Axis I",
+  "o": [
+   "Clinical disorders (all except personality disorders and mental retardation)",
+   "Personality disorders and mental retardation",
+   "General medical conditions",
+   "Psychosocial and environmental problems",
+   "Global Assessment of Functioning (GAF)",
+   "The all-or-none approach to diagnosis"
+  ],
+  "a": 0,
+  "e": "Set: DSM-IV-TR axes. Correct match: A. Clinical disorders (all except personality disorders and mental retardation). Clinical disorders."
+ },
+ {
+  "q": "Match: Axis II",
+  "o": [
+   "Clinical disorders (all except personality disorders and mental retardation)",
+   "Personality disorders and mental retardation",
+   "General medical conditions",
+   "Psychosocial and environmental problems",
+   "Global Assessment of Functioning (GAF)",
+   "The all-or-none approach to diagnosis"
+  ],
+  "a": 1,
+  "e": "Set: DSM-IV-TR axes. Correct match: B. Personality disorders and mental retardation. Personality disorders and mental retardation."
+ },
+ {
+  "q": "Match: Axis III",
+  "o": [
+   "Clinical disorders (all except personality disorders and mental retardation)",
+   "Personality disorders and mental retardation",
+   "General medical conditions",
+   "Psychosocial and environmental problems",
+   "Global Assessment of Functioning (GAF)",
+   "The all-or-none approach to diagnosis"
+  ],
+  "a": 2,
+  "e": "Set: DSM-IV-TR axes. Correct match: C. General medical conditions. General medical conditions."
+ },
+ {
+  "q": "Match: Axis IV",
+  "o": [
+   "Clinical disorders (all except personality disorders and mental retardation)",
+   "Personality disorders and mental retardation",
+   "General medical conditions",
+   "Psychosocial and environmental problems",
+   "Global Assessment of Functioning (GAF)",
+   "The all-or-none approach to diagnosis"
+  ],
+  "a": 3,
+  "e": "Set: DSM-IV-TR axes. Correct match: D. Psychosocial and environmental problems. Psychosocial and environmental problems."
+ },
+ {
+  "q": "Match: Axis V",
+  "o": [
+   "Clinical disorders (all except personality disorders and mental retardation)",
+   "Personality disorders and mental retardation",
+   "General medical conditions",
+   "Psychosocial and environmental problems",
+   "Global Assessment of Functioning (GAF)",
+   "The all-or-none approach to diagnosis"
+  ],
+  "a": 4,
+  "e": "Set: DSM-IV-TR axes. Correct match: E. Global Assessment of Functioning (GAF). GAF rates overall functioning."
+ },
+ {
+  "q": "Match: Positive stress",
+  "o": [
+   "Short-lived adverse experience, minor physical changes",
+   "Intense but short-lived (e.g. death of a loved one)",
+   "Intense, prolonged for weeks or years",
+   "Reduces demands or expands resources",
+   "Controls the emotional response",
+   "Angry, competitive, perfectionist behavior"
+  ],
+  "a": 0,
+  "e": "Set: Stress and coping. Correct match: A. Short-lived adverse experience, minor physical changes. Normal and healthy."
+ },
+ {
+  "q": "Match: Tolerable stress",
+  "o": [
+   "Short-lived adverse experience, minor physical changes",
+   "Intense but short-lived (e.g. death of a loved one)",
+   "Intense, prolonged for weeks or years",
+   "Reduces demands or expands resources",
+   "Controls the emotional response",
+   "Angry, competitive, perfectionist behavior"
+  ],
+  "a": 1,
+  "e": "Set: Stress and coping. Correct match: B. Intense but short-lived (e.g. death of a loved one). Overcome with support."
+ },
+ {
+  "q": "Match: Toxic stress",
+  "o": [
+   "Short-lived adverse experience, minor physical changes",
+   "Intense but short-lived (e.g. death of a loved one)",
+   "Intense, prolonged for weeks or years",
+   "Reduces demands or expands resources",
+   "Controls the emotional response",
+   "Angry, competitive, perfectionist behavior"
+  ],
+  "a": 2,
+  "e": "Set: Stress and coping. Correct match: C. Intense, prolonged for weeks or years. Long-term health harm."
+ },
+ {
+  "q": "Match: Problem-focused coping",
+  "o": [
+   "Short-lived adverse experience, minor physical changes",
+   "Intense but short-lived (e.g. death of a loved one)",
+   "Intense, prolonged for weeks or years",
+   "Reduces demands or expands resources",
+   "Controls the emotional response",
+   "Angry, competitive, perfectionist behavior"
+  ],
+  "a": 3,
+  "e": "Set: Stress and coping. Correct match: D. Reduces demands or expands resources. Example: a study schedule."
+ },
+ {
+  "q": "Match: Emotion-focused coping",
+  "o": [
+   "Short-lived adverse experience, minor physical changes",
+   "Intense but short-lived (e.g. death of a loved one)",
+   "Intense, prolonged for weeks or years",
+   "Reduces demands or expands resources",
+   "Controls the emotional response",
+   "Angry, competitive, perfectionist behavior"
+  ],
+  "a": 4,
+  "e": "Set: Stress and coping. Correct match: E. Controls the emotional response. Example: emotional support from friends."
+ },
+ {
+  "q": "Match: Visceral pain",
+  "o": [
+   "Poorly localized and cramping",
+   "Burning, shooting or electric-shock",
+   "Well-localized, aching or throbbing",
+   "Lasts more than 3 months",
+   "Limited duration, relieved on healing",
+   "Opens the spinal gate"
+  ],
+  "a": 0,
+  "e": "Set: Types of pain. Correct match: A. Poorly localized and cramping. Internal organs."
+ },
+ {
+  "q": "Match: Neuropathic pain",
+  "o": [
+   "Poorly localized and cramping",
+   "Burning, shooting or electric-shock",
+   "Well-localized, aching or throbbing",
+   "Lasts more than 3 months",
+   "Limited duration, relieved on healing",
+   "Opens the spinal gate"
+  ],
+  "a": 1,
+  "e": "Set: Types of pain. Correct match: B. Burning, shooting or electric-shock. Nerve damage."
+ },
+ {
+  "q": "Match: Somatic pain",
+  "o": [
+   "Poorly localized and cramping",
+   "Burning, shooting or electric-shock",
+   "Well-localized, aching or throbbing",
+   "Lasts more than 3 months",
+   "Limited duration, relieved on healing",
+   "Opens the spinal gate"
+  ],
+  "a": 2,
+  "e": "Set: Types of pain. Correct match: C. Well-localized, aching or throbbing. Skin, muscle, bone."
+ },
+ {
+  "q": "Match: Chronic pain",
+  "o": [
+   "Poorly localized and cramping",
+   "Burning, shooting or electric-shock",
+   "Well-localized, aching or throbbing",
+   "Lasts more than 3 months",
+   "Limited duration, relieved on healing",
+   "Opens the spinal gate"
+  ],
+  "a": 3,
+  "e": "Set: Types of pain. Correct match: D. Lasts more than 3 months. Beyond expected healing time."
+ },
+ {
+  "q": "Match: Acute pain",
+  "o": [
+   "Poorly localized and cramping",
+   "Burning, shooting or electric-shock",
+   "Well-localized, aching or throbbing",
+   "Lasts more than 3 months",
+   "Limited duration, relieved on healing",
+   "Opens the spinal gate"
+  ],
+  "a": 4,
+  "e": "Set: Types of pain. Correct match: E. Limited duration, relieved on healing. Caused by tissue injury, then heals."
+ },
+ {
+  "q": "Match: Object permanence",
+  "o": [
+   "Sensorimotor stage",
+   "Preoperational stage",
+   "Concrete operational stage",
+   "Formal operational stage",
+   "Vygotsky’s theory",
+   "Kohlberg’s theory"
+  ],
+  "a": 0,
+  "e": "Set: Development theories. Correct match: A. Sensorimotor stage. Objects exist when out of sight."
+ },
+ {
+  "q": "Match: Centration",
+  "o": [
+   "Sensorimotor stage",
+   "Preoperational stage",
+   "Concrete operational stage",
+   "Formal operational stage",
+   "Vygotsky’s theory",
+   "Kohlberg’s theory"
+  ],
+  "a": 1,
+  "e": "Set: Development theories. Correct match: B. Preoperational stage. Focusing on only one aspect."
+ },
+ {
+  "q": "Match: Transitivity",
+  "o": [
+   "Sensorimotor stage",
+   "Preoperational stage",
+   "Concrete operational stage",
+   "Formal operational stage",
+   "Vygotsky’s theory",
+   "Kohlberg’s theory"
+  ],
+  "a": 2,
+  "e": "Set: Development theories. Correct match: C. Concrete operational stage. If A > B and B > C then A > C."
+ },
+ {
+  "q": "Match: Imaginary audience",
+  "o": [
+   "Sensorimotor stage",
+   "Preoperational stage",
+   "Concrete operational stage",
+   "Formal operational stage",
+   "Vygotsky’s theory",
+   "Kohlberg’s theory"
+  ],
+  "a": 3,
+  "e": "Set: Development theories. Correct match: D. Formal operational stage. Adolescent egocentrism."
+ },
+ {
+  "q": "Match: Zone of proximal development",
+  "o": [
+   "Sensorimotor stage",
+   "Preoperational stage",
+   "Concrete operational stage",
+   "Formal operational stage",
+   "Vygotsky’s theory",
+   "Kohlberg’s theory"
+  ],
+  "a": 4,
+  "e": "Set: Development theories. Correct match: E. Vygotsky’s theory. Help from a competent adult or peer."
+ }
+]

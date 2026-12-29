@@ -25,3 +25,7 @@ function fmt(){document.querySelectorAll('*').forEach(function(h){
  a.dataset.nuFmt='1';mk(a,parts)})}
 new MutationObserver(function(){fmt()}).observe(document.documentElement,{childList:true,subtree:true});
 document.addEventListener('DOMContentLoaded',fmt);fmt()})();
+
+/*psy-match*/document.addEventListener('click',function(e){var c=e.target.closest&&e.target.closest('.subject');
+if(c&&/Matching/.test(c.textContent)&&/Psychology/.test(c.textContent)){e.preventDefault();e.stopImmediatePropagation();
+location.href='matching.html?f=subjects/year-2/semester-1/psychology/psychology-matching/questions.json&t='+encodeURIComponent('Psychology \u00b7 Pick the letter for each item \u2014 you will see the answer right away.')}},true);

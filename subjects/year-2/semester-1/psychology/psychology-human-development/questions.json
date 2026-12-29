@@ -1,0 +1,191 @@
+[
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Maturation is controlled mainly by heredity.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True. Puberty happens regardless of environment."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: In Piaget’s theory, the sensorimotor stage comes after the preoperational stage.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False. Sensorimotor (0–2 years) is the first stage."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Assimilation means creating a new schema.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False. That is accommodation. Assimilation fits new information into an existing schema."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Vygotsky believed learning leads development.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True. This is the opposite of Piaget."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Erikson’s first stage (birth to 1 year) is trust versus mistrust.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True. Success gives basic trust and hope."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: In Marcia’s identity foreclosure, a person explores many options before committing.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False. Foreclosure = committed without searching."
+ },
+ {
+  "q": "Growth refers to:",
+  "o": [
+   "Changes in behavior from experience",
+   "Changes controlled by heredity",
+   "Total adaptation across the life span",
+   "Physical, measurable changes in body size"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Physical, measurable changes in body size. Learning, maturation and development are the other three."
+ },
+ {
+  "q": "Development from head to foot is called:",
+  "o": [
+   "Proximodistal",
+   "Cephalocaudal",
+   "Assimilation",
+   "Differentiation"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Cephalocaudal. Proximodistal is center-to-outer."
+ },
+ {
+  "q": "The A-not-B error (searching where an object was found before) occurs at about:",
+  "o": [
+   "2–3 years",
+   "5–6 years",
+   "8–12 months",
+   "After 12 years"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. 8–12 months. Sensorimotor stage."
+ },
+ {
+  "q": "Centration, animism and egocentrism belong to which Piaget stage?",
+  "o": [
+   "Concrete operational",
+   "Preoperational",
+   "Formal operational",
+   "Sensorimotor"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Preoperational. Ages 2–7."
+ },
+ {
+  "q": "Understanding that if A > B and B > C then A > C is called:",
+  "o": [
+   "Classification",
+   "Centration",
+   "Transitivity",
+   "Seriation"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Transitivity. Concrete operational stage."
+ },
+ {
+  "q": "Imaginary audience and personal fable belong to the:",
+  "o": [
+   "Sensorimotor stage",
+   "Preoperational stage",
+   "Formal operational stage",
+   "Concrete operational stage"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Formal operational stage. Adolescent egocentrism (Elkind)."
+ },
+ {
+  "q": "Tasks a child can do only with help from a more competent person fall in the:",
+  "o": [
+   "Private speech",
+   "Zone of Distal Development",
+   "Zone of Proximal Development",
+   "Schema"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Zone of Proximal Development. Vygotsky’s ZPD."
+ },
+ {
+  "q": "Erikson’s crisis of adolescence is:",
+  "o": [
+   "Industry vs. inferiority",
+   "Trust vs. mistrust",
+   "Identity vs. role confusion",
+   "Intimacy vs. isolation"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Identity vs. role confusion. Intimacy vs. isolation is early adulthood."
+ },
+ {
+  "q": "Kohlberg’s Stage 4 is based on:",
+  "o": [
+   "Equal exchange",
+   "Avoiding punishment",
+   "Upholding social order, law and duty",
+   "Universal ethical principles"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Upholding social order, law and duty. Conventional level."
+ },
+ {
+  "type": "short",
+  "q": "FILL IN THE BLANK: Seeing a raccoon and creating a new “raccoon” schema is called ____.",
+  "answer": "Accommodation",
+  "e": "Assimilation fits new information into an old schema."
+ },
+ {
+  "type": "short",
+  "q": "FILL IN THE BLANK: Giving strong support early and then gradually reducing it is called ____.",
+  "answer": "Scaffolding",
+  "e": "Vygotsky’s term."
+ },
+ {
+  "type": "short",
+  "q": "FILL IN THE BLANK: In Marcia’s statuses, a person who explored options and made a commitment has identity ____.",
+  "answer": "Achievement",
+  "e": "Search yes, commitment yes."
+ },
+ {
+  "type": "short",
+  "q": "Differentiate Vygotsky’s and Piaget’s views (any four points).",
+  "answer": "◆ Sociocultural context: Vygotsky strong; Piaget little\n◆ Stages: Vygotsky proposes none; Piaget has 4 fixed stages\n◆ Key ideas: ZPD, scaffolding (Vygotsky); schema, assimilation, accommodation (Piaget)\n◆ Language: major role in Vygotsky; minimal in Piaget\n◆ Learning precedes development (Vygotsky)",
+  "e": "Cover these key points in your answer."
+ },
+ {
+  "type": "short",
+  "q": "List Erikson’s eight psychosocial stages.",
+  "answer": "◆ Trust vs. mistrust\n◆ Autonomy vs. shame and doubt\n◆ Initiative vs. guilt\n◆ Industry vs. inferiority\n◆ Identity vs. role confusion\n◆ Intimacy vs. isolation\n◆ Generativity vs. stagnation\n◆ Integrity vs. despair",
+  "e": "Cover these key points in your answer."
+ }
+]

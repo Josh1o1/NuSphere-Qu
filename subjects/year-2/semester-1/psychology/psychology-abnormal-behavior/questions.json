@@ -1,0 +1,191 @@
+[
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: A symptom is a feature the clinician recognizes even though the patient is unaware of it.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False. That is a sign. A symptom is what the patient recognizes and finds disturbing."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: The WHO defines health as more than the absence of disease.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True. Health is complete physical, mental and social well-being."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: The DSM uses a categorical approach: a person either fits a diagnosis or does not.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True. Categorical means all-or-none (yes or no)."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: ICD-10 is multiaxial while DSM-IV uses a single axis.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False. It is the reverse: DSM-IV is multiaxial (5 axes)."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Axis V (GAF) rates psychological, social and occupational functioning only.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True. GAF is the clinician’s judgment of overall functioning."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Mental retardation is reported on Axis I.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False. Axis II holds personality disorders and mental retardation."
+ },
+ {
+  "q": "Which is NOT one of the four ways of defining abnormal behavior?",
+  "o": [
+   "Statistical deviation",
+   "Genetic inheritance",
+   "Personal discomfort",
+   "Norm or value violation"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Genetic inheritance. The four ways: statistical deviation, personal discomfort, maladaptive behavior, norm violation."
+ },
+ {
+  "q": "The science of classifying abnormal patterns of behavior is called:",
+  "o": [
+   "Nosology",
+   "Psychoeducation",
+   "Prognosis",
+   "Assessment"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Nosology. Nosology = science of classification."
+ },
+ {
+  "q": "Which classification system is published by the World Health Organization?",
+  "o": [
+   "ICD-10",
+   "DSM-III-R",
+   "DSM-IV",
+   "GAF"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. ICD-10. DSM is published by the American Psychiatric Association."
+ },
+ {
+  "q": "How many major categories does DSM-IV have?",
+  "o": [
+   "17",
+   "5",
+   "365",
+   "10"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. 17. ICD-10 has 10 major categories."
+ },
+ {
+  "q": "Personality disorders are reported on:",
+  "o": [
+   "Axis IV",
+   "Axis I",
+   "Axis III",
+   "Axis II"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Axis II. Axis I is everything except Axis II."
+ },
+ {
+  "q": "A patient with cancer who becomes depressed has the cancer recorded on:",
+  "o": [
+   "Axis I",
+   "Axis II",
+   "Axis III",
+   "Axis V"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Axis III. Axis III = general medical conditions."
+ },
+ {
+  "q": "Homelessness or the death of a loved one is recorded on:",
+  "o": [
+   "Axis III",
+   "Axis V",
+   "Axis II",
+   "Axis IV"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Axis IV. Axis IV = psychosocial and environmental problems."
+ },
+ {
+  "q": "A dimensional approach rates people by:",
+  "o": [
+   "Their age group",
+   "How much of a trait they show",
+   "Their GAF score only",
+   "Whether they fit a category or not"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. How much of a trait they show. Dimensional = continuous, not all-or-none."
+ },
+ {
+  "q": "Which is NOT a purpose of classification?",
+  "o": [
+   "Description",
+   "Punishment",
+   "Communication",
+   "Prognosis"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Punishment. The six purposes include communication, control, description, distinction, psychoeducation and prognosis."
+ },
+ {
+  "type": "short",
+  "q": "FILL IN THE BLANK: A feature of a disorder that the patient recognizes and finds disturbing is called a ____.",
+  "answer": "Symptom",
+  "e": "A sign is what the clinician sees; a symptom is what the patient reports."
+ },
+ {
+  "type": "short",
+  "q": "FILL IN THE BLANK: The all-or-none (yes/no) way of diagnosing is called the ____ approach.",
+  "answer": "Categorical",
+  "e": "Used by the DSM."
+ },
+ {
+  "type": "short",
+  "q": "FILL IN THE BLANK: Axis V of DSM-IV-TR is the Global Assessment of ____ (GAF).",
+  "answer": "Functioning",
+  "e": "It tracks clinical progress."
+ },
+ {
+  "type": "short",
+  "q": "List the four ways of defining abnormal behavior.",
+  "answer": "◆ Statistical deviation\n◆ Personal discomfort\n◆ Maladaptive behavior\n◆ Norm or value violation",
+  "e": "Cover these key points in your answer."
+ },
+ {
+  "type": "short",
+  "q": "Mention four differences between ICD-10 and DSM-IV.",
+  "answer": "◆ ICD-10 is international (WHO); DSM-IV is national (APA)\n◆ ICD-10 has several versions and languages; DSM-IV has one\n◆ ICD-10 uses alphanumerical codes; DSM-IV uses numerical codes\n◆ ICD-10 has 10 major categories; DSM-IV has 17\n◆ ICD-10 has a single axis; DSM-IV is multiaxial (5 axes)",
+  "e": "Cover these key points in your answer."
+ }
+]

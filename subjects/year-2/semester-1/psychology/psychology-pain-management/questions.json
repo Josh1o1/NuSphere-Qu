@@ -1,0 +1,191 @@
+[
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Pain exists whenever the person says it does.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True. Pain is personal and subjective."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: In the gate control theory, anxiety closes the gate and reduces pain.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False. Anxiety, worry and depression open the gate."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Distraction and concentration close the gate.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True. Involvement in other activities lowers pain perception."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Chronic pain lasts more than 3 months.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True. It continues beyond expected healing time."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Visceral pain is well localized.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False. Visceral pain is poorly localized and cramping."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: A nurse should rely on vital signs instead of the patient’s self-report of pain.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False. Never use behavior or vital signs alone in place of self-report."
+ },
+ {
+  "q": "Who proposed the Gate Control Theory of pain?",
+  "o": [
+   "Beecher",
+   "Diamond",
+   "Keefe",
+   "Melzack and Wall"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Melzack and Wall. Melzack and Wall, 1965."
+ },
+ {
+  "q": "Which factor opens the gate and increases pain?",
+  "o": [
+   "Anxiety and depression",
+   "Relaxation",
+   "Distraction",
+   "Optimism"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Anxiety and depression. The others close the gate."
+ },
+ {
+  "q": "The three parts of catastrophizing are:",
+  "o": [
+   "Rumination, magnification and helplessness",
+   "Magnification, denial and fear",
+   "Helplessness, boredom and guilt",
+   "Rumination, avoidance and anger"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Rumination, magnification and helplessness. Keefe et al., 2000."
+ },
+ {
+  "q": "Burning, shooting or electric-shock pain suggests:",
+  "o": [
+   "Acute pain",
+   "Somatic pain",
+   "Visceral pain",
+   "Neuropathic pain"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Neuropathic pain. Example: diabetic neuropathy."
+ },
+ {
+  "q": "Well-localized, aching or throbbing pain from skin, muscle or bone is:",
+  "o": [
+   "Chronic pain only",
+   "Neuropathic pain",
+   "Visceral pain",
+   "Somatic pain"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Somatic pain. Somatic pain is a type of nociceptive pain."
+ },
+ {
+  "q": "In the PQRST pain history, “R” stands for:",
+  "o": [
+   "Recovery",
+   "Reaction",
+   "Rating",
+   "Region or radiation"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. Region or radiation. P = provoking, Q = quality, S = severity, T = timing."
+ },
+ {
+  "q": "When examining a painful area by palpation, you touch the painful part:",
+  "o": [
+   "First",
+   "Last",
+   "Only with deep pressure",
+   "Never"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Last. Light touch first, then deep."
+ },
+ {
+  "q": "Which pain scale is used for infants?",
+  "o": [
+   "NIPS",
+   "Poker chip",
+   "FACES",
+   "Visual Analog Scale"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. NIPS. FACES and poker chip are for children; VAS is for adults."
+ },
+ {
+  "q": "Placebos relieve about what share of chronic pain?",
+  "o": [
+   "About 30%",
+   "About 70%",
+   "About 100%",
+   "About 5%"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. About 30%. Beecher, 1955."
+ },
+ {
+  "type": "short",
+  "q": "FILL IN THE BLANK: Pain is an unpleasant sensory and emotional experience associated with actual or potential ____ damage.",
+  "answer": "Tissue",
+  "e": "Pain is a warning signal."
+ },
+ {
+  "type": "short",
+  "q": "FILL IN THE BLANK: Catastrophizing has three parts: rumination, magnification and ____.",
+  "answer": "Helplessness",
+  "e": "RMH."
+ },
+ {
+  "type": "short",
+  "q": "FILL IN THE BLANK: Pain that lasts more than ____ months is called chronic pain.",
+  "answer": "3",
+  "e": "Acute pain is limited and relieved on healing."
+ },
+ {
+  "type": "short",
+  "q": "Explain what opens and closes the gate in the Gate Control Theory.",
+  "answer": "◆ Opens the gate: injury, anxiety, worry, depression, focusing on pain, boredom\n◆ Closes the gate: medication, happiness, optimism, relaxation, concentration, distraction",
+  "e": "Cover these key points in your answer."
+ },
+ {
+  "type": "short",
+  "q": "List four barriers to good pain management and one solution.",
+  "answer": "◆ Provider attitudes, biases and misconceptions\n◆ Inadequate pain assessment\n◆ Not accepting the patient’s self-report\n◆ Withholding analgesics; exaggerated addiction fears\n◆ Solution: continuing education, evidence-based practice, cultural sensitivity",
+  "e": "Cover these key points in your answer."
+ }
+]

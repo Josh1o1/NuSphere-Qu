@@ -30,12 +30,12 @@ select{width:100%;font:500 15px Inter,sans-serif;padding:11px 12px;border-radius
 <div class="shell">
 <div class="top"><button id="back">&larr; Back</button><button id="th">&#9728;</button></div>
 <h1>Matching</h1>
-<p class="sub">Final Exam &middot; Part II. Pick the letter for each item &mdash; you'll see the answer right away.</p>
+<p class="sub" id="subt">Final Exam &middot; Part II. Pick the letter for each item &mdash; you'll see the answer right away.</p>
 <div class="bar"><span class="sc" id="sc">&#9670; 0 / 0 CORRECT</span><button id="show">Show answers</button><button id="rst">Reset</button></div>
 <div id="app"><p class="sub">Loading&hellip;</p></div>
 </div>
 <script>
-const F='subjects/year-2/semester-1/inclusiveness/final-exam-matching/questions.json',L='ABCDEFGH';
+const Q=new URLSearchParams(location.search),F=Q.get('f')||'subjects/year-2/semester-1/inclusiveness/final-exam-matching/questions.json',L='ABCDEFGH';
 let sets=[],st={},reveal=false;
 try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(/theme/i.test(k)&&/dark/i.test(localStorage.getItem(k)))document.body.classList.add('dark-theme')}}catch(e){}
 document.getElementById('th').onclick=()=>document.body.classList.toggle('dark-theme');
@@ -58,6 +58,7 @@ function render(){
 document.addEventListener('change',e=>{if(e.target.tagName==='SELECT'){st[e.target.dataset.k]=e.target.value;const y=scrollY;render();scrollTo(0,y)}});
 document.getElementById('show').onclick=function(){reveal=!reveal;this.textContent=reveal?'Hide answers':'Show answers';render()};
 document.getElementById('rst').onclick=()=>{st={};reveal=false;document.getElementById('show').textContent='Show answers';render()};
+if(Q.get('t'))document.getElementById('subt').textContent=Q.get('t');
 fetch(F).then(r=>r.json()).then(qs=>{
  qs.forEach(x=>{const k=JSON.stringify(x.o);let s=sets[sets.length-1];
   if(!s||s.k!==k){const m=/^Set: (.*?)\. Correct/.exec(x.e||'');s={k,t:m?m[1]:'Matching set '+(sets.length+1),o:x.o,i:[]};sets.push(s)}
