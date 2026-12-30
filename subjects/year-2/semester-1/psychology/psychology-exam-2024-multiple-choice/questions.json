@@ -1,0 +1,103 @@
+[
+ {
+  "q": "______ is the conflicting interest that arises when we are attracted toward two appealing goals that are incompatible.",
+  "o": [
+   "Approach/approach conflict",
+   "Approach/avoidance conflict",
+   "Avoidance/avoidance conflict",
+   "An approach avoidance conflict"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Approach/approach conflict. Two attractive but incompatible goals."
+ },
+ {
+  "q": "What approach to classification is used in the DSM system?",
+  "o": [
+   "Categorical",
+   "Dimensional",
+   "Prototypal",
+   "Standardized"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Categorical. The DSM is categorical (yes or no)."
+ },
+ {
+  "q": "The axis used for reporting current medical conditions related to the mental disorder(s) is:",
+  "o": [
+   "Axis I",
+   "Axis II",
+   "Axis III",
+   "Axis IV"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Axis III. Axis III = general medical conditions."
+ },
+ {
+  "q": "Which one of the following is incorrect about pain?",
+  "o": [
+   "Pain is the sensory and emotional experience of discomfort",
+   "It is associated with actual or threatened tissue damage",
+   "Some pain becomes chronic, while others become acute",
+   "A and B are answers",
+   "None of the above"
+  ],
+  "a": 4,
+  "e": "Correct answer: E. None of the above. All three statements are true, so none is incorrect. (Check with your notes.)"
+ },
+ {
+  "q": "Which one is NOT an emotional factor that closes the gate in pain perception?",
+  "o": [
+   "Concentration",
+   "Optimism",
+   "Happiness",
+   "Relaxation"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Concentration. Concentration is a behavioral factor."
+ },
+ {
+  "q": "According to Melzack and Wall, the gate at the spinal cord receives input from the following sources EXCEPT:",
+  "o": [
+   "Large and small fibers",
+   "Individual who feels the pain",
+   "Peripheral nerve fibres",
+   "Descending central influences from the brain"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Individual who feels the pain. The three inputs: peripheral fibers, large and small fibers, descending brain influences."
+ },
+ {
+  "q": "All of the following factors open the gate in pain perception EXCEPT:",
+  "o": [
+   "Anxiety",
+   "Depression",
+   "Concentration",
+   "Tension"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Concentration. Concentration closes the gate."
+ },
+ {
+  "q": "Which one is NOT a catastrophizing factor in the role of cognition in pain perception?",
+  "o": [
+   "Magnification",
+   "Self-efficacy",
+   "Rumination",
+   "Helplessness"
+  ],
+  "a": 1,
+  "e": "Correct answer: B. Self-efficacy. Catastrophizing = rumination, magnification, helplessness."
+ },
+ {
+  "q": "Which one of the following is true about chronic pain?",
+  "o": [
+   "Refers to the discomfort people experience with unending conditions",
+   "Refers to the discomfort that lasts less than six months",
+   "Painful condition that lasts for more than six months",
+   "A and C are answers",
+   "All of the above"
+  ],
+  "a": 3,
+  "e": "Correct answer: D. A and C are answers. This exam uses six months. (Your study guide says more than 3 months.)"
+ }
+]

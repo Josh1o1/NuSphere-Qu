@@ -1,0 +1,102 @@
+[
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: A symptom is used to label a feature of abnormal behavior that a clinician can recognize, although the patient is unaware of it.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False. That is a sign. A symptom is what the patient recognizes and finds disturbing."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: The categorical approach describes the objects of classification in terms of continuous dimensions.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False. That is the dimensional approach. Categorical is all-or-none."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: A sign is a feature of a diagnostic category that a patient recognizes and may find disturbing.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False. That is a symptom. A sign is seen by the clinician."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: What differentiates DSM from ICD is that the former has multiple language editions and a single axis.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False. DSM has one language edition and 5 axes; ICD has several languages and a single axis."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Currently, five diagnostic systems for mental disorders are widely recognized.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False. The two main systems are ICD-10 (WHO) and DSM-IV (APA)."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Overly rigid patterns of behavior and ways of relating to others are categorized under Axis III.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False. Personality disorders are on Axis II."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: According to the Gate Control Theory, pain is a perception and an experience rather than a sensation.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "e": "Correct answer: True. Pain is an active perception, not a passive sensation."
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: According to the Gate Control Theory, most pain is the result of organic dysfunction.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False. GCT says physical and psychological factors combine. (Check with your notes.)"
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Stress is a negative reaction we have as human beings which helps us to survive.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False. Stress is not only negative; positive stress is normal and healthy. (Check with your notes.)"
+ },
+ {
+  "type": "tf",
+  "q": "TRUE / FALSE: Tolerable stress results from intense adverse experiences sustained over a long period of time.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "e": "Correct answer: False. That describes toxic stress. Tolerable stress is intense but short-lived."
+ }
+]

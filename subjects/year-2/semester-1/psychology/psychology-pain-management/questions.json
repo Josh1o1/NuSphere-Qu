@@ -31,13 +31,13 @@
  },
  {
   "type": "tf",
-  "q": "TRUE / FALSE: Chronic pain lasts more than 3 months.",
+  "q": "TRUE / FALSE: Chronic pain continues beyond the expected healing time.",
   "o": [
    "True",
    "False"
   ],
   "a": 0,
-  "e": "Correct answer: True. It continues beyond expected healing time."
+  "e": "Correct answer: True. It starts with tissue injury but is kept going by other factors."
  },
  {
   "type": "tf",
@@ -62,31 +62,31 @@
  {
   "q": "Who proposed the Gate Control Theory of pain?",
   "o": [
-   "Melzack and Wall",
-   "Diamond",
    "Keefe",
-   "Beecher"
+   "Diamond",
+   "Beecher",
+   "Melzack and Wall"
   ],
-  "a": 0,
-  "e": "Correct answer: A. Melzack and Wall. Melzack and Wall, 1965."
+  "a": 3,
+  "e": "Correct answer: D. Melzack and Wall. Melzack and Wall, 1965."
  },
  {
   "q": "Which factor opens the gate and increases pain?",
   "o": [
    "Distraction",
-   "Optimism",
    "Anxiety and depression",
+   "Optimism",
    "Relaxation"
   ],
-  "a": 2,
-  "e": "Correct answer: C. Anxiety and depression. The others close the gate."
+  "a": 1,
+  "e": "Correct answer: B. Anxiety and depression. The others close the gate."
  },
  {
   "q": "The three parts of catastrophizing are:",
   "o": [
    "Rumination, avoidance and anger",
-   "Helplessness, boredom and guilt",
    "Magnification, denial and fear",
+   "Helplessness, boredom and guilt",
    "Rumination, magnification and helplessness"
   ],
   "a": 3,
@@ -95,86 +95,101 @@
  {
   "q": "Burning, shooting or electric-shock pain suggests:",
   "o": [
-   "Visceral pain",
    "Neuropathic pain",
-   "Acute pain",
-   "Somatic pain"
+   "Somatic pain",
+   "Visceral pain",
+   "Acute pain"
   ],
-  "a": 1,
-  "e": "Correct answer: B. Neuropathic pain. Example: diabetic neuropathy."
+  "a": 0,
+  "e": "Correct answer: A. Neuropathic pain. Example: diabetic neuropathy."
  },
  {
   "q": "Well-localized, aching or throbbing pain from skin, muscle or bone is:",
   "o": [
-   "Somatic pain",
    "Visceral pain",
    "Chronic pain only",
-   "Neuropathic pain"
+   "Neuropathic pain",
+   "Somatic pain"
   ],
-  "a": 0,
-  "e": "Correct answer: A. Somatic pain. Somatic pain is a type of nociceptive pain."
+  "a": 3,
+  "e": "Correct answer: D. Somatic pain. Somatic pain is a type of nociceptive pain."
  },
  {
   "q": "In the PQRST pain history, “R” stands for:",
   "o": [
-   "Rating",
    "Region or radiation",
+   "Recovery",
    "Reaction",
-   "Recovery"
+   "Rating"
   ],
-  "a": 1,
-  "e": "Correct answer: B. Region or radiation. P = provoking, Q = quality, S = severity, T = timing."
+  "a": 0,
+  "e": "Correct answer: A. Region or radiation. P = provoking, Q = quality, S = severity, T = timing."
  },
  {
   "q": "When examining a painful area by palpation, you touch the painful part:",
   "o": [
-   "Only with deep pressure",
-   "Never",
    "Last",
-   "First"
+   "First",
+   "Only with deep pressure",
+   "Never"
   ],
-  "a": 2,
-  "e": "Correct answer: C. Last. Light touch first, then deep."
+  "a": 0,
+  "e": "Correct answer: A. Last. Light touch first, then deep."
  },
  {
   "q": "Which pain scale is used for infants?",
   "o": [
+   "FACES",
    "Visual Analog Scale",
-   "NIPS",
    "Poker chip",
-   "FACES"
+   "NIPS"
   ],
-  "a": 1,
-  "e": "Correct answer: B. NIPS. FACES and poker chip are for children; VAS is for adults."
+  "a": 3,
+  "e": "Correct answer: D. NIPS. FACES and poker chip are for children; VAS is for adults."
  },
  {
   "q": "Placebos relieve about what share of chronic pain?",
   "o": [
+   "About 5%",
    "About 100%",
    "About 30%",
-   "About 70%",
-   "About 5%"
+   "About 70%"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. About 30%. Beecher, 1955."
+ },
+ {
+  "q": "Pain is an unpleasant sensory and emotional experience associated with actual or potential ______ damage.",
+  "o": [
+   "Brain",
+   "Tissue",
+   "Nerve",
+   "Skin"
   ],
   "a": 1,
-  "e": "Correct answer: B. About 30%. Beecher, 1955."
+  "e": "Correct answer: B. Tissue. Pain is a warning signal of tissue damage."
  },
  {
-  "type": "short",
-  "q": "FILL IN THE BLANK: Pain is an unpleasant sensory and emotional experience associated with actual or potential ____ damage.",
-  "answer": "Tissue",
-  "e": "Pain is a warning signal."
+  "q": "Catastrophizing has three parts: rumination, magnification and ______.",
+  "o": [
+   "Self-efficacy",
+   "Distraction",
+   "Helplessness",
+   "Relaxation"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Helplessness. RMH."
  },
  {
-  "type": "short",
-  "q": "FILL IN THE BLANK: Catastrophizing has three parts: rumination, magnification and ____.",
-  "answer": "Helplessness",
-  "e": "RMH."
- },
- {
-  "type": "short",
-  "q": "FILL IN THE BLANK: Pain that lasts more than ____ months is called chronic pain.",
-  "answer": "3",
-  "e": "Acute pain is limited and relieved on healing."
+  "q": "Pain that continues beyond the expected healing time is called ______ pain.",
+  "o": [
+   "Visceral",
+   "Acute",
+   "Chronic",
+   "Somatic"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Chronic. Acute pain is relieved on healing."
  },
  {
   "type": "short",

@@ -1,0 +1,20 @@
+[
+ {
+  "type": "short",
+  "q": "List at least four cognitive symptoms of stress.",
+  "answer": "◆ Impaired attention and concentration\n◆ Memory problems\n◆ Poor decision-making and judgment\n◆ Rigid or passive thinking\n◆ Self-esteem problems (despair, emptiness, meaninglessness)\n◆ Depression-type thoughts and mental illness in severe cases",
+  "e": "Cover these key points in your answer."
+ },
+ {
+  "type": "short",
+  "q": "What is the difference between ICD and DSM?",
+  "answer": "◆ ICD-10 is international (WHO); DSM-IV is national (APA)\n◆ ICD-10 has several versions and languages; DSM-IV has one version and language\n◆ ICD-10 uses alphanumerical codes; DSM-IV uses numerical codes\n◆ ICD-10 has 10 major categories; DSM-IV has 17\n◆ ICD-10 has a single axis; DSM-IV is multiaxial (5 axes)",
+  "e": "Cover these key points in your answer."
+ },
+ {
+  "type": "short",
+  "q": "List two basic coping mechanisms of stress and discuss them.",
+  "answer": "◆ Problem-focused coping: reduces the demands of the situation or expands your resources when it can be changed (e.g. a study schedule, learning new skills, seeking treatment, setting SMART goals)\n◆ Emotion-focused coping: controls the emotional response when the situation cannot be changed, through emotional support, distraction, or changing how you think about the stressor",
+  "e": "Cover these key points in your answer."
+ }
+]

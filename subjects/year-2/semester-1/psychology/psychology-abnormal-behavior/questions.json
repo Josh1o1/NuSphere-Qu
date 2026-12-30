@@ -62,119 +62,134 @@
  {
   "q": "Which is NOT one of the four ways of defining abnormal behavior?",
   "o": [
-   "Statistical deviation",
-   "Personal discomfort",
    "Norm or value violation",
-   "Genetic inheritance"
+   "Genetic inheritance",
+   "Statistical deviation",
+   "Personal discomfort"
   ],
-  "a": 3,
-  "e": "Correct answer: D. Genetic inheritance. The four ways: statistical deviation, personal discomfort, maladaptive behavior, norm violation."
+  "a": 1,
+  "e": "Correct answer: B. Genetic inheritance. The four ways: statistical deviation, personal discomfort, maladaptive behavior, norm violation."
  },
  {
   "q": "The science of classifying abnormal patterns of behavior is called:",
   "o": [
+   "Nosology",
    "Prognosis",
    "Psychoeducation",
-   "Nosology",
    "Assessment"
   ],
-  "a": 2,
-  "e": "Correct answer: C. Nosology. Nosology = science of classification."
+  "a": 0,
+  "e": "Correct answer: A. Nosology. Nosology = science of classification."
  },
  {
   "q": "Which classification system is published by the World Health Organization?",
   "o": [
-   "ICD-10",
-   "DSM-IV",
+   "GAF",
    "DSM-III-R",
-   "GAF"
+   "DSM-IV",
+   "ICD-10"
   ],
-  "a": 0,
-  "e": "Correct answer: A. ICD-10. DSM is published by the American Psychiatric Association."
+  "a": 3,
+  "e": "Correct answer: D. ICD-10. DSM is published by the American Psychiatric Association."
  },
  {
   "q": "How many major categories does DSM-IV have?",
   "o": [
-   "5",
-   "10",
+   "365",
    "17",
-   "365"
+   "5",
+   "10"
   ],
-  "a": 2,
-  "e": "Correct answer: C. 17. ICD-10 has 10 major categories."
+  "a": 1,
+  "e": "Correct answer: B. 17. ICD-10 has 10 major categories."
  },
  {
   "q": "Personality disorders are reported on:",
   "o": [
-   "Axis I",
-   "Axis III",
    "Axis IV",
-   "Axis II"
+   "Axis II",
+   "Axis I",
+   "Axis III"
   ],
-  "a": 3,
-  "e": "Correct answer: D. Axis II. Axis I is everything except Axis II."
+  "a": 1,
+  "e": "Correct answer: B. Axis II. Axis I is everything except Axis II."
  },
  {
   "q": "A patient with cancer who becomes depressed has the cancer recorded on:",
   "o": [
-   "Axis III",
-   "Axis II",
+   "Axis I",
    "Axis V",
-   "Axis I"
+   "Axis II",
+   "Axis III"
   ],
-  "a": 0,
-  "e": "Correct answer: A. Axis III. Axis III = general medical conditions."
+  "a": 3,
+  "e": "Correct answer: D. Axis III. Axis III = general medical conditions."
  },
  {
   "q": "Homelessness or the death of a loved one is recorded on:",
   "o": [
-   "Axis II",
-   "Axis III",
    "Axis IV",
+   "Axis III",
+   "Axis II",
    "Axis V"
   ],
-  "a": 2,
-  "e": "Correct answer: C. Axis IV. Axis IV = psychosocial and environmental problems."
+  "a": 0,
+  "e": "Correct answer: A. Axis IV. Axis IV = psychosocial and environmental problems."
  },
  {
   "q": "A dimensional approach rates people by:",
   "o": [
-   "Their age group",
    "Their GAF score only",
    "How much of a trait they show",
-   "Whether they fit a category or not"
+   "Whether they fit a category or not",
+   "Their age group"
   ],
-  "a": 2,
-  "e": "Correct answer: C. How much of a trait they show. Dimensional = continuous, not all-or-none."
+  "a": 1,
+  "e": "Correct answer: B. How much of a trait they show. Dimensional = continuous, not all-or-none."
  },
  {
   "q": "Which is NOT a purpose of classification?",
   "o": [
-   "Prognosis",
    "Punishment",
+   "Description",
    "Communication",
-   "Description"
+   "Prognosis"
   ],
-  "a": 1,
-  "e": "Correct answer: B. Punishment. The six purposes include communication, control, description, distinction, psychoeducation and prognosis."
+  "a": 0,
+  "e": "Correct answer: A. Punishment. The six purposes include communication, control, description, distinction, psychoeducation and prognosis."
  },
  {
-  "type": "short",
-  "q": "FILL IN THE BLANK: A feature of a disorder that the patient recognizes and finds disturbing is called a ____.",
-  "answer": "Symptom",
-  "e": "A sign is what the clinician sees; a symptom is what the patient reports."
+  "q": "A ______ is a feature of a disorder that the patient recognizes and finds disturbing.",
+  "o": [
+   "Nosology",
+   "Syndrome",
+   "Symptom",
+   "Sign"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Symptom. A sign is what the clinician sees; a symptom is what the patient reports."
  },
  {
-  "type": "short",
-  "q": "FILL IN THE BLANK: The all-or-none (yes/no) way of diagnosing is called the ____ approach.",
-  "answer": "Categorical",
-  "e": "Used by the DSM."
+  "q": "The all-or-none (yes/no) way of diagnosing is called the ______ approach.",
+  "o": [
+   "Prototypal",
+   "Dimensional",
+   "Categorical",
+   "Standardized"
+  ],
+  "a": 2,
+  "e": "Correct answer: C. Categorical. Categorical is used by the DSM."
  },
  {
-  "type": "short",
-  "q": "FILL IN THE BLANK: Axis V of DSM-IV-TR is the Global Assessment of ____ (GAF).",
-  "answer": "Functioning",
-  "e": "It tracks clinical progress."
+  "q": "Axis V of DSM-IV-TR is the Global Assessment of ______ (GAF).",
+  "o": [
+   "Functioning",
+   "Features",
+   "Feelings",
+   "Frequency"
+  ],
+  "a": 0,
+  "e": "Correct answer: A. Functioning. It tracks clinical progress."
  },
  {
   "type": "short",

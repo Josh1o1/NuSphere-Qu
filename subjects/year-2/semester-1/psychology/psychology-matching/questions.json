@@ -135,7 +135,7 @@
    "Poorly localized and cramping",
    "Burning, shooting or electric-shock",
    "Well-localized, aching or throbbing",
-   "Lasts more than 3 months",
+   "Continues beyond the expected healing time",
    "Limited duration, relieved on healing",
    "Opens the spinal gate"
   ],
@@ -148,7 +148,7 @@
    "Poorly localized and cramping",
    "Burning, shooting or electric-shock",
    "Well-localized, aching or throbbing",
-   "Lasts more than 3 months",
+   "Continues beyond the expected healing time",
    "Limited duration, relieved on healing",
    "Opens the spinal gate"
   ],
@@ -161,7 +161,7 @@
    "Poorly localized and cramping",
    "Burning, shooting or electric-shock",
    "Well-localized, aching or throbbing",
-   "Lasts more than 3 months",
+   "Continues beyond the expected healing time",
    "Limited duration, relieved on healing",
    "Opens the spinal gate"
   ],
@@ -174,12 +174,12 @@
    "Poorly localized and cramping",
    "Burning, shooting or electric-shock",
    "Well-localized, aching or throbbing",
-   "Lasts more than 3 months",
+   "Continues beyond the expected healing time",
    "Limited duration, relieved on healing",
    "Opens the spinal gate"
   ],
   "a": 3,
-  "e": "Set: Types of pain. Correct match: D. Lasts more than 3 months. Beyond expected healing time."
+  "e": "Set: Types of pain. Correct match: D. Continues beyond the expected healing time. It outlasts normal healing."
  },
  {
   "q": "Match: Acute pain",
@@ -187,7 +187,7 @@
    "Poorly localized and cramping",
    "Burning, shooting or electric-shock",
    "Well-localized, aching or throbbing",
-   "Lasts more than 3 months",
+   "Continues beyond the expected healing time",
    "Limited duration, relieved on healing",
    "Opens the spinal gate"
   ],
