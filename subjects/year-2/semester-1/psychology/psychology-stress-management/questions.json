@@ -62,24 +62,24 @@
  {
   "q": "Which type of stress is intense but short-lived, such as the death of a loved one?",
   "o": [
-   "Normal stress",
-   "Tolerable stress",
    "Positive stress",
-   "Toxic stress"
+   "Toxic stress",
+   "Normal stress",
+   "Tolerable stress"
   ],
-  "a": 1,
-  "e": "Correct answer: B. Tolerable stress. Tolerable stress is overcome with support."
+  "a": 3,
+  "e": "Correct answer: D. Tolerable stress. Tolerable stress is overcome with support."
  },
  {
   "q": "Choosing between enjoying time with friends and preparing for an exam is a/an:",
   "o": [
-   "Approach/avoidance conflict",
-   "Double-bind conflict",
    "Avoidance/avoidance conflict",
-   "Approach/approach conflict"
+   "Approach/approach conflict",
+   "Double-bind conflict",
+   "Approach/avoidance conflict"
   ],
-  "a": 3,
-  "e": "Correct answer: D. Approach/approach conflict. Two attractive but incompatible goals."
+  "a": 1,
+  "e": "Correct answer: B. Approach/approach conflict. Two attractive but incompatible goals."
  },
  {
   "q": "Being forced to choose between two undesirable situations is a/an:",
@@ -95,9 +95,9 @@
  {
   "q": "Type A behavior is described as:",
   "o": [
-   "Avoiding all work",
    "Passive and withdrawn",
    "Calm and relaxed",
+   "Avoiding all work",
    "Angry, competitive and perfectionist"
   ],
   "a": 3,
@@ -106,20 +106,20 @@
  {
   "q": "Which of the Four A’s means learning to say “no”?",
   "o": [
-   "Alter",
-   "Adapt",
    "Avoid",
-   "Accept"
+   "Accept",
+   "Alter",
+   "Adapt"
   ],
-  "a": 2,
-  "e": "Correct answer: C. Avoid. Avoid = change the situation by avoiding the stressor."
+  "a": 0,
+  "e": "Correct answer: A. Avoid. Avoid = change the situation by avoiding the stressor."
  },
  {
   "q": "Viewing a traffic jam as time to listen to the radio is an example of:",
   "o": [
    "Adapt",
-   "Accept",
    "Alter",
+   "Accept",
    "Avoid"
   ],
   "a": 0,
@@ -128,21 +128,21 @@
  {
   "q": "Accepting the death of a loved one fits which of the Four A’s?",
   "o": [
-   "Accept",
-   "Adapt",
    "Alter",
-   "Avoid"
+   "Adapt",
+   "Avoid",
+   "Accept"
   ],
-  "a": 0,
-  "e": "Correct answer: A. Accept. Accept unavoidable realities."
+  "a": 3,
+  "e": "Correct answer: D. Accept. Accept unavoidable realities."
  },
  {
   "q": "Which is an example of emotion-focused coping?",
   "o": [
-   "Making a study schedule",
    "Learning a new skill",
+   "Seeking medical treatment",
    "Getting emotional support from a friend",
-   "Seeking medical treatment"
+   "Making a study schedule"
   ],
   "a": 2,
   "e": "Correct answer: C. Getting emotional support from a friend. The others are problem-focused."
@@ -150,13 +150,13 @@
  {
   "q": "Which is an unhealthy way of coping?",
   "o": [
-   "Talking to a trusted friend",
    "Sleeping too much",
-   "Compromising",
-   "Learning to say no"
+   "Talking to a trusted friend",
+   "Learning to say no",
+   "Compromising"
   ],
-  "a": 1,
-  "e": "Correct answer: B. Sleeping too much. Unhealthy coping gives short-term relief only."
+  "a": 0,
+  "e": "Correct answer: A. Sleeping too much. Unhealthy coping gives short-term relief only."
  },
  {
   "type": "short",

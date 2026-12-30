@@ -62,101 +62,101 @@
  {
   "q": "Who proposed the Gate Control Theory of pain?",
   "o": [
-   "Beecher",
+   "Melzack and Wall",
    "Diamond",
    "Keefe",
-   "Melzack and Wall"
+   "Beecher"
   ],
-  "a": 3,
-  "e": "Correct answer: D. Melzack and Wall. Melzack and Wall, 1965."
+  "a": 0,
+  "e": "Correct answer: A. Melzack and Wall. Melzack and Wall, 1965."
  },
  {
   "q": "Which factor opens the gate and increases pain?",
   "o": [
-   "Anxiety and depression",
-   "Relaxation",
    "Distraction",
-   "Optimism"
+   "Optimism",
+   "Anxiety and depression",
+   "Relaxation"
   ],
-  "a": 0,
-  "e": "Correct answer: A. Anxiety and depression. The others close the gate."
+  "a": 2,
+  "e": "Correct answer: C. Anxiety and depression. The others close the gate."
  },
  {
   "q": "The three parts of catastrophizing are:",
   "o": [
-   "Rumination, magnification and helplessness",
-   "Magnification, denial and fear",
+   "Rumination, avoidance and anger",
    "Helplessness, boredom and guilt",
-   "Rumination, avoidance and anger"
+   "Magnification, denial and fear",
+   "Rumination, magnification and helplessness"
   ],
-  "a": 0,
-  "e": "Correct answer: A. Rumination, magnification and helplessness. Keefe et al., 2000."
+  "a": 3,
+  "e": "Correct answer: D. Rumination, magnification and helplessness. Keefe et al., 2000."
  },
  {
   "q": "Burning, shooting or electric-shock pain suggests:",
   "o": [
-   "Acute pain",
-   "Somatic pain",
    "Visceral pain",
-   "Neuropathic pain"
+   "Neuropathic pain",
+   "Acute pain",
+   "Somatic pain"
   ],
-  "a": 3,
-  "e": "Correct answer: D. Neuropathic pain. Example: diabetic neuropathy."
+  "a": 1,
+  "e": "Correct answer: B. Neuropathic pain. Example: diabetic neuropathy."
  },
  {
   "q": "Well-localized, aching or throbbing pain from skin, muscle or bone is:",
   "o": [
-   "Chronic pain only",
-   "Neuropathic pain",
+   "Somatic pain",
    "Visceral pain",
-   "Somatic pain"
+   "Chronic pain only",
+   "Neuropathic pain"
   ],
-  "a": 3,
-  "e": "Correct answer: D. Somatic pain. Somatic pain is a type of nociceptive pain."
+  "a": 0,
+  "e": "Correct answer: A. Somatic pain. Somatic pain is a type of nociceptive pain."
  },
  {
   "q": "In the PQRST pain history, “R” stands for:",
   "o": [
-   "Recovery",
-   "Reaction",
    "Rating",
-   "Region or radiation"
+   "Region or radiation",
+   "Reaction",
+   "Recovery"
   ],
-  "a": 3,
-  "e": "Correct answer: D. Region or radiation. P = provoking, Q = quality, S = severity, T = timing."
+  "a": 1,
+  "e": "Correct answer: B. Region or radiation. P = provoking, Q = quality, S = severity, T = timing."
  },
  {
   "q": "When examining a painful area by palpation, you touch the painful part:",
   "o": [
-   "First",
-   "Last",
    "Only with deep pressure",
-   "Never"
+   "Never",
+   "Last",
+   "First"
   ],
-  "a": 1,
-  "e": "Correct answer: B. Last. Light touch first, then deep."
+  "a": 2,
+  "e": "Correct answer: C. Last. Light touch first, then deep."
  },
  {
   "q": "Which pain scale is used for infants?",
   "o": [
+   "Visual Analog Scale",
    "NIPS",
    "Poker chip",
-   "FACES",
-   "Visual Analog Scale"
+   "FACES"
   ],
-  "a": 0,
-  "e": "Correct answer: A. NIPS. FACES and poker chip are for children; VAS is for adults."
+  "a": 1,
+  "e": "Correct answer: B. NIPS. FACES and poker chip are for children; VAS is for adults."
  },
  {
   "q": "Placebos relieve about what share of chronic pain?",
   "o": [
+   "About 100%",
    "About 30%",
    "About 70%",
-   "About 100%",
    "About 5%"
   ],
-  "a": 0,
-  "e": "Correct answer: A. About 30%. Beecher, 1955."
+  "a": 1,
+  "e": "Correct answer: B. About 30%. Beecher, 1955."
  },
  {
   "type": "short",

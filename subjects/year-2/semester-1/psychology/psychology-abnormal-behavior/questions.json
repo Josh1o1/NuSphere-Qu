@@ -63,30 +63,30 @@
   "q": "Which is NOT one of the four ways of defining abnormal behavior?",
   "o": [
    "Statistical deviation",
-   "Genetic inheritance",
    "Personal discomfort",
-   "Norm or value violation"
+   "Norm or value violation",
+   "Genetic inheritance"
   ],
-  "a": 1,
-  "e": "Correct answer: B. Genetic inheritance. The four ways: statistical deviation, personal discomfort, maladaptive behavior, norm violation."
+  "a": 3,
+  "e": "Correct answer: D. Genetic inheritance. The four ways: statistical deviation, personal discomfort, maladaptive behavior, norm violation."
  },
  {
   "q": "The science of classifying abnormal patterns of behavior is called:",
   "o": [
-   "Nosology",
-   "Psychoeducation",
    "Prognosis",
+   "Psychoeducation",
+   "Nosology",
    "Assessment"
   ],
-  "a": 0,
-  "e": "Correct answer: A. Nosology. Nosology = science of classification."
+  "a": 2,
+  "e": "Correct answer: C. Nosology. Nosology = science of classification."
  },
  {
   "q": "Which classification system is published by the World Health Organization?",
   "o": [
    "ICD-10",
-   "DSM-III-R",
    "DSM-IV",
+   "DSM-III-R",
    "GAF"
   ],
   "a": 0,
@@ -95,20 +95,20 @@
  {
   "q": "How many major categories does DSM-IV have?",
   "o": [
-   "17",
    "5",
-   "365",
-   "10"
+   "10",
+   "17",
+   "365"
   ],
-  "a": 0,
-  "e": "Correct answer: A. 17. ICD-10 has 10 major categories."
+  "a": 2,
+  "e": "Correct answer: C. 17. ICD-10 has 10 major categories."
  },
  {
   "q": "Personality disorders are reported on:",
   "o": [
-   "Axis IV",
    "Axis I",
    "Axis III",
+   "Axis IV",
    "Axis II"
   ],
   "a": 3,
@@ -117,43 +117,43 @@
  {
   "q": "A patient with cancer who becomes depressed has the cancer recorded on:",
   "o": [
-   "Axis I",
-   "Axis II",
    "Axis III",
-   "Axis V"
+   "Axis II",
+   "Axis V",
+   "Axis I"
   ],
-  "a": 2,
-  "e": "Correct answer: C. Axis III. Axis III = general medical conditions."
+  "a": 0,
+  "e": "Correct answer: A. Axis III. Axis III = general medical conditions."
  },
  {
   "q": "Homelessness or the death of a loved one is recorded on:",
   "o": [
-   "Axis III",
-   "Axis V",
    "Axis II",
-   "Axis IV"
+   "Axis III",
+   "Axis IV",
+   "Axis V"
   ],
-  "a": 3,
-  "e": "Correct answer: D. Axis IV. Axis IV = psychosocial and environmental problems."
+  "a": 2,
+  "e": "Correct answer: C. Axis IV. Axis IV = psychosocial and environmental problems."
  },
  {
   "q": "A dimensional approach rates people by:",
   "o": [
    "Their age group",
-   "How much of a trait they show",
    "Their GAF score only",
+   "How much of a trait they show",
    "Whether they fit a category or not"
   ],
-  "a": 1,
-  "e": "Correct answer: B. How much of a trait they show. Dimensional = continuous, not all-or-none."
+  "a": 2,
+  "e": "Correct answer: C. How much of a trait they show. Dimensional = continuous, not all-or-none."
  },
  {
   "q": "Which is NOT a purpose of classification?",
   "o": [
-   "Description",
+   "Prognosis",
    "Punishment",
    "Communication",
-   "Prognosis"
+   "Description"
   ],
   "a": 1,
   "e": "Correct answer: B. Punishment. The six purposes include communication, control, description, distinction, psychoeducation and prognosis."
